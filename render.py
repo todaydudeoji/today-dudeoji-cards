@@ -107,6 +107,12 @@ def card_html(c, i, total, handle):
   <div class="art"></div>
   <div class="bottom">{fmt(handle)}</div>
 </div>"""
+    if t == "image":  # 완성된 이미지 한 장을 카드로 (src: 저장소 기준 경로)
+        src = "../../" + html.escape(c.get("src") or "")
+        return f"""<div class="card image">
+  <div class="bg" style="background-image:url('{src}')"></div>
+  <img src="{src}">
+</div>"""
     raise SystemExit(f"알 수 없는 카드 type: {t}")
 
 

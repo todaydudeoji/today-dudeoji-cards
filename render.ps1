@@ -119,6 +119,15 @@ for ($n = 0; $n -lt $total; $n++) {
 </div>
 "@
     }
+    'image' {
+      $src = '../../' + [System.Net.WebUtility]::HtmlEncode($c.src)
+      $inner = @"
+<div class="card image">
+  <div class="bg" style="background-image:url('$src')"></div>
+  <img src="$src">
+</div>
+"@
+    }
     default { throw "알 수 없는 카드 type: $($c.type)" }
   }
 

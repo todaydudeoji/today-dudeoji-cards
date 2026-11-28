@@ -32,6 +32,10 @@ body {
 .card { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
 em { font-style: normal; color: var(--yellow); }
 
+/* ---------- image: 정사각 이미지를 4:5 카드 가운데에, 위아래는 같은 그림을 흐리게 ---------- */
+.image .bg { position: absolute; inset: -60px; background: center / cover no-repeat; filter: blur(36px) brightness(.8); }
+.image img { position: absolute; left: 0; top: 50%; width: 1080px; transform: translateY(-50%); }
+
 /* ---------- cover ---------- */
 .cover .art {
   position: absolute; inset: 0 0 auto 0; height: 610px;
