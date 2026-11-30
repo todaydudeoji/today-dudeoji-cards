@@ -85,6 +85,14 @@ def publish(folder):
     rel = folder.relative_to(ROOT).as_posix()
     ig = os.environ["IG_USER_ID"]
 
+    # media_publish 가 오류를 내도 실제로는 올라가는 경우가 있어서, 같은 캡션이 이미 있으면 다시 올리지 않는다
+    recent = api("GET", f"{ig}/media", fields="id,caption,permalink", limit="25").get("data", [])
+    norm = lambda s: " ".join((s or "").split())  # 줄바꿈·공백 차이는 무시
+    dup = next((m for m in recent if norm(m.get("caption")) == norm(caption)), None)
+    if dup:
+        print(f"이미 게시돼 있어 건너뜀: {dup.get('permalink')}")
+        return finish(folder, dup["id"], dup.get("permalink"))
+
     children = []
     for img in images:
         url = f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(rel)}/{img.name}"
@@ -98,7 +106,10 @@ def publish(folder):
     media_id = api("POST", f"{ig}/media_publish", creation_id=carousel)["id"]
     permalink = api("GET", media_id, fields="permalink").get("permalink")
     print(f"게시 완료: {permalink}")
+    return finish(folder, media_id, permalink)
 
+
+def finish(folder, media_id, permalink):
     PUBLISHED.mkdir(exist_ok=True)
     dest = PUBLISHED / folder.name
     shutil.move(str(folder), str(dest))
