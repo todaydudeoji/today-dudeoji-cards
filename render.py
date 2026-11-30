@@ -170,10 +170,10 @@ def find_browser(explicit=""):
     )
 
 
-def screenshot(browser, html_file, png):
+def screenshot(browser, html_file, png, size="1080,1350"):
     args = [
         browser, "--headless=new", "--disable-gpu", "--hide-scrollbars",
-        "--force-device-scale-factor=1", "--window-size=1080,1350",
+        "--force-device-scale-factor=1", f"--window-size={size}",
         "--virtual-time-budget=8000", "--allow-file-access-from-files",
         "--no-first-run", "--no-default-browser-check",
         f"--screenshot={png}", html_file.as_uri(),
@@ -201,6 +201,10 @@ def render(content_path, browser, queue_time=""):
     build_dir.mkdir(parents=True, exist_ok=True)
 
     handle = data.get("handle") or DEFAULT_HANDLE
+    if data.get("scenes"):  # 릴스 원고 -> reel.mp4
+        from reel import render_reel
+        render_reel(data, browser, out_dir, build_dir, handle)
+        return queue_copy(out_dir, name, queue_time)
     cards = data.get("cards") or []
     total = len(cards)
     if not total:
@@ -217,12 +221,15 @@ def render(content_path, browser, queue_time=""):
 
     if data.get("caption"):
         (out_dir / "caption.txt").write_text(data["caption"], encoding="utf-8")
+    return queue_copy(out_dir, name, queue_time)
 
+
+def queue_copy(out_dir, name, queue_time):
     if queue_time:
         q = ROOT / "queue" / f"{queue_time}_{name}"
         q.mkdir(parents=True, exist_ok=True)
         for f in out_dir.iterdir():
-            if f.suffix in (".png", ".txt"):
+            if f.suffix in (".png", ".txt", ".mp4"):
                 shutil.copy2(f, q / f.name)
         print(f"게시 예약 -> {q.relative_to(ROOT)}")
     return out_dir

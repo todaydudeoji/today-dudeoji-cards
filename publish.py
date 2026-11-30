@@ -46,14 +46,15 @@ def api(method, path, **params):
         raise SystemExit(f"Graph API 오류 ({path}): {body}")
 
 
-def wait_finished(container_id, label):
-    for _ in range(30):
-        status = api("GET", container_id, fields="status_code,status").get("status_code")
+def wait_finished(container_id, label, tries=30, every=5):
+    for _ in range(tries):
+        res = api("GET", container_id, fields="status_code,status")
+        status = res.get("status_code")
         if status == "FINISHED":
             return
         if status in ("ERROR", "EXPIRED"):
-            raise SystemExit(f"{label} 처리 실패: {status}")
-        time.sleep(5)
+            raise SystemExit(f"{label} 처리 실패: {status} {res.get('status', '')}")
+        time.sleep(every)
     raise SystemExit(f"{label} 처리 시간 초과")
 
 
@@ -76,8 +77,9 @@ def pick_folder(name):
 
 
 def publish(folder):
+    video = folder / "reel.mp4"
     images = sorted(p for p in folder.glob("*.png"))
-    if not 2 <= len(images) <= 10:
+    if not video.exists() and not 2 <= len(images) <= 10:
         raise SystemExit(f"이미지는 2~10장이어야 합니다 (현재 {len(images)}장)")
     caption = (folder / "caption.txt").read_text(encoding="utf-8-sig").strip()
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -93,10 +95,21 @@ def publish(folder):
         print(f"이미 게시돼 있어 건너뜀: {dup.get('permalink')}")
         return finish(folder, dup["id"], dup.get("permalink"))
 
+    raw = lambda name: f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(rel)}/{name}"
+    if video.exists():  # 릴스 (reel.py 가 만든 reel.mp4 + cover.png)
+        params = dict(media_type="REELS", video_url=raw(video.name), caption=caption, share_to_feed="true")
+        if (folder / "cover.png").exists():
+            params["cover_url"] = raw("cover.png")
+        container = api("POST", f"{ig}/media", **params)["id"]
+        wait_finished(container, "릴스", tries=60, every=10)  # 영상 처리는 몇 분 걸릴 수 있음
+        media_id = api("POST", f"{ig}/media_publish", creation_id=container)["id"]
+        permalink = api("GET", media_id, fields="permalink").get("permalink")
+        print(f"릴스 게시 완료: {permalink}")
+        return finish(folder, media_id, permalink)
+
     children = []
     for img in images:
-        url = f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(rel)}/{img.name}"
-        cid = api("POST", f"{ig}/media", image_url=url, is_carousel_item="true")["id"]
+        cid = api("POST", f"{ig}/media", image_url=raw(img.name), is_carousel_item="true")["id"]
         wait_finished(cid, img.name)
         children.append(cid)
         print(f"  이미지 준비: {img.name}")
