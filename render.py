@@ -72,11 +72,15 @@ def card_html(c, i, total, handle):
     if t == "body":
         lst = ""
         if c.get("items"):
-            lst = '<div class="items">' + "".join(
-                f'<div class="item"><div class="num">{fmt(it.get("num"))}</div><div>'
-                f'<div class="t">{lines(it.get("title"))}</div><div class="d">{lines(it.get("desc"))}</div></div></div>'
-                for it in c["items"]
-            ) + "</div>"
+            has_img = any(it.get("img") for it in c["items"])
+            def _item(it):
+                if it.get("img"):  # 장면 그림 카드: 그림 위, 번호·제목·한 줄 설명 아래
+                    return (f'<div class="item pic"><div class="scene" style="background-image:url(\'../../{html.escape(it["img"])}\')"></div>'
+                            f'<div class="row"><div class="num">{fmt(it.get("num"))}</div><div class="t">{lines(it.get("title"))}</div></div>'
+                            f'<div class="d">{lines(it.get("desc"))}</div></div>')
+                return (f'<div class="item"><div class="num">{fmt(it.get("num"))}</div><div>'
+                        f'<div class="t">{lines(it.get("title"))}</div><div class="d">{lines(it.get("desc"))}</div></div></div>')
+            lst = f'<div class="items{" pics" if has_img else ""}">' + "".join(_item(it) for it in c["items"]) + "</div>"
         if c.get("bullets"):
             lst += '<ul class="bullets">' + "".join(f"<li>{fmt(b)}</li>" for b in c["bullets"]) + "</ul>"
         return f"""<div class="card body">

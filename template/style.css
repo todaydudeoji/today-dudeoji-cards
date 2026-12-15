@@ -177,3 +177,16 @@ em { font-style: normal; color: var(--yellow); }
 }
 
 .card.checklist::after { opacity: .06; }
+
+/* ---------- 장면 그림 카드 (items 에 img 가 있을 때) ---------- */
+.items.pics { flex-direction: row; gap: 28px; margin-top: 36px; }
+.items.pics .item.pic {
+  flex: 1; flex-direction: column; align-items: stretch; gap: 14px; padding: 22px 22px 26px;
+}
+.item.pic .scene {
+  width: 100%; aspect-ratio: 1 / 1; border-radius: 20px; background: #fff center / contain no-repeat;
+}
+.item.pic .row { display: flex; align-items: center; gap: 16px; }
+.item.pic .num { width: 64px; height: 64px; font-size: 38px; flex: none; }
+.item.pic .t { font-size: 38px; line-height: 1.25; }
+.item.pic .d { font-size: 30px; line-height: 1.4; margin-top: 0; }
