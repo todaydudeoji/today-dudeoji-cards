@@ -74,9 +74,11 @@ def card_html(c, i, total, handle):
         if c.get("items"):
             has_img = any(it.get("img") for it in c["items"])
             def _item(it):
-                if it.get("img"):  # 장면 그림 카드: 그림 위, 번호·제목·한 줄 설명 아래
-                    return (f'<div class="item pic"><div class="scene" style="background-image:url(\'../../{html.escape(it["img"])}\')"></div>'
-                            f'<div class="row"><div class="num">{fmt(it.get("num"))}</div><div class="t">{lines(it.get("title"))}</div></div>'
+                if it.get("img"):  # 만화 컷: 그림 + 말풍선(say) + 번호 배지, 아래에 제목·설명
+                    say = f'<div class="bubble">{lines(it.get("say"))}</div>' if it.get("say") else ""
+                    return (f'<div class="item pic"><div class="scene">'
+                            f'<div class="fig" style="background-image:url(\'../../{html.escape(it["img"])}\')"></div><div class="num">{fmt(it.get("num"))}</div>{say}</div>'
+                            f'<div class="t">{lines(it.get("title"))}</div>'
                             f'<div class="d">{lines(it.get("desc"))}</div></div>')
                 return (f'<div class="item"><div class="num">{fmt(it.get("num"))}</div><div>'
                         f'<div class="t">{lines(it.get("title"))}</div><div class="d">{lines(it.get("desc"))}</div></div></div>')
