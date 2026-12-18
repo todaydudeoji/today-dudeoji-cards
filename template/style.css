@@ -18,6 +18,7 @@
   --yellow: #F8C51C;
   --brown: #8A5A2E;
   --red: #E2483A;
+  --orange: #EE7A12;
   --ink: #1E2A1C;
 }
 
@@ -116,7 +117,7 @@ em { font-style: normal; color: var(--yellow); }
   font-family: 'Black Han Sans', sans-serif; font-weight: 400;
   font-size: 78px; line-height: 1.22; color: var(--green); margin-top: 30px; letter-spacing: -.5px;
 }
-.inner h2 em { color: var(--red); }
+.inner h2 em { color: var(--orange); }
 .items { margin-top: 48px; display: flex; flex-direction: column; gap: 30px; }
 .item {
   background: #fff; border: 5px solid var(--green); border-radius: 30px;
@@ -132,7 +133,7 @@ em { font-style: normal; color: var(--yellow); }
 }
 .item .t { font-weight: 900; font-size: 44px; line-height: 1.3; color: var(--green); }
 .item .d { font-weight: 500; font-size: 34px; line-height: 1.45; color: #4A4A3A; margin-top: 8px; }
-.item .d b { color: var(--red); font-weight: 900; }
+.item .d b { color: var(--orange); font-weight: 900; }
 .bullets { margin-top: 48px; display: flex; flex-direction: column; gap: 26px; }
 .bullets li {
   list-style: none; font-size: 42px; font-weight: 700; line-height: 1.45;
@@ -141,7 +142,7 @@ em { font-style: normal; color: var(--yellow); }
 .bullets li::before {
   content: '⛏'; position: absolute; left: 0; top: 2px; font-size: 38px;
 }
-.bullets li b { color: var(--red); font-weight: 900; }
+.bullets li b { color: var(--orange); font-weight: 900; }
 
 /* ---------- checklist ---------- */
 .checklist .inner { background: var(--cream); }
