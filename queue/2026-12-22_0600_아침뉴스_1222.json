@@ -1,0 +1,137 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "오늘의 이슈 [[TOP9]]"
+  ],
+  "date": "2026-12-22"
+ },
+ "caption": "📰 12월 22일 아침뉴스\n\n① 대전 모텔 화재, 1명 사망\n② 제주 바다 어선 화재 하루 새 2척\n③ 안성 송탄IC 부근 화물차 추돌\n④ 횡단보도 우회전 사고, 여고생 참변\n⑤ 수단 금광 붕괴 최소 30명 사망\n⑥ 이라크 차량 피격 4명 사망\n⑦ 미국 불법이민 단속 확대 방침\n⑧ 동짓날 출근길 영하권 추위\n⑨ 대법원장 탄핵 둘러싼 공방\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스TV, YTN, KBS, 연합뉴스, 서울신문, SBS, 뉴스1, MBC, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "대전 모텔 화재",
+      "[[1명 사망]]"
+     ],
+     "sub": "7명 중경상, **합동감식** 착수",
+     "art": "Night view of a Korean motel building with scorched windows, fire trucks and police tape in front, firefighters seen from behind",
+     "scene": "fire"
+    },
+    {
+     "num": "2",
+     "title": [
+      "제주 바다 어선 화재",
+      "[[하루 새 2척]]"
+     ],
+     "sub": "승선원 **모두 구조**, 인명피해 없어",
+     "art": "A fishing boat burning at sea near Jeju at dusk, coast guard rescue boat approaching, smoke rising",
+     "scene": "fire"
+    },
+    {
+     "num": "3",
+     "title": [
+      "안성 송탄IC 부근",
+      "[[화물차 추돌]]"
+     ],
+     "sub": "차량 **전소**, 도로 한때 혼잡",
+     "art": "A burnt-out freight truck on an expressway ramp at night, fire engine and police car with flashing lights, officers seen from behind",
+     "scene": "accident"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "횡단보도 우회전",
+      "[[또 참변]]"
+     ],
+     "sub": "건너던 여고생 **사고**, 경위 조사",
+     "art": "A crosswalk at an intersection with a stopped car and ambulance, police officer seen from behind, afternoon light",
+     "scene": "accident"
+    },
+    {
+     "num": "5",
+     "title": [
+      "수단 동부 금광",
+      "[[붕괴 30명 사망]]"
+     ],
+     "sub": "갱도 사다리가 부러져 **최소 30명**",
+     "art": "An abandoned mine entrance with a broken wooden ladder and rescue workers seen from behind in desert hills",
+     "scene": "accident"
+    },
+    {
+     "num": "6",
+     "title": [
+      "이라크 차량 피격",
+      "[[4명 사망]]"
+     ],
+     "sub": "친이란 민병대 지휘관도 **숨졌다**",
+     "art": "A damaged car on an empty Iraqi road at dusk with smoke rising and soldiers silhouetted in the distance",
+     "scene": "investigation"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "7",
+     "title": [
+      "미국 불법이민",
+      "[[더 체포하겠다]]"
+     ],
+     "sub": "유입 인구 감소에 행정부 **환영**",
+     "art": "A Washington government building at dawn with a few commuters walking, cold light, flags not shown",
+     "scene": "globe"
+    },
+    {
+     "num": "8",
+     "title": [
+      "동짓날 출근길",
+      "[[영하권 추위]]"
+     ],
+     "sub": "수도권·제주 **가끔 구름**",
+     "art": "Korean office workers in padded coats walking on a cold winter morning street with breath mist at sunrise, seen from behind",
+     "scene": "snow"
+    },
+    {
+     "num": "9",
+     "title": [
+      "대법원장 탄핵 논의",
+      "[[공방 이어져]]"
+     ],
+     "sub": "민주당·대법원 **입장 충돌**",
+     "art": "The exterior of a Korean courthouse building at dawn with an empty plaza, solemn mood",
+     "scene": "assembly"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "label": "오늘 기억할 것",
+   "heading": [
+    "오늘의 [[체크]]"
+   ],
+   "items": [
+    "오늘은 동지(팥죽)",
+    "출근길 영하권, 방한",
+    "난방기구 주변 점검",
+    "우회전 때 일시정지",
+    "빙판길 천천히 운전"
+   ],
+   "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
