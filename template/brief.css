@@ -29,7 +29,7 @@
 .bhead .btitle { font-family: 'Black Han Sans', sans-serif; font-size: 92px; line-height: 1.05; margin-top: 8px;
   letter-spacing: -1px; text-shadow: 0 5px 0 rgba(0,0,0,.55), 0 0 2px #000; }
 .bhead .btitle em { text-shadow: none; filter: drop-shadow(0 5px 0 rgba(0,0,0,.55)); }
-.bhead .bdate { display: inline-block; font-size: 32px; padding: 6px 26px; margin-top: 8px; font-family: Georgia, serif; }
+.bhead .bdate { display: inline-block; font-size: 32px; padding: 6px 26px; margin-top: 8px; font-family: Georgia, 'Noto Sans KR', serif; }
 .bhead .cal { position: absolute; right: 48px; top: 26px; width: 170px; height: 180px; transform: rotate(3deg);
   background: var(--paper); color: #111; text-align: center; box-shadow: 0 8px 0 rgba(0,0,0,.45);
   border-top: 14px solid #C9C1AE; }
