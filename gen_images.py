@@ -156,7 +156,13 @@ def ensure_images(content_path):
         prompt = f"{style}\n\nScene: {c['art']}\n\n{layout}" + (f"\n\n{MOLE}" if mole else "")
         print(f"그림 {fname} 그리는 중 ({CF_MODEL if PROVIDER == 'cloudflare' else MODEL}, {ratio})...")
         out = ROOT / "assets" / "ai" / content_path.stem / f"{fname}.webp"
-        _save(_request(prompt, ratio, ROOT / "assets" / "logo.webp" if mole else None), kind, out)
+        try:
+            _save(_request(prompt, ratio, ROOT / "assets" / "logo.webp" if mole else None), kind, out)
+        except SystemExit as e:
+            if c.get("scene"):  # 무료 한도 초과 등으로 실패하면 만화풍 장면 그림으로 대신
+                print(f"  -> {e} / 대신 장면 그림 '{c['scene']}' 을 씁니다")
+                continue
+            raise
         c["img"] = out.relative_to(ROOT).as_posix()
         made += 1
     if made:
