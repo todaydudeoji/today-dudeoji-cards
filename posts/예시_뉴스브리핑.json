@@ -8,7 +8,7 @@
     ],
     "date": "2026-12-21"
   },
-  "caption": "(시험 렌더링 — Cloudflare 무료 이미지 AI)",
+  "caption": "(예시 원고 — 2026-12-21 아침뉴스를 브리핑 형식으로. 5번 화재는 사건 예시용 가상 항목)",
   "cards": [
     {
       "type": "issues",
@@ -22,7 +22,7 @@
           "sub": "고려대 학생총회 시작으로 **대학가 확산**",
           "scene": "protest",
           "art": "A large crowd of Korean university students seen from behind at night on a campus plaza, holding candles and blank placards, an old stone university building lit up in the background.",
-          "img": "assets/ai/시험_브리핑_CF/01_1.webp"
+          "img": "assets/ai/예시_뉴스브리핑/01_1.webp"
         },
         {
           "num": "2",
@@ -33,7 +33,7 @@
           "sub": "공공기관 이전은 **의견 듣기로**",
           "scene": "money",
           "art": "A middle-aged Korean office worker and a young Korean office worker standing side by side in a modern office, looking at a tablet together, warm hopeful lighting.",
-          "img": "assets/ai/시험_브리핑_CF/01_2.webp"
+          "img": "assets/ai/예시_뉴스브리핑/01_2.webp"
         },
         {
           "num": "3",
@@ -44,7 +44,7 @@
           "sub": "반도체 수출과 미국 물가 지표에 **관심 집중**",
           "scene": "stock_up",
           "art": "A glowing semiconductor chip on a circuit board with a rising stock chart made of light behind it, small festive Christmas lights, dark financial district skyline.",
-          "img": "assets/ai/시험_브리핑_CF/01_3.webp"
+          "img": "assets/ai/예시_뉴스브리핑/01_3.webp"
         }
       ]
     },
@@ -60,7 +60,7 @@
           "sub": "미·중 **반도체 갈등** 계속",
           "scene": "chip",
           "art": "A shipping container port at dusk with a large AI chip glowing inside an opened container, a red stop barrier gate in front of it, dramatic sky.",
-          "img": "assets/ai/시험_브리핑_CF/02_1.webp"
+          "img": "assets/ai/예시_뉴스브리핑/02_1.webp"
         },
         {
           "num": "5",
@@ -71,7 +71,7 @@
           "sub": "시험용 사건 예시: **얼굴 없이 현장만** 그림",
           "scene": "fire",
           "art": "A narrow Korean residential alley at dawn after a fire, fire trucks with flashing lights, firefighters seen from behind, yellow police tape across the alley, smoke drifting.",
-          "img": "assets/ai/시험_브리핑_CF/02_2.webp"
+          "img": "assets/ai/예시_뉴스브리핑/02_2.webp"
         },
         {
           "num": "6",
@@ -82,7 +82,7 @@
           "sub": "아침까지 이어져요 **미끄럼 주의**",
           "scene": "snow",
           "art": "Korean commuters with umbrellas walking on a snowy, slushy sidewalk in the early morning, a city bus with headlights on, falling wet snow.",
-          "img": "assets/ai/시험_브리핑_CF/02_3.webp"
+          "img": "assets/ai/예시_뉴스브리핑/02_3.webp"
         }
       ]
     },
