@@ -5,7 +5,9 @@
 - "mole": true 인 카드는 두더지 캐릭터 참고 그림(assets/logo.webp)을 같이 보내 모양을 맞춘다. 표지는 기본 true.
 - 그림 안에 글자는 넣지 않는다. 글씨는 템플릿이 그림 위에 얹는다.
 
-필요한 것: 환경변수 GEMINI_API_KEY, Pillow(pip install pillow)
+필요한 것: Pillow(pip install pillow) 와 아래 중 하나
+  - Cloudflare Workers AI (무료 한도): 환경변수 CF_ACCOUNT_ID, CF_API_TOKEN  ← 있으면 이걸 쓴다
+  - Gemini (유료): 환경변수 GEMINI_API_KEY
 모델 바꾸기: 환경변수 GEMINI_IMAGE_MODEL (기본 gemini-2.5-flash-image)
 
 단독 실행: python gen_images.py posts/제목.json
@@ -21,6 +23,10 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+# 그림 서비스: cloudflare(무료 한도, 기본) 또는 gemini(유료)
+PROVIDER = os.environ.get("IMAGE_PROVIDER") or ("cloudflare" if os.environ.get("CF_API_TOKEN") else "gemini")
+CF_MODEL = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
+CF_API = "https://api.cloudflare.com/client/v4/accounts/{}/ai/run/{}"
 MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
@@ -33,8 +39,9 @@ STYLE = (
 )
 # 브리핑 테마("theme": "brief"): 실사풍 웹툰 그림
 STYLE_BRIEF = (
-    "Semi-realistic Korean webtoon style digital painting, cinematic dramatic lighting, rich saturated colors, "
-    "detailed backgrounds, news-illustration mood, dark navy tones at the edges so it blends into a dark navy layout. "
+    "High-quality semi-realistic Korean webtoon illustration, polished anime-style digital painting with clean line art "
+    "and soft cel shading, attractive expressive characters, cinematic dramatic lighting, rich saturated colors, "
+    "detailed painterly backgrounds, news-illustration mood, dark navy tones at the edges so it blends into a dark navy layout. "
     "All people are generic fictional Koreans: NEVER depict real, famous or identifiable persons, politicians or celebrities. "
     "For crimes, accidents or disasters: show no faces of suspects or victims (back view, silhouette or out of frame), "
     "no blood, gore, weapons in use or dead bodies; show the scene through objects instead "
@@ -72,7 +79,33 @@ def _jobs(data):
             yield c, "pic", f"{n:02d}"
 
 
+def _request_cf(prompt):
+    """Cloudflare Workers AI (FLUX). 정사각형으로 받아서 _save 가 비율에 맞게 자른다. 참고 그림은 못 보낸다."""
+    acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if not acc or not tok:
+        raise SystemExit("CF_ACCOUNT_ID / CF_API_TOKEN 이 없습니다 (GitHub: Settings → Secrets → Actions 에 추가)")
+    body = {"prompt": prompt[:2048], "steps": 8}
+    req = urllib.request.Request(CF_API.format(acc, CF_MODEL), data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {tok}"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                res = json.load(r)
+            img = (res.get("result") or {}).get("image")
+            if img:
+                return base64.b64decode(img)
+            raise RuntimeError(f"이미지가 없는 응답: {json.dumps(res, ensure_ascii=False)[:500]}")
+        except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError) as e:
+            detail = e.read().decode(errors="replace")[:500] if isinstance(e, urllib.error.HTTPError) else str(e)
+            print(f"  이미지 생성 실패 ({attempt + 1}/3): {detail}")
+            if attempt == 2:
+                raise SystemExit("이미지 생성에 3번 실패했습니다")
+            time.sleep(10 * (attempt + 1))
+
+
 def _request(prompt, ratio, ref_path):
+    if PROVIDER == "cloudflare":
+        return _request_cf(prompt)
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise SystemExit("GEMINI_API_KEY 가 없습니다 (GitHub: Settings → Secrets → Actions 에 추가)")
@@ -121,7 +154,7 @@ def ensure_images(content_path):
         ratio, layout = LAYOUT[kind]
         mole = c.get("mole", kind == "cover")
         prompt = f"{style}\n\nScene: {c['art']}\n\n{layout}" + (f"\n\n{MOLE}" if mole else "")
-        print(f"그림 {fname} 그리는 중 ({MODEL}, {ratio})...")
+        print(f"그림 {fname} 그리는 중 ({CF_MODEL if PROVIDER == 'cloudflare' else MODEL}, {ratio})...")
         out = ROOT / "assets" / "ai" / content_path.stem / f"{fname}.webp"
         _save(_request(prompt, ratio, ROOT / "assets" / "logo.webp" if mole else None), kind, out)
         c["img"] = out.relative_to(ROOT).as_posix()
