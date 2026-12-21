@@ -19,7 +19,7 @@
 - 시험은 main 이 아닌 브랜치에서 (렌더링만 하고 게시는 안 함)
 
 ## 뉴스 브리핑 (자동)
-- 클라우드 루틴이 각 슬롯 직후(+40분 재시도) `뉴스_규칙.md` 를 읽고 `queue/D_<슬롯>_<이름>_MMDD.json` 을 push → Actions 가 그림·렌더링 후 바로 게시
+- 클라우드 루틴이 각 슬롯 직후(06·10·13·17시 +4분, 20:34) 와 재시도(07·11·14·18·21시 +4분)에 `뉴스_규칙.md` 를 읽고 `queue/D_<슬롯>_<이름>_MMDD.json` 을 push → Actions 가 그림·렌더링 후 바로 게시
 - 디자인: `"theme": "brief"` (`brief.py`, `template/brief.css`). 그림: 항목의 `art` 를 Cloudflare Workers AI 무료 한도로(`gen_images.py`),
   실패하면 `scene` 만화 장면(`scenes_svg.py` → `assets/scenes_svg/`)으로 대신. 유료 이미지 서비스는 쓰지 않는다(사용자 결정)
 - 실존 인물 얼굴은 그리지 않는다. 사건·사고는 뒷모습·현장 사물로만
