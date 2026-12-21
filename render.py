@@ -60,6 +60,16 @@ def head(i, total):
 def card_html(c, i, total, handle):
     t = c.get("type")
     if t == "cover":
+        if c.get("img"):  # AI 그림 표지: 그림을 꽉 채우고 아래쪽에 글씨
+            return f"""<div class="card cover ai">
+  <div class="art" style="background-image:url('../../{html.escape(c["img"])}')"></div>
+  <div class="panel">
+    <div class="tag">{fmt(c.get('tag'))}</div>
+    <h1>{lines(c.get('title'))}</h1>
+    <div class="sub">{lines(c.get('sub'))}</div>
+  </div>
+  <div class="foot"><span>{fmt(handle)}</span><span class="swipe">넘겨보기 →</span></div>
+</div>"""
         return f"""<div class="card cover">
   <div class="art"></div>
   <div class="panel">
@@ -91,6 +101,20 @@ def card_html(c, i, total, handle):
     <div class="label">{fmt(c.get('label'))}</div>
     <h2>{lines(c.get('heading'))}</h2>
     {lst}
+  </div>
+  <div class="foot-handle">{fmt(handle)}</div>
+</div>"""
+    if t == "pic":  # 큰 그림(AI) + 짧은 글: 그림 위 라벨, 아래 제목·한두 줄 설명·큰 숫자
+        big = f'<div class="big">{lines(c.get("big"))}</div>' if c.get("big") else ""
+        return f"""<div class="card pic">
+  {head(i, total)}
+  <div class="fig" style="background-image:url('../../{html.escape(c.get("img") or "")}')">
+    {f'<div class="label">{fmt(c.get("label"))}</div>' if c.get("label") else ""}
+  </div>
+  <div class="txt">
+    <h2>{lines(c.get('heading'))}</h2>
+    {big}
+    <div class="d">{lines(c.get('text'))}</div>
   </div>
   <div class="foot-handle">{fmt(handle)}</div>
 </div>"""
@@ -199,6 +223,9 @@ def screenshot(browser, html_file, png, size="1080,1350"):
 
 def render(content_path, browser, queue_time=""):
     content_path = Path(content_path).resolve()
+    if '"art"' in content_path.read_text(encoding="utf-8-sig"):  # AI 그림이 필요한 원고
+        from gen_images import ensure_images
+        ensure_images(content_path)
     data = json.loads(content_path.read_text(encoding="utf-8-sig"))
     name = content_path.stem
     out_dir = ROOT / "out" / name
