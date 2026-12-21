@@ -11,7 +11,8 @@
       ],
       "sub": "보일러 설정부터 문틈까지",
       "art": "A cozy Korean apartment living room at night in winter, warm floor heating glow, a wall boiler thermostat panel glowing orange, a steaming mug and a thick blanket on the floor, snow falling outside a large window, dramatic warm-versus-cold lighting.",
-      "mole": false
+      "mole": false,
+      "img": "assets/ai/시험_브리핑_난방비/01.webp"
     },
     {
       "type": "issues",
@@ -23,7 +24,8 @@
             "[[20℃]] 유지"
           ],
           "sub": "1℃ 낮추면 **약 7% 절감**",
-          "art": "Close-up of a round wall thermostat dial being turned slightly down by a hand, with a small falling coin stack and a gentle downward arrow shape beside it, warm home interior background."
+          "art": "Close-up of a round wall thermostat dial being turned slightly down by a hand, with a small falling coin stack and a gentle downward arrow shape beside it, warm home interior background.",
+          "img": "assets/ai/시험_브리핑_난방비/02_1.webp"
         },
         {
           "num": "2",
@@ -32,7 +34,8 @@
             "[[낮게 오래]]"
           ],
           "sub": "낮은 온도로 **꾸준히** 유지",
-          "art": "A Korean boiler control panel on a wall showing a soft steady warm glow, gentle warm air waves across a cozy room, calm evening light."
+          "art": "A Korean boiler control panel on a wall showing a soft steady warm glow, gentle warm air waves across a cozy room, calm evening light.",
+          "img": "assets/ai/시험_브리핑_난방비/02_2.webp"
         }
       ]
     },
@@ -46,7 +49,8 @@
             "[[문틈·창문]] 단열"
           ],
           "sub": "에어캡·문풍지·**방한커튼**",
-          "art": "A window covered with bubble wrap insulation and thick curtains, a draft-stopper strip along the bottom of a door, cold blue air outside blocked, warm orange glow inside the room."
+          "art": "A window covered with bubble wrap insulation and thick curtains, a draft-stopper strip along the bottom of a door, cold blue air outside blocked, warm orange glow inside the room.",
+          "img": "assets/ai/시험_브리핑_난방비/03_1.webp"
         },
         {
           "num": "4",
@@ -55,7 +59,8 @@
             "[[밸브 잠그기]]"
           ],
           "sub": "분배기 밸브로 **필요한 방만**",
-          "art": "A floor heating manifold with several valves, one valve being closed by a hand, and a house key with a winter scarf hanging by the front door, suggesting leaving home."
+          "art": "A floor heating manifold with several valves, one valve being closed by a hand, and a house key with a winter scarf hanging by the front door, suggesting leaving home.",
+          "img": "assets/ai/시험_브리핑_난방비/03_2.webp"
         }
       ]
     },
