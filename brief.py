@@ -37,7 +37,7 @@ def header(meta):
 
 
 def _bg(c):
-    img = c.get("img")
+    img = c.get("img") or (f"assets/scenes_svg/{c['scene']}.svg" if c.get("scene") else "")
     return f" style=\"background-image:url('../../{html.escape(img)}')\"" if img else ""
 
 
