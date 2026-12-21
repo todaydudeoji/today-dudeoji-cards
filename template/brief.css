@@ -1,0 +1,97 @@
+/* 브리핑 테마: 남색 바탕 · 찢어진 종이 · 붉은 붓 숫자 · 오른쪽 AI 그림 (brief.py) */
+.brief {
+  --navy: #0D1629; --navy-2: #16223B; --paper: #F4EEDF; --red: #E5221F; --gold: #FFB23F;
+  background:
+    radial-gradient(ellipse at 20% 0%, #1E2D4D 0%, transparent 60%),
+    var(--navy);
+  color: #fff;
+}
+.brief em { color: transparent; background: linear-gradient(180deg, #FFD36B 0%, #FF8A2A 70%, #E8601A 100%);
+  -webkit-background-clip: text; background-clip: text; }
+.brief b { color: var(--red); font-weight: 900; }
+
+/* 종이 조각 (날짜, 요약 줄) */
+.paper {
+  background: var(--paper); color: #1B1B1B; font-weight: 800;
+  clip-path: polygon(0 6%, 3% 0, 22% 4%, 41% 0, 63% 5%, 82% 0, 100% 4%, 99% 52%, 100% 96%, 78% 100%, 57% 95%, 36% 100%, 15% 95%, 1% 100%, 0 55%);
+  box-shadow: 0 4px 0 rgba(0,0,0,.35);
+}
+.torn { position: relative; height: 34px; margin: -12px 0; z-index: 5;
+  background: url('torn.svg') no-repeat center / 100% 100%; filter: drop-shadow(0 3px 2px rgba(0,0,0,.45)); }
+
+/* ---------- 머리말 ---------- */
+.bhead { position: relative; height: 250px; padding: 22px 56px 0; z-index: 4; }
+.bhead .kicker { display: flex; align-items: center; gap: 14px; font-family: Georgia, 'Noto Serif', serif;
+  font-style: italic; font-weight: 700; font-size: 30px; letter-spacing: 1px; color: #E8E4D8; }
+.bhead .kicker .logo { width: 52px; height: 52px; border-radius: 50%; border: 3px solid #E8E4D8;
+  background: url('../assets/logo.webp') center / cover; }
+.bhead .kicker i { flex: 0 0 300px; height: 2px; background: #E8E4D8; opacity: .7; }
+.bhead .btitle { font-family: 'Black Han Sans', sans-serif; font-size: 92px; line-height: 1.05; margin-top: 8px;
+  letter-spacing: -1px; text-shadow: 0 5px 0 rgba(0,0,0,.55), 0 0 2px #000; }
+.bhead .btitle em { text-shadow: none; filter: drop-shadow(0 5px 0 rgba(0,0,0,.55)); }
+.bhead .bdate { display: inline-block; font-size: 32px; padding: 6px 26px; margin-top: 8px; font-family: Georgia, serif; }
+.bhead .cal { position: absolute; right: 48px; top: 26px; width: 170px; height: 180px; transform: rotate(3deg);
+  background: var(--paper); color: #111; text-align: center; box-shadow: 0 8px 0 rgba(0,0,0,.45);
+  border-top: 14px solid #C9C1AE; }
+.bhead .cal b { display: block; font-family: Georgia, serif; font-size: 96px; line-height: 1; margin-top: 10px; }
+.bhead .cal span { font-family: Georgia, serif; font-weight: 700; font-size: 40px; color: var(--red); border-bottom: 4px solid var(--red); }
+
+/* ---------- 바닥 ---------- */
+.bfoot { position: absolute; left: 56px; right: 56px; bottom: 18px; height: 44px; z-index: 6;
+  display: flex; justify-content: space-between; align-items: center; font-size: 28px; font-weight: 700; color: #B9C2D6; }
+.bfoot .pg, .bfoot .swipe { background: rgba(255,255,255,.12); padding: 4px 20px; border-radius: 999px; }
+.bfoot .swipe { background: var(--paper); color: var(--navy); font-weight: 900; }
+
+/* ---------- issues: 항목 2~3개 ---------- */
+.bissues .rows { position: absolute; top: 238px; bottom: 70px; left: 0; right: 0; display: flex; flex-direction: column; }
+.bissues .row { position: relative; flex: 1; overflow: hidden; }
+.bissues .row .art { position: absolute; top: 0; bottom: 0; right: 0; width: 66%; background: center / cover no-repeat; }
+.bissues .row .art::before { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, var(--navy) 0%, rgba(13,22,41,.55) 28%, rgba(13,22,41,0) 55%); }
+.bissues .row .txt { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; gap: 4px; padding: 0 40px 0 26px; }
+.bissues .num { flex: 0 0 150px; height: 190px; display: flex; align-items: center; justify-content: center;
+  background: url('brush.svg') center / contain no-repeat; }
+.bissues .num span { font-family: Georgia, 'Noto Serif', serif; font-style: italic; font-weight: 900; font-size: 140px;
+  line-height: 1; color: #FFF6E5; text-shadow: 0 0 2px #000, 4px 6px 0 rgba(0,0,0,.6); }
+.bissues .body { max-width: 640px; }
+.bissues .t { font-family: 'Black Han Sans', sans-serif; font-size: 58px; line-height: 1.16; letter-spacing: -.5px;
+  text-shadow: 0 4px 0 rgba(0,0,0,.7), 0 0 3px #000, 0 0 18px rgba(0,0,0,.8); }
+.bissues .t em { text-shadow: none; filter: drop-shadow(0 4px 0 rgba(0,0,0,.7)); }
+.bissues .s { display: inline-block; font-size: 30px; line-height: 1.35; padding: 10px 24px; margin-top: 14px; }
+.bissues.n2 .t { font-size: 66px; }
+.bissues.n2 .s { font-size: 34px; }
+
+/* ---------- cover: 큰 그림 + 큰 제목 ---------- */
+.bcover .art { position: absolute; inset: 0; background: center / cover no-repeat; }
+.bcover .art::after { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(13,22,41,.92) 0%, rgba(13,22,41,.2) 22%, rgba(13,22,41,0) 40%, rgba(13,22,41,.75) 62%, var(--navy) 82%); }
+.bcover .torn.top { position: absolute; top: 238px; left: 0; right: 0; margin: 0; }
+.bcover .cpanel { position: absolute; left: 56px; right: 56px; bottom: 100px; z-index: 4; }
+.ctag { display: inline-block; font-family: 'Black Han Sans', sans-serif; font-size: 44px; color: #fff; padding: 12px 34px;
+  background: linear-gradient(100deg, #8E0F12, var(--red) 30%, #F0362A 70%, #B3161A);
+  clip-path: polygon(2% 10%, 14% 0, 50% 6%, 88% 0, 100% 14%, 97% 60%, 100% 92%, 70% 100%, 30% 94%, 4% 100%, 0 60%);
+  text-shadow: 0 3px 0 rgba(0,0,0,.4); }
+.bcover h1 { font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 124px; line-height: 1.1; margin-top: 22px;
+  letter-spacing: -1.5px; text-shadow: 0 7px 0 rgba(0,0,0,.6), 0 0 4px #000; }
+.bcover h1 em { text-shadow: none; filter: drop-shadow(0 7px 0 rgba(0,0,0,.6)); }
+.bcover .csub { display: inline-block; font-size: 40px; padding: 12px 30px; margin-top: 24px; }
+
+/* ---------- checklist ---------- */
+.bcheck .cin { position: absolute; top: 280px; left: 64px; right: 64px; bottom: 90px; display: flex; flex-direction: column; justify-content: center; }
+.bcheck .ctag { align-self: flex-start; }
+.bcheck h2 { font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 84px; line-height: 1.15; margin-top: 18px;
+  text-shadow: 0 5px 0 rgba(0,0,0,.55); }
+.bcheck h2 em { text-shadow: none; }
+.bcheck .checks { list-style: none; margin-top: 34px; padding: 22px 44px; clip-path: none; border-radius: 6px; }
+.bcheck .checks li { display: flex; align-items: center; gap: 22px; font-size: 40px; padding: 16px 0; border-bottom: 2px dashed #C9C1AE; }
+.bcheck .checks li:last-child { border-bottom: 0; }
+.bcheck .checks .box { flex: 0 0 44px; height: 44px; border: 5px solid var(--navy); border-radius: 8px; }
+.bcheck .note { margin-top: 30px; font-size: 36px; font-weight: 800; color: var(--gold); text-align: center; }
+
+/* ---------- follow ---------- */
+.bfollow .art { position: absolute; inset: 140px 0 140px; background: url('../assets/follow.webp') center / cover no-repeat; }
+.bfollow .ftop, .bfollow .fbottom { position: absolute; left: 0; right: 0; height: 140px; display: flex; align-items: center;
+  justify-content: center; font-family: 'Black Han Sans', sans-serif; font-size: 56px; background: var(--navy); z-index: 2; }
+.bfollow .ftop { top: 0; }
+.bfollow .fbottom { bottom: 0; color: var(--gold); font-size: 46px; }
+.bcheck .checks { border: 0; box-shadow: 0 8px 0 rgba(0,0,0,.4); }

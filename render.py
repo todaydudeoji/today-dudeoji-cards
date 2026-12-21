@@ -146,10 +146,11 @@ def card_html(c, i, total, handle):
     raise SystemExit(f"알 수 없는 카드 type: {t}")
 
 
-def page_html(inner):
+def page_html(inner, theme=""):
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <link rel="stylesheet" href="../../template/style.css">
+{'<link rel="stylesheet" href="../../template/brief.css">' if theme == "brief" else ""}
 </head><body>
 {inner}
 </body></html>
@@ -247,7 +248,12 @@ def render(content_path, browser, queue_time=""):
         old.unlink()
     for n, c in enumerate(cards, start=1):
         html_file = build_dir / f"{n:02d}.html"
-        html_file.write_text(page_html(card_html(c, n, total, handle)), encoding="utf-8")
+        if data.get("theme") == "brief":
+            import brief
+            inner = brief.card_html(c, n, total, {**data, "handle": handle})
+        else:
+            inner = card_html(c, n, total, handle)
+        html_file.write_text(page_html(inner, data.get("theme", "")), encoding="utf-8")
         png = out_dir / f"{n:02d}.png"
         screenshot(browser, html_file, png)
         print(f"카드 {n}/{total} -> {png.relative_to(ROOT)}")

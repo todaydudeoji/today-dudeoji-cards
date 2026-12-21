@@ -31,6 +31,16 @@ STYLE = (
     "Simple, uncluttered composition with one clear focal point. "
     "ABSOLUTELY NO text, letters, numbers, logos, watermarks or speech bubbles anywhere in the image."
 )
+# 브리핑 테마("theme": "brief"): 실사풍 웹툰 그림
+STYLE_BRIEF = (
+    "Semi-realistic Korean webtoon style digital painting, cinematic dramatic lighting, rich saturated colors, "
+    "detailed backgrounds, news-illustration mood, dark navy tones at the edges so it blends into a dark navy layout. "
+    "All people are generic fictional Koreans: NEVER depict real, famous or identifiable persons, politicians or celebrities. "
+    "For crimes, accidents or disasters: show no faces of suspects or victims (back view, silhouette or out of frame), "
+    "no blood, gore, weapons in use or dead bodies; show the scene through objects instead "
+    "(police tape, patrol car lights, evidence markers, empty street, news van). "
+    "ABSOLUTELY NO text, letters, numbers, logos, flags with writing, watermarks or speech bubbles anywhere in the image."
+)
 MOLE = (
     "Include the mascot shown in the reference image: a chubby round brown mole with a small yellow "
     "miner helmet with headlamp, tiny black dot eyes, pink nose and pink blush. Keep the mascot's look "
@@ -40,9 +50,26 @@ MOLE = (
 LAYOUT = {
     "cover": ("4:5", "Vertical poster composition. Keep the main subject in the upper 60% of the frame; "
                      "the bottom 40% must be calm, simple background with no important details (text will be placed there)."),
+    "issue": ("16:9", "Wide composition. Put the main subject in the RIGHT two-thirds of the frame; the left third should "
+                      "fade into a calm dark navy background with nothing important there (text will be placed there)."),
+    "bcover": ("4:5", "Vertical poster composition. Main subject in the middle of the frame; the top 18% and bottom 40% "
+                      "must be calm, dark, simple background (header and title text will be placed there)."),
     "pic": ("5:4", "Horizontal composition, subject centered with some breathing room around the edges."),
 }
-SIZE = {"cover": (1080, 1350), "pic": (1080, 864)}
+SIZE = {"cover": (1080, 1350), "bcover": (1080, 1350), "pic": (1080, 864), "issue": (960, 540)}
+
+
+def _jobs(data):
+    """그릴 대상 (카드 또는 issues 항목, 종류, 파일 이름) 목록"""
+    brief = data.get("theme") == "brief"
+    for n, c in enumerate(data.get("cards") or [], start=1):
+        if c.get("type") == "issues":
+            for k, it in enumerate(c.get("items") or [], start=1):
+                yield it, "issue", f"{n:02d}_{k}"
+        elif c.get("type") == "cover":
+            yield c, ("bcover" if brief else "cover"), f"{n:02d}"
+        else:
+            yield c, "pic", f"{n:02d}"
 
 
 def _request(prompt, ratio, ref_path):
@@ -87,15 +114,15 @@ def ensure_images(content_path):
     content_path = Path(content_path).resolve()
     data = json.loads(content_path.read_text(encoding="utf-8-sig"))
     made = 0
-    for n, c in enumerate(data.get("cards") or [], start=1):
+    style = STYLE_BRIEF if data.get("theme") == "brief" else STYLE
+    for c, kind, fname in _jobs(data):
         if not c.get("art") or (c.get("img") and (ROOT / c["img"]).exists()):
             continue
-        kind = "cover" if c.get("type") == "cover" else "pic"
         ratio, layout = LAYOUT[kind]
         mole = c.get("mole", kind == "cover")
-        prompt = f"{STYLE}\n\nScene: {c['art']}\n\n{layout}" + (f"\n\n{MOLE}" if mole else "")
-        print(f"그림 {n}번 카드 그리는 중 ({MODEL}, {ratio})...")
-        out = ROOT / "assets" / "ai" / content_path.stem / f"{n:02d}.webp"
+        prompt = f"{style}\n\nScene: {c['art']}\n\n{layout}" + (f"\n\n{MOLE}" if mole else "")
+        print(f"그림 {fname} 그리는 중 ({MODEL}, {ratio})...")
+        out = ROOT / "assets" / "ai" / content_path.stem / f"{fname}.webp"
         _save(_request(prompt, ratio, ROOT / "assets" / "logo.webp" if mole else None), kind, out)
         c["img"] = out.relative_to(ROOT).as_posix()
         made += 1
