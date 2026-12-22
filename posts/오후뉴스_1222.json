@@ -21,7 +21,8 @@
           ],
           "sub": "운전자 **구속영장**, 민식이법 적용",
           "art": "An empty school-zone road with a yellow crosswalk and a speed-limit bump at dusk, a police tape stretched on the roadside, a patrol car in the distance, no people",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/오후뉴스_1222/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "50대 운전자 **1명 숨져**",
           "art": "A highway at night with two trucks stopped after a collision, flames and smoke, a fire truck and police car with flashing lights seen from behind, firefighters seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1222/01_2.webp"
         },
         {
           "num": "3",
@@ -56,7 +58,8 @@
           ],
           "sub": "헬기 투입, **인명피해 없어**",
           "art": "A large clothing warehouse on fire at dusk with thick smoke, a firefighting helicopter above and fire trucks on the ground, firefighters seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1222/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +69,8 @@
           ],
           "sub": "업무상 **배임 혐의**, 형사고소 예정",
           "art": "A Korean bank office worker seen from behind at a desk with stacks of paper and a calculator, a large empty bank lobby in the background, cold blue lighting",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/오후뉴스_1222/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +80,8 @@
           ],
           "sub": "인하대·인천대 **총투표 요건 충족**",
           "art": "A Korean university campus in winter with a crowd of students seen from behind gathered in front of an auditorium building, bare trees, overcast sky",
-          "scene": "protest"
+          "scene": "protest",
+          "img": "assets/ai/오후뉴스_1222/02_3.webp"
         }
       ]
     },
