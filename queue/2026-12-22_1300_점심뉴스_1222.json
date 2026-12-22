@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-22"
+  },
+  "caption": "📰 12월 22일 점심뉴스\n\n① 수원구치소 폭파 협박 글, 수색 결과 특이사항 없어\n② 김제 수목원 추락 사망 사고 관련 압수수색\n③ 13세 실종 신고도 사망 처리, 전직 경찰 허위 종결 의혹\n④ 캄보디아 마약·사기 피의자 전세기 송환\n⑤ 현대카드 부회장, 해킹 사고 2주 만에 사과\n⑥ 내년 4월부터 산업용 전기요금 지역별 차등\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, YTN, 동아일보, KBS, 문화일보, 연합뉴스TV, 연합인포맥스, 경인방송\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "수원구치소",
+            "[[폭파 협박 글]]"
+          ],
+          "sub": "경찰 수색 결과 **특이사항 없어**",
+          "art": "A Korean detention facility building at dawn with police cars parked outside and officers seen from behind, cold blue light",
+          "scene": "police"
+        },
+        {
+          "num": "2",
+          "title": [
+            "김제 수목원",
+            "[[추락 사망 압수수색]]"
+          ],
+          "sub": "노동부·경찰, **원·하청** 현장 수사",
+          "art": "A construction site of a large greenhouse structure with safety fences and investigators seen from behind, overcast sky",
+          "scene": "investigation"
+        },
+        {
+          "num": "3",
+          "title": [
+            "13세 실종 신고",
+            "[[사망 처리 의혹]]"
+          ],
+          "sub": "전직 경찰 **허위 종결** 추가 확인",
+          "art": "A quiet police station desk with stacked case folders and a lamp, a Korean police officer seen from behind",
+          "scene": "investigation"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "캄보디아 범죄",
+            "[[전세기 송환]]"
+          ],
+          "sub": "마약·사기 피의자 **국내로 송환**",
+          "art": "A chartered passenger airplane on an airport runway at daytime with police vehicles nearby",
+          "scene": "airplane"
+        },
+        {
+          "num": "5",
+          "title": [
+            "현대카드 해킹",
+            "[[2주 만에 사과]]"
+          ],
+          "sub": "부회장 **\"부족했다\"** 고개 숙여",
+          "art": "A Korean office worker seen from behind looking at a laptop with a red warning glow in a dim office, credit cards on the desk",
+          "scene": "scam"
+        },
+        {
+          "num": "6",
+          "title": [
+            "산업용 전기요금",
+            "[[지역별 차등]]"
+          ],
+          "sub": "내년 4월부터, 남부권 **최대 16.4원↓**",
+          "art": "Electric transmission towers and a factory complex at sunset in the Korean countryside",
+          "scene": "money"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
