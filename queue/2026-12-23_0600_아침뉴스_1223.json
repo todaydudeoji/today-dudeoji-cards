@@ -1,0 +1,137 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오늘의 이슈 [[TOP9]]"
+    ],
+    "date": "2026-12-23"
+  },
+  "caption": "📰 12월 23일 아침뉴스\n\n① 충남 서천 지진, 중대본 1단계\n② 전 여친 스토킹 20대, 일본서 체포\n③ 국민은행 36억 금융사고\n④ 투표록 조작 의혹 선관위 직원 구속\n⑤ 마라도나 사망 의료진 유죄\n⑥ 17년 도피 사기범 등 100명 송환\n⑦ 대학가 탄핵 규탄 총궐기\n⑧ 미국 반도체 수출통제법 통과\n⑨ 성탄절부터 강력 한파\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: JTBC, MBC, 중앙일보, 서울신문, 연합뉴스, 경향신문, MBC, 한겨레, 연합뉴스TV\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "충남 서천 지진",
+            "[[중대본 1단계]]"
+          ],
+          "sub": "서천 동쪽서 **지진** 발생",
+          "art": "A quiet Korean rural town street in the afternoon with a cracked road surface and a few residents standing outside looking around, seen from behind",
+          "scene": "quake"
+        },
+        {
+          "num": "2",
+          "title": [
+            "전 여친 스토킹",
+            "[[일본서 체포]]"
+          ],
+          "sub": "20대 남성, 공항서 **체포**",
+          "art": "A Japanese airport arrivals hall with two uniformed police officers seen from behind walking toward the exit, evening light",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "3",
+          "title": [
+            "국민은행 직원",
+            "[[36억 금융사고]]"
+          ],
+          "sub": "업무상 **배임** 혐의, 고소 예정",
+          "art": "A bank building exterior at dusk with a lone office worker silhouette at a window and stacks of documents on a desk inside",
+          "scene": "money"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "투표록 조작 의혹",
+            "[[선관위 직원 구속]]"
+          ],
+          "sub": "1명 **구속**, 2명은 기각",
+          "art": "A courthouse exterior in the morning with reporters seen from behind and a black sedan at the entrance",
+          "scene": "court"
+        },
+        {
+          "num": "5",
+          "title": [
+            "마라도나 사망",
+            "[[의료진 6명 유죄]]"
+          ],
+          "sub": "주치의 **징역 10년** 선고",
+          "art": "A courtroom interior with a wooden judge bench and an empty witness stand, soft light, a small soccer ball on a shelf",
+          "scene": "court"
+        },
+        {
+          "num": "6",
+          "title": [
+            "17년 도피 사기범",
+            "[[100명 송환]]"
+          ],
+          "sub": "중국·동남아서 **송환**",
+          "art": "Police officers seen from behind escorting a line of people with jackets over their hands from an airplane stairway at an airport at dawn",
+          "scene": "handcuffs"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "7",
+          "title": [
+            "대법원장 탄핵 규탄",
+            "[[대학가 총궐기]]"
+          ],
+          "sub": "서울대 등 결의, 오늘 **거리집회**",
+          "art": "A crowd of Korean university students seen from behind holding blank placards on a campus street at dawn, police buses lined up in the distance",
+          "scene": "protest"
+        },
+        {
+          "num": "8",
+          "title": [
+            "미국 반도체",
+            "[[수출통제법 통과]]"
+          ],
+          "sub": "중국 **반격** 예고, 업계 대응 논의",
+          "art": "Semiconductor wafers and a circuit board on a glowing table with cargo containers and a ship in the background",
+          "scene": "chip"
+        },
+        {
+          "num": "9",
+          "title": [
+            "성탄절부터",
+            "[[강력 한파]]"
+          ],
+          "sub": "그전엔 **미세먼지** 말썽",
+          "art": "A hazy gray Seoul skyline at dawn with people in padded coats and scarves walking on a street, cold breath visible",
+          "scene": "snow"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "오늘 기억할 것",
+      "heading": [
+        "오늘의 [[체크]]"
+      ],
+      "items": [
+        "신촌·여의도 통제 확인",
+        "출근길 미세먼지 마스크",
+        "성탄절 한파 대비",
+        "연말 안전 수칙 점검",
+        "지진 안전 요령 확인"
+      ],
+      "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
