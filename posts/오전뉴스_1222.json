@@ -21,7 +21,8 @@
           ],
           "sub": "**교제폭력 전력** 있던 50대, 구속 송치",
           "art": "Police station corridor at morning, two detectives seen from behind escorting a person in a hooded jacket toward a police van, hands hidden",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/오전뉴스_1222/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "승합차가 주차 **화물차 충돌**, 1명 숨져",
           "art": "Highway rest area at dawn with a parked cargo truck and a crushed white van, police tape and a police car, officers seen from behind",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/오전뉴스_1222/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "**인명피해 없어**, 소방 진화 마쳐",
           "art": "Fire trucks parked in front of a Korean high school workshop building with smoke rising in the morning, firefighters seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오전뉴스_1222/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "오늘 **구속 기로**, 윗선 개입 여부 주목",
           "art": "Empty courthouse corridor with a wooden bench and a stack of paper folders, soft morning light, no people",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/오전뉴스_1222/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "경찰 **인파관리 대책** 회의 소집",
           "art": "Crowd of Korean university students seen from behind on a wide Seoul street in winter, police buses lined up, cold daylight",
-          "scene": "protest"
+          "scene": "protest",
+          "img": "assets/ai/오전뉴스_1222/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "수출통제법 통과에 **개장초 1%대** 하락",
           "art": "Stock market trading screen with red falling arrows reflected in a Korean investor's glasses seen from behind, semiconductor chip on the desk",
-          "scene": "stock_down"
+          "scene": "stock_down",
+          "img": "assets/ai/오전뉴스_1222/02_3.webp"
         }
       ]
     },
