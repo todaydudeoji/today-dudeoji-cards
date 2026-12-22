@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-22"
+  },
+  "caption": "📰 12월 22일 저녁뉴스\n\n① 일본서 전 여친 스토킹한 20대 한국인 체포\n② 명지대 앞 불법 개조 원룸 화재로 2명 숨져\n③ 호남고속도로 화물차 4대 추돌, 1명 중상\n④ 제주 해상 낚시어선 침수, 16명 모두 구조\n⑤ 경찰, 한화솔루션 압수수색\n⑥ 서울대 2년 만에 학생총회, 탄핵소추 규탄 논의\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: JTBC, 한국경제, 매일신문, 한겨레, 연합뉴스, 매일경제\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "일본서 전 여친 스토킹",
+            "[[20대 남성 체포]]"
+          ],
+          "sub": "한국인 남성, 일본 공항서 **체포**",
+          "art": "A lone Korean traveler seen from behind walking through an airport terminal hall at night, two uniformed officers seen from behind nearby, luggage on the floor, no faces",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "2",
+          "title": [
+            "명지대 앞 원룸",
+            "[[화재로 2명 숨져]]"
+          ],
+          "sub": "불법 개조 건물 **줄줄이** 남았다",
+          "art": "A narrow alley at night with a scorched multi-story studio apartment building, police tape across the entrance, a fire truck parked in the distance, no people",
+          "scene": "fire"
+        },
+        {
+          "num": "3",
+          "title": [
+            "호남고속도로",
+            "[[화물차 4대 추돌]]"
+          ],
+          "sub": "운전자 **1명 중상**",
+          "art": "A highway in the evening with four trucks stopped in a chain collision, hazard lights blinking, a police car and ambulance with flashing lights seen from behind",
+          "scene": "accident"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "제주 해상 낚시어선",
+            "[[침수 16명 구조]]"
+          ],
+          "sub": "승객 등 **모두 구조**",
+          "art": "A small fishing boat tilting in dark ocean waves near Jeju, a coast guard rescue boat with flashing lights beside it, rescuers seen from behind",
+          "scene": "ambulance"
+        },
+        {
+          "num": "5",
+          "title": [
+            "한화솔루션",
+            "[[경찰 압수수색]]"
+          ],
+          "sub": "기술 탈취 의혹 **수사**",
+          "art": "Police officers seen from behind carrying cardboard evidence boxes out of a glass office building at night, a police car parked outside, no faces",
+          "scene": "investigation"
+        },
+        {
+          "num": "6",
+          "title": [
+            "서울대 학생총회",
+            "[[2년 만에 성사]]"
+          ],
+          "sub": "조희대 탄핵소추 **규탄 논의**",
+          "art": "A crowd of Korean university students seen from behind sitting on a campus lawn at dusk, holding candles and blank placards, old campus building in the background",
+          "scene": "protest"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
