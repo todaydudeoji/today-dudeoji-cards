@@ -21,7 +21,8 @@
           ],
           "sub": "서천 동쪽서 **지진** 발생",
           "art": "A quiet Korean rural town street in the afternoon with a cracked road surface and a few residents standing outside looking around, seen from behind",
-          "scene": "quake"
+          "scene": "quake",
+          "img": "assets/ai/아침뉴스_1223/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "20대 남성, 공항서 **체포**",
           "art": "A Japanese airport arrivals hall with two uniformed police officers seen from behind walking toward the exit, evening light",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/아침뉴스_1223/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "업무상 **배임** 혐의, 고소 예정",
           "art": "A bank building exterior at dusk with a lone office worker silhouette at a window and stacks of documents on a desk inside",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/아침뉴스_1223/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "1명 **구속**, 2명은 기각",
           "art": "A courthouse exterior in the morning with reporters seen from behind and a black sedan at the entrance",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/아침뉴스_1223/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "주치의 **징역 10년** 선고",
           "art": "A courtroom interior with a wooden judge bench and an empty witness stand, soft light, a small soccer ball on a shelf",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/아침뉴스_1223/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "중국·동남아서 **송환**",
           "art": "Police officers seen from behind escorting a line of people with jackets over their hands from an airplane stairway at an airport at dawn",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/아침뉴스_1223/02_3.webp"
         }
       ]
     },
@@ -91,7 +97,8 @@
           ],
           "sub": "서울대 등 결의, 오늘 **거리집회**",
           "art": "A crowd of Korean university students seen from behind holding blank placards on a campus street at dawn, police buses lined up in the distance",
-          "scene": "protest"
+          "scene": "protest",
+          "img": "assets/ai/아침뉴스_1223/03_1.webp"
         },
         {
           "num": "8",
@@ -101,7 +108,8 @@
           ],
           "sub": "중국 **반격** 예고, 업계 대응 논의",
           "art": "Semiconductor wafers and a circuit board on a glowing table with cargo containers and a ship in the background",
-          "scene": "chip"
+          "scene": "chip",
+          "img": "assets/ai/아침뉴스_1223/03_2.webp"
         },
         {
           "num": "9",
@@ -111,7 +119,8 @@
           ],
           "sub": "그전엔 **미세먼지** 말썽",
           "art": "A hazy gray Seoul skyline at dawn with people in padded coats and scarves walking on a street, cold breath visible",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/아침뉴스_1223/03_3.webp"
         }
       ]
     },
