@@ -21,7 +21,8 @@
           ],
           "sub": "경찰 수색 결과 **특이사항 없어**",
           "art": "A Korean detention facility building at dawn with police cars parked outside and officers seen from behind, cold blue light",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/점심뉴스_1222/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "노동부·경찰, **원·하청** 현장 수사",
           "art": "A construction site of a large greenhouse structure with safety fences and investigators seen from behind, overcast sky",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1222/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "전직 경찰 **허위 종결** 추가 확인",
           "art": "A quiet police station desk with stacked case folders and a lamp, a Korean police officer seen from behind",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1222/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "마약·사기 피의자 **국내로 송환**",
           "art": "A chartered passenger airplane on an airport runway at daytime with police vehicles nearby",
-          "scene": "airplane"
+          "scene": "airplane",
+          "img": "assets/ai/점심뉴스_1222/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "부회장 **\"부족했다\"** 고개 숙여",
           "art": "A Korean office worker seen from behind looking at a laptop with a red warning glow in a dim office, credit cards on the desk",
-          "scene": "scam"
+          "scene": "scam",
+          "img": "assets/ai/점심뉴스_1222/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "내년 4월부터, 남부권 **최대 16.4원↓**",
           "art": "Electric transmission towers and a factory complex at sunset in the Korean countryside",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/점심뉴스_1222/02_3.webp"
         }
       ]
     },
