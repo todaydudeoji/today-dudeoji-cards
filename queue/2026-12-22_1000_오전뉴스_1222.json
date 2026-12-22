@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오전 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-22"
+  },
+  "caption": "📰 12월 22일 오전뉴스\n\n① 술자리 여성 2명 살해 50대 구속 송치\n② 순창 휴게소 추돌, 운전자 사망\n③ 당진 고교 실습동 화재, 인명피해 없어\n④ 선관위 직원 3명 구속영장 심사\n⑤ 내일 대학생 총궐기, 경찰 대책 회의\n⑥ 미국 반도체 수출통제법에 코스피 약세\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 뉴스1, 경향신문, 뉴시스, 동아일보, 충청투데이, 이투데이, YTN, 이데일리, MBC\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "술자리 여성 2명 살해",
+            "[[50대 송치]]"
+          ],
+          "sub": "**교제폭력 전력** 있던 50대, 구속 송치",
+          "art": "Police station corridor at morning, two detectives seen from behind escorting a person in a hooded jacket toward a police van, hands hidden",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "2",
+          "title": [
+            "순창 휴게소 추돌",
+            "[[운전자 사망]]"
+          ],
+          "sub": "승합차가 주차 **화물차 충돌**, 1명 숨져",
+          "art": "Highway rest area at dawn with a parked cargo truck and a crushed white van, police tape and a police car, officers seen from behind",
+          "scene": "accident"
+        },
+        {
+          "num": "3",
+          "title": [
+            "당진 고교 실습동",
+            "[[화재 발생]]"
+          ],
+          "sub": "**인명피해 없어**, 소방 진화 마쳐",
+          "art": "Fire trucks parked in front of a Korean high school workshop building with smoke rising in the morning, firefighters seen from behind",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "투표록 변조 혐의",
+            "[[선관위 3명 영장심사]]"
+          ],
+          "sub": "오늘 **구속 기로**, 윗선 개입 여부 주목",
+          "art": "Empty courthouse corridor with a wooden bench and a stack of paper folders, soft morning light, no people",
+          "scene": "court"
+        },
+        {
+          "num": "5",
+          "title": [
+            "대학생 총궐기",
+            "[[내일 열린다]]"
+          ],
+          "sub": "경찰 **인파관리 대책** 회의 소집",
+          "art": "Crowd of Korean university students seen from behind on a wide Seoul street in winter, police buses lined up, cold daylight",
+          "scene": "protest"
+        },
+        {
+          "num": "6",
+          "title": [
+            "미국 반도체 규제",
+            "[[코스피 약세]]"
+          ],
+          "sub": "수출통제법 통과에 **개장초 1%대** 하락",
+          "art": "Stock market trading screen with red falling arrows reflected in a Korean investor's glasses seen from behind, semiconductor chip on the desk",
+          "scene": "stock_down"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
