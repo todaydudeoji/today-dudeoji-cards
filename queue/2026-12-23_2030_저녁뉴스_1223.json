@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-23"
+  },
+  "caption": "📰 12월 23일 저녁뉴스\n\n① 대학생 5천여 명, 신촌에서 국회까지 행진\n② 피치, 한국 신용등급 AA- 유지\n③ 광명 안양천로 SUV 화재, 일대 정체\n④ 창원 예곡동 트레일러 전도, 운전자 중상\n⑤ 태안 해상 낚시터 화재, 3명 연기 흡입\n⑥ 음주운전 사고 전 야구선수, 1심 집행유예\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 조선일보, 연합뉴스, 연합뉴스TV, 머니투데이, MBC, 국제뉴스, 뉴시스, 미디어펜, 아시아뉴스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "대학생 5천명 행진",
+            "[[신촌에서 국회로]]"
+          ],
+          "sub": "탄핵소추 규탄, **국회까지 도보행진**",
+          "art": "Rear view of a large crowd of Korean university students walking along a city bridge at night with glowing phone lights, Han River and city skyline ahead, police buses at the roadside",
+          "scene": "protest"
+        },
+        {
+          "num": "2",
+          "title": [
+            "피치 한국 신용등급",
+            "[[AA- 유지]]"
+          ],
+          "sub": "전망은 안정적, 내년 성장률 **3.7%**",
+          "art": "A modern Seoul financial district at dusk with glass towers, a rising line of golden coins stacked on a desk in the foreground, calm and stable mood",
+          "scene": "money"
+        },
+        {
+          "num": "3",
+          "title": [
+            "광명 안양천로",
+            "[[SUV 화재 전소]]"
+          ],
+          "sub": "차량 불타 일대 **교통 정체**",
+          "art": "A burnt-out SUV on a riverside road at night with firefighters seen from behind spraying water, orange glow, traffic cones and stopped cars in the distance",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "창원 예곡동",
+            "[[트레일러 전도]]"
+          ],
+          "sub": "50대 운전자 **중상**, 도로 통제",
+          "art": "A large overturned trailer truck lying on its side on a city road at night, police car and ambulance with flashing lights, police tape, no people visible",
+          "scene": "accident"
+        },
+        {
+          "num": "5",
+          "title": [
+            "태안 해상 낚시터",
+            "[[좌대 화재]]"
+          ],
+          "sub": "4명 대피, **3명 연기 흡입**",
+          "art": "A small floating fishing platform on dark sea at night with smoke rising, a coast guard boat approaching with flashing lights, seen from a distance",
+          "scene": "fire"
+        },
+        {
+          "num": "6",
+          "title": [
+            "음주운전 사고",
+            "[[전 야구선수 집행유예]]"
+          ],
+          "sub": "1심서 **집행유예**, 합의 감안",
+          "art": "A Korean courthouse exterior in early evening, a judge's gavel and scales of justice statue in the foreground, quiet and solemn mood",
+          "scene": "court"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
