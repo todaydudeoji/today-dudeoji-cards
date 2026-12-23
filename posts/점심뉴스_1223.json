@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-23"
+  },
+  "caption": "📰 12월 23일 점심뉴스\n\n① 시흥 스펀지 공장 지게차 끼임 사고, 50대 운전자 숨져\n② 청주시, 환경미화원 사망사고 민관합동위 설치\n③ 현대카드 부회장, 개인정보 유출 사고 공개 사과\n④ 평택 화학창고 붕괴 계기, 경기도 31개 시군 점검\n⑤ 대법원장 탄핵소추 이후 서울고법 판사 첫 사직\n⑥ 방위사업청 다이어리 스티커 논란, 전량 회수·폐기\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 기호일보, 공뉴스, ESG경제, BBS불교방송, 경인뷰, 서남투데이\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "시흥 스펀지 공장",
+            "[[지게차 끼임 사고]]"
+          ],
+          "sub": "50대 운전자 **숨져**",
+          "art": "Inside a dim industrial factory warehouse, a forklift parked beside stacked foam blocks, yellow caution tape and a safety cone, an emergency worker seen from behind.",
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1223/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "청주 환경미화원",
+            "[[사망사고 공동조사]]"
+          ],
+          "sub": "시, **민관합동위** 설치",
+          "art": "A quiet residential street in Cheongju at dawn, a parked orange waste collection truck with warning lights, traffic cones around it.",
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1223/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "현대카드 부회장",
+            "[[해킹 사고 사과]]"
+          ],
+          "sub": "개인정보 유출에 **공개 사과**",
+          "art": "A dim corporate office at night, rows of computer monitors with a red warning glow, an office worker seen from behind at a desk.",
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1223/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "평택 화학창고 붕괴",
+            "[[31개 시군 점검]]"
+          ],
+          "sub": "경기도 **화학사고** 대응 확인",
+          "art": "A collapsed warehouse structure in winter daylight, yellow police tape and a fire engine in front, firefighters seen from behind.",
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1223/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "대법원장 탄핵소추",
+            "[[서울고법 판사 사직]]"
+          ],
+          "sub": "소추 이후 **첫 사직**",
+          "art": "A grand courthouse building exterior on a cold winter afternoon, a judge in a robe seen from behind walking down the steps carrying a box.",
+          "scene": "court",
+          "img": "assets/ai/점심뉴스_1223/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "방위사업청 다이어리",
+            "[[스티커 전량 회수]]"
+          ],
+          "sub": "중국·러시아 무기 논란 **폐기**",
+          "art": "A stack of planner diaries and a sheet of colorful stickers on an office desk, a government employee seen from behind putting them into a recycling box.",
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1223/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
