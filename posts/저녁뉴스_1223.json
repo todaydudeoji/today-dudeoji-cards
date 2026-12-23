@@ -21,7 +21,8 @@
           ],
           "sub": "탄핵소추 규탄, **국회까지 도보행진**",
           "art": "Rear view of a large crowd of Korean university students walking along a city bridge at night with glowing phone lights, Han River and city skyline ahead, police buses at the roadside",
-          "scene": "protest"
+          "scene": "protest",
+          "img": "assets/ai/저녁뉴스_1223/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "전망은 안정적, 내년 성장률 **3.7%**",
           "art": "A modern Seoul financial district at dusk with glass towers, a rising line of golden coins stacked on a desk in the foreground, calm and stable mood",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/저녁뉴스_1223/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "차량 불타 일대 **교통 정체**",
           "art": "A burnt-out SUV on a riverside road at night with firefighters seen from behind spraying water, orange glow, traffic cones and stopped cars in the distance",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/저녁뉴스_1223/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "50대 운전자 **중상**, 도로 통제",
           "art": "A large overturned trailer truck lying on its side on a city road at night, police car and ambulance with flashing lights, police tape, no people visible",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/저녁뉴스_1223/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "4명 대피, **3명 연기 흡입**",
           "art": "A small floating fishing platform on dark sea at night with smoke rising, a coast guard boat approaching with flashing lights, seen from a distance",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/저녁뉴스_1223/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "1심서 **집행유예**, 합의 감안",
           "art": "A Korean courthouse exterior in early evening, a judge's gavel and scales of justice statue in the foreground, quiet and solemn mood",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/저녁뉴스_1223/02_3.webp"
         }
       ]
     },
