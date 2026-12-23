@@ -1,0 +1,136 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오늘의 이슈 [[TOP9]]"
+    ],
+    "date": "2026-12-24"
+  },
+  "caption": "📰 12월 24일 아침뉴스\n\n① 성탄 휴전 직전 러·우크라 난타전, 우크라서 17명 사망\n② 페루 산사태 54명 사망, 파라과이 재앙 선포\n③ 고속도로 승합차 화재, 시민이 운전자 구조\n④ 서소문 고가 붕괴 재발 방지, 철도 안전 개편\n⑤ 이라크, 유조선 피격 조사단 이란 파견 지시\n⑥ 김명수 前합참의장 내란 가담 1심 선고\n⑦ 미중 무역휴전 내년 7월까지 연장 합의\n⑧ 최태원·노소영 재산분할 재상고심 결론\n⑨ 크리스마스 이브 짙은 안개, 비·눈과 기온 하락\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 뉴시스, 뉴스1, 머니투데이, KBS, 한겨레, 더팩트\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "성탄 휴전 직전,",
+            "[[우크라 공습 17명 사망]]"
+          ],
+          "sub": "러·우크라 **난타전**, 휴전 앞두고 피해",
+          "art": "A snowy Ukrainian city street at dusk with emergency workers seen from behind near a damaged apartment block, smoke rising",
+          "scene": "ambulance"
+        },
+        {
+          "num": "2",
+          "title": [
+            "남미 엘니뇨 강타,",
+            "[[페루 산사태 54명 사망]]"
+          ],
+          "sub": "파라과이는 **재앙 선포**",
+          "art": "A muddy landslide covering a mountain road in Peru with rescue workers seen from behind, heavy rain clouds",
+          "scene": "rain"
+        },
+        {
+          "num": "3",
+          "title": [
+            "고속도로 승합차 화재,",
+            "[[시민이 운전자 구조]]"
+          ],
+          "sub": "가드레일 충돌 뒤 불, **시민 구조**",
+          "art": "A burned-out van beside a highway guardrail at night with firefighters seen from behind and flashing lights",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "서소문 고가 붕괴 재발 막는다,",
+            "[[철도 안전 개편]]"
+          ],
+          "sub": "작업 실시간 공유·**탈선 제동장치**",
+          "art": "Railway workers in safety vests seen from behind inspecting tracks beneath an elevated rail bridge at dawn",
+          "scene": "accident"
+        },
+        {
+          "num": "5",
+          "title": [
+            "이라크, 유조선 피격",
+            "[[이란에 조사단 파견]]"
+          ],
+          "sub": "피격 배후 **조사 지시**",
+          "art": "A large oil tanker ship at sea at dusk with a small patrol boat nearby, orange sky",
+          "scene": "investigation"
+        },
+        {
+          "num": "6",
+          "title": [
+            "김명수 前합참의장",
+            "[[내란 가담 1심 선고]]"
+          ],
+          "sub": "특검 **징역 15년** 구형",
+          "art": "A Korean courthouse exterior in early morning light with a gavel on a wooden desk in the foreground",
+          "scene": "court"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "7",
+          "title": [
+            "미중 무역휴전",
+            "[[내년 7월까지 연장]]"
+          ],
+          "sub": "미 재무 **6개월 연장** 합의",
+          "art": "Two shipping container cranes at a busy harbor at sunrise with cargo ships, calm sea",
+          "scene": "globe"
+        },
+        {
+          "num": "8",
+          "title": [
+            "최태원·노소영 재산분할",
+            "[[재상고심 결론]]"
+          ],
+          "sub": "**9년 법정다툼** 끝나나",
+          "art": "A Korean Supreme Court style building at dawn with stone steps and a lone office worker seen from behind",
+          "scene": "court"
+        },
+        {
+          "num": "9",
+          "title": [
+            "크리스마스 이브 출근길",
+            "[[짙은 안개·비·눈]]"
+          ],
+          "sub": "내일부터 **기온 큰 폭 하락**",
+          "art": "A foggy Korean city street in the early morning with commuters seen from behind holding umbrellas, light snow",
+          "scene": "snow"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "오늘 기억할 것",
+      "heading": [
+        "오늘의 [[체크]]"
+      ],
+      "items": [
+        "출근길 짙은 안개 서행",
+        "비·눈 소식, 우산 챙기기",
+        "내일부터 기온 큰 폭 하락",
+        "크리스마스 불조심"
+      ],
+      "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
