@@ -1,0 +1,137 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "오늘의 이슈 [[TOP9]]"
+  ],
+  "date": "2026-12-25"
+ },
+ "caption": "📰 12월 25일 아침뉴스\n\n① 관세사 수석 합격자 AI 부정행위 의혹 수사\n② 효성 전 회장 사망 경위, 병원 압수수색\n③ 서대문 빌라 화재 20대 여성 구속송치\n④ 원주 음주운전 사고로 1명 사망\n⑤ 순천 사료공장 폭발, 작업자 2명 사망\n⑥ 싱가포르 버스 질주, 차량 45대 추돌\n⑦ 콩고 킨샤사 홍수로 115명 사망\n⑧ 연세대 서버 해킹, 랜섬웨어 수사\n⑨ 트럼프, 쿠바 공격 여부 몇 주 안에 판단\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, MBC, KBS, SBS, YTN, 한겨레, 경향신문, 동아일보, 머니투데이, 문화일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "관세사 시험 수석",
+      "[[AI 부정행위 의혹]]"
+     ],
+     "sub": "경찰, 수석 합격자 **수사 착수**",
+     "art": "A quiet exam hall with rows of empty desks and a laptop on one desk, soft morning light, a Korean examinee seen from behind",
+     "scene": "investigation"
+    },
+    {
+     "num": "2",
+     "title": [
+      "효성 전 회장 사망",
+      "[[병원 압수수색]]"
+     ],
+     "sub": "약물 투여 경위 **의료진 입건**",
+     "art": "Police evidence boxes carried out of a large hospital building by officers seen from behind, cold morning light",
+     "scene": "investigation"
+    },
+    {
+     "num": "3",
+     "title": [
+      "서대문 빌라 화재",
+      "[[방화 혐의 송치]]"
+     ],
+     "sub": "2명 사망, 20대 여성 **구속송치**",
+     "art": "A burnt-out apartment building exterior at dawn with police tape and a fire truck parked in front",
+     "scene": "fire"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "원주 음주운전 사고",
+      "[[1명 숨져]]"
+     ],
+     "sub": "성탄절 전날 중앙선 침범 **참변**",
+     "art": "A dark road at night with a police car, flashing lights and orange traffic cones, an ambulance in the distance",
+     "scene": "accident"
+    },
+    {
+     "num": "5",
+     "title": [
+      "순천 사료공장 폭발",
+      "[[작업자 2명 사망]]"
+     ],
+     "sub": "원인 **조사 중**",
+     "art": "A factory building at dusk with fire trucks parked outside and firefighters seen from behind, thin smoke rising",
+     "scene": "fire"
+    },
+    {
+     "num": "6",
+     "title": [
+      "싱가포르 버스 질주",
+      "[[차량 45대 추돌]]"
+     ],
+     "sub": "운전자는 **경찰에 사살**",
+     "art": "A city street with many crashed cars in a row and a police car with flashing lights, empty of people, evening",
+     "scene": "accident"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "7",
+     "title": [
+      "콩고 킨샤사 홍수",
+      "[[115명 사망]]"
+     ],
+     "sub": "에볼라 확산 중 **폭우 참사**",
+     "art": "A flooded city street in Africa with muddy brown water up to the doors of low houses, rescue boat, gray sky",
+     "scene": "rain"
+    },
+    {
+     "num": "8",
+     "title": [
+      "연세대 서버 해킹",
+      "[[랜섬웨어 수사]]"
+     ],
+     "sub": "경찰, 공격 여부 **조사 중**",
+     "art": "A dim university server room with rows of server racks and a red warning light, a silhouette of a technician seen from behind",
+     "scene": "investigation"
+    },
+    {
+     "num": "9",
+     "title": [
+      "트럼프 쿠바 발언",
+      "[[몇 주 안에 판단]]"
+     ],
+     "sub": "공격 여부 **결정 보류**",
+     "art": "A calm Caribbean harbor at sunrise with gray naval ships on the horizon, no people",
+     "scene": "globe"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "label": "오늘 기억할 것",
+   "heading": [
+    "오늘의 [[체크]]"
+   ],
+   "items": [
+    "성탄절, 충남·전라·제주 눈",
+    "강풍·너울 유의하기",
+    "음주운전 절대 금물",
+    "연말 해킹·피싱 조심",
+    "귀가 전 화기 점검"
+   ],
+   "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
