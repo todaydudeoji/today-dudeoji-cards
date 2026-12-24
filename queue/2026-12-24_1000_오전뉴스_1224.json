@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2026-12-24" },
+  "caption": "📰 12월 24일 오전뉴스\n\n① 서대문 빌라 화재, 20대 주민 방화 혐의로 구속 송치\n② 경기남부경찰, 도박자금 2천300억 원 세탁한 6명 검거\n③ 합천 돼지농장 불, 440여 마리 폐사\n④ 흉기난동 제압한 시민 5명 대통령 표창\n⑤ 개혁신당, 대법원장 탄핵 저지 첫 당론 채택\n⑥ 내년 대학 등록금 법정 인상한도 2.84%\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 동아일보, 조선일보, YTN\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["서대문 빌라 화재,", "[[20대 방화 혐의 송치]]"], "sub": "2명 사망, 경찰 **고의성 판단**", "art": "A burned-out apartment building in a Korean university neighborhood in the morning, police tape across the entrance, a fire engine parked nearby, seen from behind.", "scene": "fire" },
+      { "num": "2", "title": ["도박자금 2천300억,", "[[세탁 일당 6명 검거]]"], "sub": "10~20대 6명, **경기남부경찰**", "art": "Back view of two police officers walking toward a police car at night in a city street, evidence boxes on a table, dim blue lighting.", "scene": "handcuffs" },
+      { "num": "3", "title": ["합천 돼지농장 불,", "[[440여 마리 폐사]]"], "sub": "재산 피해 **1억 원** 추산", "art": "A pig farm building with smoke rising, a fire engine and firefighters seen from behind in a rural Korean area on a cold morning.", "scene": "fire" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["흉기난동 제압한", "[[용감한 시민 표창]]"], "sub": "시민 5명 **대통령 표창**", "art": "Back view of five ordinary Korean citizens standing in a row in a ceremony room, a medal box on a table, warm lighting.", "scene": "police" },
+      { "num": "5", "title": ["개혁신당 첫 당론,", "[[대법원장 탄핵 저지]]"], "sub": "파면 저지 **당론 채택**", "art": "The National Assembly building of Korea in the morning with a few empty podiums in a meeting hall, soft light, no people's faces.", "scene": "assembly" },
+      { "num": "6", "title": ["내년 대학 등록금,", "[[법정 인상한도 2.84%]]"], "sub": "올해보다 **0.35%p 낮아져**", "art": "A university campus in winter with a Korean student walking away from the camera, holding a notebook near a brick lecture hall.", "scene": "money" } ] },
+    { "type": "follow" }
+  ]
+}
