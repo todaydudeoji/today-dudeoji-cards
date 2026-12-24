@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-24"
+  },
+  "caption": "📰 12월 24일 오후뉴스\n\n① 효성 명예회장 사망 관련, 서울대병원 압수수색·의료진 입건\n② 세종 중학교 흉기 사건 피의자 보복살인 혐의 구속기소\n③ 순천 목욕탕 건식사우나 화재, 이용객 10여명 대피\n④ 몸싸움 상대를 엘리베이터 통로로 추락시킨 20대 구속 송치\n⑤ 대법원, 최태원 회장 노소영 관장에 9,440억 지급 확정\n⑥ 김명수 前합참의장 내란 가담 혐의 1심 무죄\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 경기일보, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "효성 명예회장 사망,",
+            "[[서울대병원 압수수색]]"
+          ],
+          "sub": "의료진 수사, **살인 혐의 입건**",
+          "art": "A hospital corridor at dusk with two investigators seen from behind carrying evidence boxes, a police car parked outside the glass doors.",
+          "scene": "investigation",
+          "img": "assets/ai/오후뉴스_1224/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "세종 중학교 흉기 사건,",
+            "[[피의자 구속기소]]"
+          ],
+          "sub": "검찰, **보복살인 혐의** 적용",
+          "art": "A quiet school gate in the late afternoon with police tape across the entrance and a police car, an officer seen from behind.",
+          "scene": "handcuffs",
+          "img": "assets/ai/오후뉴스_1224/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "순천 목욕탕 사우나서 불,",
+            "[[10여명 대피 소동]]"
+          ],
+          "sub": "건식사우나 화재, **이용객 대피**",
+          "art": "A small public bathhouse building on a winter afternoon with thin smoke from a window, a fire engine and firefighters seen from behind.",
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1224/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "몸싸움 끝 엘리베이터 통로 추락,",
+            "[[20대 구속 송치]]"
+          ],
+          "sub": "상대방 추락시킨 **20대 구속**",
+          "art": "A building lobby with a closed elevator door and yellow police tape, a police officer seen from behind, evidence marker on the floor.",
+          "scene": "police",
+          "img": "assets/ai/오후뉴스_1224/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "최태원·노소영 재산분할,",
+            "[[9,440억 지급 확정]]"
+          ],
+          "sub": "대법원, **9년 공방 마무리**",
+          "art": "A Korean courthouse exterior at midday with a judge's gavel on a wooden desk in the foreground, no people.",
+          "scene": "court",
+          "img": "assets/ai/오후뉴스_1224/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "김명수 前합참의장,",
+            "[[내란 가담 1심 무죄]]"
+          ],
+          "sub": "법원, **무죄 선고**",
+          "art": "A courtroom interior with an empty witness stand and scales of justice on the bench, warm afternoon light, no faces.",
+          "scene": "court",
+          "img": "assets/ai/오후뉴스_1224/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
