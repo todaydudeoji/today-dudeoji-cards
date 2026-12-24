@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-24"
+  },
+  "caption": "📰 12월 24일 저녁뉴스\n\n① 파키스탄 장례식장 자살폭탄 테러, 최소 27명 사망\n② 서울대병원 환자 개인정보, 결제 위탁업체 해킹으로 유출\n③ 안산 아파트 공사장서 60대 덤프트럭 운전자 사망\n④ 우리은행 베트남법인 10억원대 금융사고\n⑤ 대법원장 탄핵 반대 대학생 학생총회 계속\n⑥ 성탄절 서해안 대설, 빙판길 주의\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 한겨레, KBS, MBC, YTN, 뉴스1, 뉴시스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "파키스탄 장례식장",
+            "[[자살폭탄 테러]]"
+          ],
+          "sub": "최소 **27명 사망**",
+          "art": "A quiet empty street in front of a mourning hall at dusk in a South Asian city, ambulances with flashing lights and rescue workers seen from behind, no people's faces",
+          "scene": "ambulance",
+          "img": "assets/ai/저녁뉴스_1224/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "서울대병원 환자정보",
+            "[[결제업체 해킹으로 유출]]"
+          ],
+          "sub": "카드결제 위탁업체 **해킹** 피해",
+          "art": "A hospital reception counter with a card payment terminal in a dim lobby, a glowing red warning shield over a computer screen without any text, no faces",
+          "scene": "investigation",
+          "img": "assets/ai/저녁뉴스_1224/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "안산 아파트 공사장",
+            "[[자재에 깔려 60대 사망]]"
+          ],
+          "sub": "하역 중 덤프트럭 운전자 **숨져**",
+          "art": "An apartment construction site in the afternoon, a dump truck parked with stacked building materials, a firefighter seen from behind near yellow caution tape",
+          "scene": "accident",
+          "img": "assets/ai/저녁뉴스_1224/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "우리은행 베트남법인",
+            "[[10억대 금융사고]]"
+          ],
+          "sub": "비정상 자금이체 **조사 중**",
+          "art": "A bank branch building at night in a Vietnamese city with glowing windows, a Korean office worker seen from behind looking at a laptop, coins and banknotes floating",
+          "scene": "money",
+          "img": "assets/ai/저녁뉴스_1224/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "대법원장 탄핵 반대",
+            "[[대학생 학생총회 확산]]"
+          ],
+          "sub": "대학가 학생총회 **계속 이어져**",
+          "art": "A crowd of university students seen from behind on a campus plaza at dusk holding candle-like lights, bare winter trees and campus buildings",
+          "scene": "protest",
+          "img": "assets/ai/저녁뉴스_1224/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "성탄절 서해안",
+            "[[대설 뒤 한파]]"
+          ],
+          "sub": "충청·전라·제주 **눈**, 빙판길 주의",
+          "art": "A snowy Christmas Eve street in a Korean town with falling snow, cars with headlights driving slowly, an icy road and warm lit shop windows, no signs",
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1224/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
