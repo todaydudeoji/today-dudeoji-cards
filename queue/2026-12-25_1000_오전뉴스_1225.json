@@ -1,0 +1,87 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "오전 이슈 [[TOP6]]"
+  ],
+  "date": "2026-12-25"
+ },
+ "caption": "📰 12월 25일 오전뉴스\n\n① 진도 해상 선박 충돌, 벙커C유 유출\n② 수도권2순환고속도로 추돌 사고로 트럭 운전자 숨져\n③ 당진 우드펠릿 제조업체 화재, 창고 1동 전소\n④ 대법원장 탄핵 규탄 대학 학생총회 잇따라 예고\n⑤ 트럼프 칩통제법 서명, 중국 단호 대응 입장\n⑥ 성탄절 눈·한파, 내일 아침 최저 영하 16도\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "진도 해상서 선박 충돌,",
+      "[[기름 유출 확인]]"
+     ],
+     "sub": "화물선끼리 부딪쳐 **벙커C유 유출**",
+     "art": "A foggy sea at dawn off a Korean island with two cargo ships close together, a coast guard boat and floating oil boom on the water, seen from a distance.",
+     "scene": "accident"
+    },
+    {
+     "num": "2",
+     "title": [
+      "수도권2순환고속도로",
+      "[[추돌 트럭 운전자 숨져]]"
+     ],
+     "sub": "레미콘차 추돌한 **트럭 운전자 사망**",
+     "art": "A highway at early morning with a stopped truck and a concrete mixer truck, police cones and a police car with flashing lights, officers seen from behind.",
+     "scene": "accident"
+    },
+    {
+     "num": "3",
+     "title": [
+      "당진 우드펠릿 공장",
+      "[[창고 1동 전소]]"
+     ],
+     "sub": "새벽 화재, 불길 잡고 **원인 확인 중**",
+     "art": "A wood pellet factory warehouse burning at night with firefighters seen from behind spraying water, fire trucks with flashing lights, smoke rising.",
+     "scene": "fire"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "대법원장 탄핵 규탄",
+      "[[대학가 학생총회 예고]]"
+     ],
+     "sub": "명지대·충청권 등 **28~29일 개최**",
+     "art": "A quiet Korean university campus plaza in winter with a crowd of students seen from behind gathered in front of a lecture hall.",
+     "scene": "protest"
+    },
+    {
+     "num": "5",
+     "title": [
+      "트럼프, 칩통제법 서명",
+      "[[中 단호대응 예고]]"
+     ],
+     "sub": "휴전 연장 하루 만에 **미중 갈등**",
+     "art": "A semiconductor chip on a circuit board split by a dividing line, with a large shipping container port in the background at dusk.",
+     "scene": "chip"
+    },
+    {
+     "num": "6",
+     "title": [
+      "성탄절 눈·강추위,",
+      "[[내일 최저 -16도]]"
+     ],
+     "sub": "전북 최대 30㎝, **전국 영하권**",
+     "art": "A snowy Korean street on Christmas day with a few people in thick coats and scarves walking away, snow falling, bare trees.",
+     "scene": "snow"
+    }
+   ]
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
