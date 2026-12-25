@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-25"
+  },
+  "caption": "📰 12월 25일 점심뉴스\n\n① 태안 침몰 해광호 실종 선원, 신안서 발견\n② '클롭' 랜섬웨어 조직원 국내 송환\n③ 진도 선박 충돌, 교차항행 중 후미추돌로 발생\n④ 남양주 덕릉터널 마을버스 단독사고, 3명 중상\n⑤ 미국·일본, 주일미군 분담금 57% 증액 합의\n⑥ 성탄절 연휴 한파 위기경보 '주의'로 격상\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 동아일보, 뉴시스, MBC, 경향신문, 한국경제, 기호일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "태안 침몰 해광호",
+            "[[실종 선원 발견]]"
+          ],
+          "sub": "신안 해상서 **시신 수습**",
+          "art": "A calm gray winter sea near a Korean island coast, a coast guard boat with orange lifebuoys moving slowly under an overcast sky, seen from the shore.",
+          "scene": "accident"
+        },
+        {
+          "num": "2",
+          "title": [
+            "클롭 랜섬웨어 조직원",
+            "[[국내 송환]]"
+          ],
+          "sub": "대학·기업 공격 혐의, **20개국 공조**",
+          "art": "Back view of two Korean police officers walking an unseen person through an airport arrivals corridor, evening light, a rolling luggage cart nearby.",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "3",
+          "title": [
+            "진도 선박 충돌",
+            "[[후미추돌로 발생]]"
+          ],
+          "sub": "교차항행 중 부딪쳐 **방제 난항**",
+          "art": "Rough gray sea off a Korean island in bad weather, a coast guard vessel and floating oil boom near two cargo ships, waves and wind.",
+          "scene": "accident"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "남양주 덕릉터널",
+            "[[마을버스 단독사고]]"
+          ],
+          "sub": "승객 다수 다쳐 **3명 중상**",
+          "art": "Inside a road tunnel at night, a small village bus stopped beside the wall, an ambulance and a fire truck with flashing lights, rescuers seen from behind.",
+          "scene": "ambulance"
+        },
+        {
+          "num": "5",
+          "title": [
+            "미국·일본 주일미군",
+            "[[분담금 57% 증액]]"
+          ],
+          "sub": "5년간 1조6천600억엔 **합의**",
+          "art": "A Japanese naval base harbor at dusk with a gray military ship and cranes, a calculator and stacks of coins in the foreground.",
+          "scene": "money"
+        },
+        {
+          "num": "6",
+          "title": [
+            "성탄절 한파 위기경보",
+            "[[‘주의’로 격상]]"
+          ],
+          "sub": "장시간 야외활동 **자제 당부**",
+          "art": "A snowy Korean city street on Christmas, a person in a thick padded coat and scarf seen from behind walking with breath steam, thermometer showing freezing weather.",
+          "scene": "snow"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
