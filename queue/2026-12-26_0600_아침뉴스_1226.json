@@ -1,0 +1,137 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오늘의 이슈 [[TOP9]]"
+    ],
+    "date": "2026-12-26"
+  },
+  "caption": "📰 12월 26일 아침뉴스\n\n① 지리산 성삼재 눈길 차량 5대 고립, 10명 구조\n② 정읍 가구 포장공장 화재\n③ 목포서 제설차 넘어져 40대 2명 경상\n④ 나이지리아 성탄절 구호품 현장서 최소 19명 압사\n⑤ 칠레 구리광산 산성용액 유출\n⑥ 핀란드 영공 격추 비행체, 러 미사일 추정\n⑦ 푸틴, 내년 28만6천명 징집령 서명\n⑧ 페루 산사태 사망자 최소 73명\n⑨ 전북 서해안 최대 20㎝ 폭설\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 뉴스1\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "지리산 성삼재 눈길,",
+            "[[차량 5대 고립]]"
+          ],
+          "sub": "한때 고립된 **10명 구조**",
+          "art": "A snowy mountain road at night with several cars stopped in deep snow and rescue workers seen from behind with flashlights",
+          "scene": "snow"
+        },
+        {
+          "num": "2",
+          "title": [
+            "정읍 가구 포장공장",
+            "[[화재 발생]]"
+          ],
+          "sub": "담배꽁초 **부주의 추정**",
+          "art": "A furniture packaging factory at night with flames and smoke and a fire truck outside, firefighters seen from behind",
+          "scene": "fire"
+        },
+        {
+          "num": "3",
+          "title": [
+            "목포서 제설차 넘어져",
+            "[[40대 2명 경상]]"
+          ],
+          "sub": "눈길 작업 중 **전복 사고**",
+          "art": "A snowplow truck tipped over on a snowy road at night with police tape and a rescue vehicle with flashing lights",
+          "scene": "accident"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "나이지리아 구호품 현장",
+            "[[최소 19명 압사]]"
+          ],
+          "sub": "성탄절 **구호품 받으려다**",
+          "art": "A crowded dusty open-air distribution site at dawn, empty sandals and sacks on the ground, an ambulance in the distance, no faces",
+          "scene": "ambulance"
+        },
+        {
+          "num": "5",
+          "title": [
+            "칠레 구리광산",
+            "[[산성용액 유출]]"
+          ],
+          "sub": "농경지 **3만2천㏊ 영향**",
+          "art": "A large copper mine in a dry valley with a leaking pipe and farmland below, a worker in a helmet seen from behind",
+          "scene": "investigation"
+        },
+        {
+          "num": "6",
+          "title": [
+            "핀란드 영공 격추 비행체,",
+            "[[러 미사일 추정]]"
+          ],
+          "sub": "폭발물 탑재 **가능성 제기**",
+          "art": "A night sky over a snowy forest with a small missile-like flying object streaking and a radar tower in the distance",
+          "scene": "airplane"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "7",
+          "title": [
+            "푸틴, 내년 징집령",
+            "[[28만6천명 서명]]"
+          ],
+          "sub": "성탄 휴전 중에도 **서명**",
+          "art": "A government office desk at night with a signed paper stack and a stamp, a window showing snowy domes in the distance, no people",
+          "scene": "globe"
+        },
+        {
+          "num": "8",
+          "title": [
+            "페루 산사태 사망자",
+            "[[최소 73명으로 늘어]]"
+          ],
+          "sub": "성탄절에도 **실종자 수색**",
+          "art": "A muddy mountain village buried by a landslide after heavy rain, rescue workers with shovels seen from behind",
+          "scene": "rain"
+        },
+        {
+          "num": "9",
+          "title": [
+            "전북 서해안 강추위,",
+            "[[최대 20㎝ 폭설]]"
+          ],
+          "sub": "충남·호남·제주 **눈 계속**",
+          "art": "A Korean coastal town street covered in heavy snowfall at dawn with a snowplow and bare trees",
+          "scene": "snow"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "오늘 기억할 것",
+      "heading": [
+        "오늘의 [[체크]]"
+      ],
+      "items": [
+        "아침 최저 -16도 한파",
+        "서해안·제주 눈길 주의",
+        "결빙 구간 서행 운전",
+        "겹겹이 따뜻하게 입기",
+        "노로바이러스 손씻기"
+      ],
+      "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
