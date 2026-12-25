@@ -21,7 +21,8 @@
           ],
           "sub": "한때 고립된 **10명 구조**",
           "art": "A snowy mountain road at night with several cars stopped in deep snow and rescue workers seen from behind with flashlights",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/아침뉴스_1226/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "담배꽁초 **부주의 추정**",
           "art": "A furniture packaging factory at night with flames and smoke and a fire truck outside, firefighters seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/아침뉴스_1226/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "눈길 작업 중 **전복 사고**",
           "art": "A snowplow truck tipped over on a snowy road at night with police tape and a rescue vehicle with flashing lights",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/아침뉴스_1226/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "성탄절 **구호품 받으려다**",
           "art": "A crowded dusty open-air distribution site at dawn, empty sandals and sacks on the ground, an ambulance in the distance, no faces",
-          "scene": "ambulance"
+          "scene": "ambulance",
+          "img": "assets/ai/아침뉴스_1226/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "농경지 **3만2천㏊ 영향**",
           "art": "A large copper mine in a dry valley with a leaking pipe and farmland below, a worker in a helmet seen from behind",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/아침뉴스_1226/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "폭발물 탑재 **가능성 제기**",
           "art": "A night sky over a snowy forest with a small missile-like flying object streaking and a radar tower in the distance",
-          "scene": "airplane"
+          "scene": "airplane",
+          "img": "assets/ai/아침뉴스_1226/02_3.webp"
         }
       ]
     },
@@ -91,7 +97,8 @@
           ],
           "sub": "성탄 휴전 중에도 **서명**",
           "art": "A government office desk at night with a signed paper stack and a stamp, a window showing snowy domes in the distance, no people",
-          "scene": "globe"
+          "scene": "globe",
+          "img": "assets/ai/아침뉴스_1226/03_1.webp"
         },
         {
           "num": "8",
@@ -101,7 +108,8 @@
           ],
           "sub": "성탄절에도 **실종자 수색**",
           "art": "A muddy mountain village buried by a landslide after heavy rain, rescue workers with shovels seen from behind",
-          "scene": "rain"
+          "scene": "rain",
+          "img": "assets/ai/아침뉴스_1226/03_2.webp"
         },
         {
           "num": "9",
@@ -111,7 +119,8 @@
           ],
           "sub": "충남·호남·제주 **눈 계속**",
           "art": "A Korean coastal town street covered in heavy snowfall at dawn with a snowplow and bare trees",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/아침뉴스_1226/03_3.webp"
         }
       ]
     },
