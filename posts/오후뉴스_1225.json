@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-25"
+  },
+  "caption": "📰 12월 25일 오후뉴스\n\n① 장흥 주택 화재, 어린이 3남매 숨져\n② 관세청 세관신고 웹 해킹, 86만 명 정보 유출 추정\n③ 남아공 축구대회 중 낙뢰, 6명 사망\n④ 소래철교 추락 실종자, 열흘 만에 발견\n⑤ 탄핵소추단, 헌재에 주 2~3회 집중심리 요청\n⑥ 제주 산지 대설주의보·강풍경보\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 한국경제, 뉴스핌, KBS, SBS, 동아일보, 한국일보, MBC\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "장흥 주택 화재로",
+            "[[어린이 3남매 숨져]]"
+          ],
+          "sub": "성탄절 낮 불, **3명 사망**",
+          "art": "A small old wooden house in a quiet rural Korean village on a winter day, charred roof and walls, yellow police tape across the yard, a fire truck parked behind, seen from behind.",
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1225/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "세관신고 웹 해킹",
+            "[[86만 명 정보 유출]]"
+          ],
+          "sub": "관세청 **유출 추정** 발표",
+          "art": "A traveler's back view at an airport customs hall holding a smartphone, a large glowing red padlock broken open floating over a dark digital background of data streams.",
+          "scene": "investigation",
+          "img": "assets/ai/오후뉴스_1225/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "남아공 축구대회 중",
+            "[[낙뢰로 6명 사망]]"
+          ],
+          "sub": "11명 이상 **부상**",
+          "art": "An empty grass football field in South Africa under a dark stormy sky, a bright lightning bolt striking near the goalposts, scattered football and a first-aid kit on the grass.",
+          "scene": "rain",
+          "img": "assets/ai/오후뉴스_1225/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "소래철교 추락 실종자",
+            "[[열흘 만에 발견]]"
+          ],
+          "sub": "교각 인근서 **숨진 채**",
+          "art": "A long old railway bridge over a gray tidal flat at dusk in winter, a Korean coast guard boat and rescue workers seen from behind near the bridge pillars, rescue lights glowing.",
+          "scene": "investigation",
+          "img": "assets/ai/오후뉴스_1225/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "탄핵소추단 헌재에",
+            "[[주 2~3회 집중심리]]"
+          ],
+          "sub": "조희대 탄핵심판 **신속 진행 요청**",
+          "art": "The exterior of a grand stone courthouse building in Seoul on a cold winter morning, empty plaza with bare trees, a few people in coats walking away seen from behind.",
+          "scene": "court",
+          "img": "assets/ai/오후뉴스_1225/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "제주 산지 대설주의보",
+            "[[강풍경보까지]]"
+          ],
+          "sub": "서해·남해 **풍랑경보** 이어져",
+          "art": "A snow-covered Hallasan mountain slope on Jeju island with strong wind blowing snow sideways, bare trees bending, gray stormy sky, a lone road with a car's rear lights.",
+          "scene": "snow",
+          "img": "assets/ai/오후뉴스_1225/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
