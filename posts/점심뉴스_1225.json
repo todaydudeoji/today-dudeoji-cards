@@ -21,7 +21,8 @@
           ],
           "sub": "신안 해상서 **시신 수습**",
           "art": "A calm gray winter sea near a Korean island coast, a coast guard boat with orange lifebuoys moving slowly under an overcast sky, seen from the shore.",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1225/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "대학·기업 공격 혐의, **20개국 공조**",
           "art": "Back view of two Korean police officers walking an unseen person through an airport arrivals corridor, evening light, a rolling luggage cart nearby.",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/점심뉴스_1225/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "교차항행 중 부딪쳐 **방제 난항**",
           "art": "Rough gray sea off a Korean island in bad weather, a coast guard vessel and floating oil boom near two cargo ships, waves and wind.",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1225/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "승객 다수 다쳐 **3명 중상**",
           "art": "Inside a road tunnel at night, a small village bus stopped beside the wall, an ambulance and a fire truck with flashing lights, rescuers seen from behind.",
-          "scene": "ambulance"
+          "scene": "ambulance",
+          "img": "assets/ai/점심뉴스_1225/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "5년간 1조6천600억엔 **합의**",
           "art": "A Japanese naval base harbor at dusk with a gray military ship and cranes, a calculator and stacks of coins in the foreground.",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/점심뉴스_1225/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "장시간 야외활동 **자제 당부**",
           "art": "A snowy Korean city street on Christmas, a person in a thick padded coat and scarf seen from behind walking with breath steam, thermometer showing freezing weather.",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/점심뉴스_1225/02_3.webp"
         }
       ]
     },
