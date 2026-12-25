@@ -1,0 +1,87 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "저녁 이슈 [[TOP6]]"
+  ],
+  "date": "2026-12-25"
+ },
+ "caption": "📰 12월 25일 저녁뉴스\n\n① 송파 빌라 화재, 7명 부상\n② 부산 해운대 택시 사고, 8명 중경상\n③ 네이버클라우드 공공기관용 서비스 해킹, 관리자 정보 유출\n④ 청주·충주 구제역 추가 확인\n⑤ 거제 조선업체 40대 근로자 추락사\n⑥ 러·우크라 성탄 휴전 이틀째 불안\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, MBC, KBS, 뉴시스, 경향신문, 한국경제, 한겨레, 노컷뉴스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "송파 빌라 화재로",
+      "[[7명 부상]]"
+     ],
+     "sub": "주민 21명 구조, **2시간 만에 완진**",
+     "art": "A seven-story Korean apartment-style villa building at dusk with scorched windows, firefighters and fire trucks seen from behind, wet street, orange emergency lights.",
+     "scene": "fire"
+    },
+    {
+     "num": "2",
+     "title": [
+      "해운대 택시 사고",
+      "[[8명 중경상]]"
+     ],
+     "sub": "전봇대·보행자 충돌, **구급차 출동**",
+     "art": "A taxi stopped against a utility pole at a roundabout near a Korean beach city in winter afternoon, police tape, ambulance and paramedics seen from behind.",
+     "scene": "accident"
+    },
+    {
+     "num": "3",
+     "title": [
+      "네이버클라우드 해킹",
+      "[[관리자 정보 유출]]"
+     ],
+     "sub": "공공기관용 서비스 **침해사고**",
+     "art": "A Korean office worker seen from behind at a desk facing a dark monitor wall, a large glowing red broken padlock floating over blue data streams.",
+     "scene": "investigation"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "청주·충주 농장",
+      "[[구제역 추가 확인]]"
+     ],
+     "sub": "돼지·염소 농장서 **양성 151두**",
+     "art": "A snowy rural pig farm in Korea at dusk, workers in white protective suits seen from behind, a disinfection truck and yellow cordon tape at the farm entrance.",
+     "scene": "investigation"
+    },
+    {
+     "num": "5",
+     "title": [
+      "거제 조선업체서",
+      "[[40대 근로자 추락사]]"
+     ],
+     "sub": "고소차 작업 중 **작업 중단**",
+     "art": "A large shipyard in Geoje at night, an aerial work platform lift standing still beside a huge ship hull, police and safety officers seen from behind, floodlights on.",
+     "scene": "accident"
+    },
+    {
+     "num": "6",
+     "title": [
+      "러·우크라 성탄 휴전",
+      "[[이틀째 불안]]"
+     ],
+     "sub": "서로 위반 주장, 푸틴 **확대 선그어**",
+     "art": "A snowy empty road in a war-torn eastern European town at dawn, a damaged bridge in the distance, a lone white truck, quiet gray sky, no people.",
+     "scene": "globe"
+    }
+   ]
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
