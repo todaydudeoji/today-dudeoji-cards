@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["점심 이슈 [[TOP6]]"], "date": "2026-12-26" },
+  "caption": "📰 12월 26일 점심뉴스\n\n① 성남 여수터널 연쇄 추돌, 4명 경상\n② 브라질 노인요양시설 화재, 13명 사망\n③ 거제 한화오션 조선소 40대 노동자 사망\n④ 음주사고 뒤 소주 한 병, '술타기' 집행유예\n⑤ 중국·미얀마·태국 온라인사기 용의자 478명 체포\n⑥ 대통령, 핵잠 건조 절차 시작 언급\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 뉴시스, 뉴스1, 경기일보, 연합뉴스, YTN, 제민일보, 서울신문, 조선일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["성남 여수터널 연쇄 추돌,", "[[4명 경상]]"], "sub": "1시간 새 잇따라 **4중·6중 추돌**", "art": "A snowy tunnel entrance on a winter afternoon with several cars stopped bumper to bumper, hazard lights blinking, a tow truck and a police car parked nearby.", "scene": "accident" },
+      { "num": "2", "title": ["브라질 요양시설 화재,", "[[13명 사망]]"], "sub": "성탄절 노인요양시설서 **7명 부상**", "art": "A single-story care home building at night with smoke rising, fire trucks and ambulances parked in front, firefighters seen from behind.", "scene": "fire" },
+      { "num": "3", "title": ["거제 조선소 사고,", "[[40대 노동자 숨져]]"], "sub": "성탄절 한화오션 거제조선소 **사망 사고**", "art": "A large shipyard with tall cranes under a gray winter sky, yellow caution tape across an empty work area and a safety helmet on the ground.", "scene": "accident" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["음주사고 뒤 소주 한 병,", "[[술타기 집행유예]]"], "sub": "부산 30대, 징역형 **집행유예**", "art": "An empty soju bottle on a roadside curb beside a dented car at dusk, with a police car's flashing lights in the background.", "scene": "court" },
+      { "num": "5", "title": ["중·미얀마·태국 공조,", "[[사기 용의자 478명]]"], "sub": "온라인사기 조직 **478명 체포**", "art": "A dim room with rows of empty desks, many laptops and phones, handcuffs and evidence markers laid out, officers seen from behind.", "scene": "scam" },
+      { "num": "6", "title": ["대통령, 핵추진잠수함", "[[건조 절차 시작]]"], "sub": "\"**자력방위 시대** 열겠다\"", "art": "A dark submarine silhouette surfacing at a naval harbor at dawn, calm sea, a few ships in the distance.", "scene": "globe" } ] },
+    { "type": "follow" }
+  ]
+}
