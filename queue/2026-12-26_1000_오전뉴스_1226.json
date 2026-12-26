@@ -1,0 +1,19 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2026-12-26" },
+  "caption": "📰 12월 26일 오전뉴스\n\n① 장흥 주택 화재로 세 남매 숨져, 합동감식\n② 송파 다세대주택 화재 7명 부상\n③ 진도 해상 충돌 화물선 목포 입항, 기름 유출 조사\n④ 시흥 부품공장 화재 대응 1단계\n⑤ 오산서 20대 음주운전 차량 5대 피해\n⑥ 오늘 최저 영하 15도 한파, 서해안·호남·제주 대설\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, MBC, 매일경제, 머니투데이, 뉴시스, SBS, 뉴스핌, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["성탄절 장흥 주택 화재,", "[[세 남매 숨져]]"], "sub": "경찰·소방 **합동감식** 착수", "art": "A burned-out wooden house in a quiet Korean countryside village on a cold winter morning, yellow police tape, fire engine and investigators seen from behind", "scene": "fire" },
+      { "num": "2", "title": ["송파 다세대주택", "[[화재로 7명 부상]]"], "sub": "불은 **2시간 만에** 완진", "art": "A multi-unit residential building in a Seoul neighborhood with blackened windows, fire trucks parked outside and firefighters seen from behind in winter", "scene": "fire" },
+      { "num": "3", "title": ["진도 해상 선박 충돌,", "[[기름 유출 조사]]"], "sub": "화물선 **목포 입항** 후 원인 파악", "art": "A large cargo ship docked at a Korean port at dawn with orange oil containment booms floating on the water and coast guard boats nearby", "scene": "accident" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["시흥 부품공장 화재,", "[[대응 1단계]]"], "sub": "현재까지 **인명피해 없어**", "art": "A factory building with thick black smoke rising into a gray winter sky and fire trucks spraying water, seen from a distance", "scene": "fire" },
+      { "num": "5", "title": ["오산 음주운전 사고,", "[[차량 5대 피해]]"], "sub": "20대 운전자, **성탄절 밤** 충돌", "art": "A night intersection in a Korean city with several damaged parked cars, a police car with flashing lights and an officer seen from behind", "scene": "police" },
+      { "num": "6", "title": ["최저 영하 15도 한파,", "[[서해안·호남 대설]]"], "sub": "충남·호남·제주에 **큰눈** 예보", "art": "A snowy Korean street in heavy snowfall with a person in a thick padded coat seen from behind walking and cars driving slowly, cold winter morning", "scene": "snow" }
+    ] },
+    { "type": "follow" }
+  ]
+}
