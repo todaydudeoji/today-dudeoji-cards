@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-26"
+  },
+  "caption": "📰 12월 26일 저녁뉴스\n\n① 고창 폭설, 전북 하늘길·뱃길 통제\n② 진도 눈길에 차량 10여 대 고립\n③ 장수 방곡터널 승용차 화재\n④ 인도 불법 탄광 폭발, 최소 8명 사망\n⑤ 차드 보코하람 공격, 군인 56명 사망\n⑥ 러시아, 휴전 종료 뒤 키이우 공습\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 경향신문, 뉴시스, 연합뉴스TV, SBS, BBC, 프리진경제\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "전북 고창 폭설,",
+            "[[하늘길·뱃길 통제]]"
+          ],
+          "sub": "고창에 **35㎝ 가까이** 쌓여",
+          "art": "A snowy rural coastal road buried under deep snow at dusk, a snowplow with flashing lights clearing it, an airport runway and a ferry pier covered in snow in the background.",
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1226/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "진도 눈길에 차량",
+            "[[10여 대 고립]]"
+          ],
+          "sub": "제설 뒤 **통행 재개**",
+          "art": "A line of cars stopped on a snow-covered mountain road at night, a snowplow with orange lights clearing the way ahead.",
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1226/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "장수 방곡터널",
+            "[[승용차 화재]]"
+          ],
+          "sub": "주행 중 불, **인명피해 없어**",
+          "art": "A passenger car stopped inside a road tunnel with smoke and flames at the rear, a firefighter seen from behind holding a hose, orange tunnel lights.",
+          "scene": "fire",
+          "img": "assets/ai/저녁뉴스_1226/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "인도 불법 탄광 폭발,",
+            "[[최소 8명 사망]]"
+          ],
+          "sub": "다수 **매몰 우려**",
+          "art": "The dark entrance of a small illegal coal mine in a hilly area with dust and smoke, rescue workers in helmets seen from behind, headlamps glowing.",
+          "scene": "accident",
+          "img": "assets/ai/저녁뉴스_1226/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "차드 보코하람 공격,",
+            "[[군인 56명 사망]]"
+          ],
+          "sub": "부상자도 **145명**",
+          "art": "An empty military outpost in a dry savanna at dusk with smoke rising, abandoned army trucks, silhouettes of soldiers seen from behind.",
+          "scene": "investigation",
+          "img": "assets/ai/저녁뉴스_1226/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "휴전 종료 뒤 키이우,",
+            "[[러 미사일 공습]]"
+          ],
+          "sub": "민간인 **1명 사망·13명 부상**",
+          "art": "A night skyline of a European city with smoke rising from damaged apartment buildings, emergency vehicles with flashing lights in an empty street.",
+          "scene": "globe",
+          "img": "assets/ai/저녁뉴스_1226/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
