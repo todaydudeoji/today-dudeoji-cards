@@ -21,7 +21,8 @@
           ],
           "sub": "29일 영장심의위가 **분수령**",
           "art": "A quiet hospital corridor at dawn with an empty stretcher and a police investigation folder on a bench, seen from behind, no people's faces",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/오전뉴스_1227/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "서울시 **비상근무** 돌입",
           "art": "A snowy Seoul street in the afternoon with snowplows and salt trucks lined up, light snow falling, empty road",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/오전뉴스_1227/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "경찰 다치게 해 법원 **판단**",
           "art": "A police car with flashing lights behind a stopped sedan on a night road, seen from behind, no faces",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/오전뉴스_1227/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "관광객 재난통계는 **전무**",
           "art": "A fire truck and ambulance parked in front of a building at night in a Korean city, a firefighter seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오전뉴스_1227/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "퀵기사 일당 **검거**",
           "art": "Police tape across a dark alley at night with a motorcycle courier box left on the ground, a police officer seen from behind",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/오전뉴스_1227/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "29일부터 **가동**",
           "art": "A Korean police officer seen from behind at a desk looking at a glowing computer screen in a quiet police station office",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/오전뉴스_1227/02_3.webp"
         }
       ]
     },
