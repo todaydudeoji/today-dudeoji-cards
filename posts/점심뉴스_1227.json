@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-27"
+  },
+  "caption": "📰 12월 27일 점심뉴스\n\n① 구리 가족 술자리서 아내 살해한 60대 체포\n② 삼척서 탱크로리가 정차 차량 추돌, 20대 숨져\n③ 장흥 성탄절 화재 삼남매 참변, 장흥군 지원\n④ 전남광주 최대 39.5㎝ 폭설, 눈길 사고 잇따라\n⑤ 연세대 개인정보 유출, 수사 의뢰\n⑥ 러시아 성탄 휴전 끝나자 키이우 공습\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: MBC, 동아일보, 서울신문, 연합뉴스, 뉴스1, 파이낸셜뉴스, 매일경제, KBC광주방송, 조선일보, 뉴시스, 한국일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "가족 술자리서",
+            "[[아내 살해]] 60대 체포"
+          ],
+          "sub": "술 그만 마시라는 말에 **흉기 범행**",
+          "art": "A quiet suburban apartment hallway at dawn with a police tape across a door and a patrol car light glowing outside the window, seen from behind, no people.",
+          "scene": "police",
+          "img": "assets/ai/점심뉴스_1227/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "삼척 탱크로리",
+            "[[승용차 추돌]]"
+          ],
+          "sub": "사고 후 정차한 차량 들이받아 **20대 숨져**",
+          "art": "A night road with a tank truck stopped behind a crumpled small SUV, hazard lights blinking and a police car with flashing lights, seen from a distance.",
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1227/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "장흥 성탄절 화재,",
+            "[[삼남매]] 참변"
+          ],
+          "sub": "장흥군 **최대 1000만원 지원**",
+          "art": "A small burnt-out rural house at dusk in winter with a fire truck parked outside and firefighters seen from behind, gentle snow falling.",
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1227/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "전남광주 폭설,",
+            "[[최대 39.5㎝]]"
+          ],
+          "sub": "차량 고립·**눈길 사고** 잇따라",
+          "art": "A snowy rural highway in heavy snowfall with stranded cars half buried in snow and a snowplow with orange lights approaching.",
+          "scene": "snow",
+          "img": "assets/ai/점심뉴스_1227/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "연세대 또 유출,",
+            "[[계좌번호]]까지"
+          ],
+          "sub": "수사 의뢰, 두 달 만에 **또**",
+          "art": "A university campus building at night with a glowing laptop on a desk showing abstract padlock icons, a Korean student seen from behind.",
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1227/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "러시아, 성탄 휴전",
+            "끝나자 [[키이우 공습]]"
+          ],
+          "sub": "젤렌스키 \"**북한제 미사일** 동원\"",
+          "art": "A dark city skyline at night with smoke rising from a few buildings, an ambulance and rescue workers seen from behind on an empty street.",
+          "scene": "globe",
+          "img": "assets/ai/점심뉴스_1227/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
