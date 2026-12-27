@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-27"
+  },
+  "caption": "📰 12월 27일 오후뉴스\n\n① 천안 반도체 검사공장 신축 현장서 노동자 2명 추락 사망\n② 인천 청천동 음주운전 차량 추돌, 4명 부상\n③ 청주 미용기기 제조공장 화재, 인명피해 없어\n④ 캄보디아 간 경주시 공무원 인신매매 혐의 구금\n⑤ 수도권·강원 대설주의보, 월요일 출근길 빙판 주의\n⑥ 중고생 교복 행진, 대법원장 탄핵 규탄\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "천안 반도체 공장 현장,",
+            "[[노동자 2명 추락사]]"
+          ],
+          "sub": "신축 현장에서 떨어져 **2명 사망**",
+          "art": "Back view of two Korean firefighters standing near a semiconductor factory building under construction with scaffolding, late afternoon winter light, an ambulance parked nearby",
+          "scene": "accident"
+        },
+        {
+          "num": "2",
+          "title": [
+            "인천 청천동 사거리,",
+            "[[음주운전 연쇄 추돌]]"
+          ],
+          "sub": "차량 충돌로 **4명 부상**",
+          "art": "A Korean city intersection with three damaged cars stopped, a police car with flashing lights, evidence markers on the road, winter afternoon",
+          "scene": "police"
+        },
+        {
+          "num": "3",
+          "title": [
+            "청주 미용기기 공장,",
+            "[[1개 동 전소]]"
+          ],
+          "sub": "불길 번졌지만 **인명피해 없어**",
+          "art": "A firefighting truck and firefighters seen from behind spraying water on a burning factory building in a Korean industrial area, smoke rising, winter afternoon",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "캄보디아 간 경주시 공무원,",
+            "[[인신매매 혐의 구금]]"
+          ],
+          "sub": "근로자 인솔 중 현지에서 **구금**",
+          "art": "An empty airport arrival hall with a lone suitcase and a travel bag, soft light, a Korean official's silhouette from behind walking away",
+          "scene": "investigation"
+        },
+        {
+          "num": "5",
+          "title": [
+            "수도권·강원 곳곳,",
+            "[[대설주의보]]"
+          ],
+          "sub": "월요일 출근길 **빙판 조심**",
+          "art": "A snowy Korean city street at dusk with heavy snowfall, slippery road, cars driving slowly with headlights on, a snowplow in the distance",
+          "scene": "snow"
+        },
+        {
+          "num": "6",
+          "title": [
+            "중고생 교복 행진,",
+            "[[대법원장 탄핵 규탄]]"
+          ],
+          "sub": "주최 측 **2천100명** 집결 주장",
+          "art": "A crowd of Korean students in school uniforms seen from behind marching along a wide city street in winter, no signs or text, police buses at the roadside",
+          "scene": "protest"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
