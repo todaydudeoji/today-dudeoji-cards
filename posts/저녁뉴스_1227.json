@@ -21,7 +21,8 @@
           ],
           "sub": "월요일 아침까지 중부·전라권 **눈 이어져**",
           "art": "A snowy Seoul apartment street at night with snow piled on parked cars and streetlights glowing, a city worker shoveling snow seen from behind",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1227/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "대설주의보에 수도권 **출근 대책**",
           "art": "A commuter train platform in the early morning with snow falling outside, a train arriving, commuters seen from behind with warm coats",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1227/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "프랜차이즈 식당 직원, **경찰 수사 중**",
           "art": "A Korean police car parked at night in front of a restaurant street in Gangnam with police tape in the foreground, no people visible",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/저녁뉴스_1227/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "토스도 임직원 개인정보 **유출 피해**",
           "art": "A dark office desk with a laptop showing a glowing red padlock symbol with no text, a person seen from behind in a night office",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/저녁뉴스_1227/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "수력발전소 공사장 직원 등 **4명 숨져**",
           "art": "A helicopter wreck on a steep misty mountainside in the Himalayas at dusk, rescuers seen from far behind, no people close up",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/저녁뉴스_1227/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "러시아발 의심, **항공 운항 영향**",
           "art": "A passenger airplane flying over clouds at dusk with a glowing navigation signal pattern around it, no text",
-          "scene": "airplane"
+          "scene": "airplane",
+          "img": "assets/ai/저녁뉴스_1227/02_3.webp"
         }
       ]
     },
