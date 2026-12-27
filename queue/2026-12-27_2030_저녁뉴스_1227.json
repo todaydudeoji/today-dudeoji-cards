@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-27"
+  },
+  "caption": "📰 12월 27일 저녁뉴스\n\n① 서울 최고 6㎝ 눈, 출근길 빙판 주의\n② 코레일 내일 출근길 전철 13회 추가 운행\n③ 강남 식당 동료 불법촬영 혐의 40대 수사\n④ 삼성전자 DS 직원 정보 협력사 해킹 유출\n⑤ 네팔 산악지대 헬기 추락 4명 사망\n⑥ 영국 항공편 2천편 GPS 허위정보 피해\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 조선일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "서울 최고 6㎝ 눈,",
+            "[[출근길 빙판]] 주의"
+          ],
+          "sub": "월요일 아침까지 중부·전라권 **눈 이어져**",
+          "art": "A snowy Seoul apartment street at night with snow piled on parked cars and streetlights glowing, a city worker shoveling snow seen from behind",
+          "scene": "snow"
+        },
+        {
+          "num": "2",
+          "title": [
+            "코레일, 내일 출근길",
+            "전철 [[13회 추가 운행]]"
+          ],
+          "sub": "대설주의보에 수도권 **출근 대책**",
+          "art": "A commuter train platform in the early morning with snow falling outside, a train arriving, commuters seen from behind with warm coats",
+          "scene": "snow"
+        },
+        {
+          "num": "3",
+          "title": [
+            "강남 식당서 동료 2명",
+            "[[불법촬영]] 40대 수사"
+          ],
+          "sub": "프랜차이즈 식당 직원, **경찰 수사 중**",
+          "art": "A Korean police car parked at night in front of a restaurant street in Gangnam with police tape in the foreground, no people visible",
+          "scene": "police"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "삼성전자 DS 직원 정보",
+            "[[협력사 해킹]] 유출"
+          ],
+          "sub": "토스도 임직원 개인정보 **유출 피해**",
+          "art": "A dark office desk with a laptop showing a glowing red padlock symbol with no text, a person seen from behind in a night office",
+          "scene": "investigation"
+        },
+        {
+          "num": "5",
+          "title": [
+            "네팔 산악지대",
+            "[[헬기 추락]] 4명 사망"
+          ],
+          "sub": "수력발전소 공사장 직원 등 **4명 숨져**",
+          "art": "A helicopter wreck on a steep misty mountainside in the Himalayas at dusk, rescuers seen from far behind, no people close up",
+          "scene": "accident"
+        },
+        {
+          "num": "6",
+          "title": [
+            "영국 항공편 2천편",
+            "[[GPS 허위정보]] 피해"
+          ],
+          "sub": "러시아발 의심, **항공 운항 영향**",
+          "art": "A passenger airplane flying over clouds at dusk with a glowing navigation signal pattern around it, no text",
+          "scene": "airplane"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
