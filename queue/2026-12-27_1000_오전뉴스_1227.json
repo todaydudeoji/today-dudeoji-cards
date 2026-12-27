@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오전 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-27"
+  },
+  "caption": "📰 12월 27일 오전뉴스\n\n① 효성 명예회장 사망 의혹, 의료진 추가 입건\n② 오늘 오후 서울 2~7㎝ 눈, 서울시 비상근무\n③ 난폭운전 의사 면허취소 적법 판단\n④ 한국 여행 중 화재, 호주 청년 중태\n⑤ 마약상 인질 삼아 마약 강탈한 퀵기사 일당 검거\n⑥ 경찰 수사지원 AI 2.0 29일 가동\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 한국경제, 중앙일보, 이데일리, 강원도민일보, 매일경제\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "효성 명예회장 사망 의혹,",
+            "[[의료진 추가 입건]]"
+          ],
+          "sub": "29일 영장심의위가 **분수령**",
+          "art": "A quiet hospital corridor at dawn with an empty stretcher and a police investigation folder on a bench, seen from behind, no people's faces",
+          "scene": "investigation"
+        },
+        {
+          "num": "2",
+          "title": [
+            "오늘 오후부터",
+            "서울 [[2~7㎝ 눈]]"
+          ],
+          "sub": "서울시 **비상근무** 돌입",
+          "art": "A snowy Seoul street in the afternoon with snowplows and salt trucks lined up, light snow falling, empty road",
+          "scene": "snow"
+        },
+        {
+          "num": "3",
+          "title": [
+            "부부싸움 뒤 난폭운전,",
+            "의사 [[면허취소 적법]]"
+          ],
+          "sub": "경찰 다치게 해 법원 **판단**",
+          "art": "A police car with flashing lights behind a stopped sedan on a night road, seen from behind, no faces",
+          "scene": "court"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "한국 여행 중 화재,",
+            "[[호주 청년 중태]]"
+          ],
+          "sub": "관광객 재난통계는 **전무**",
+          "art": "A fire truck and ambulance parked in front of a building at night in a Korean city, a firefighter seen from behind",
+          "scene": "fire"
+        },
+        {
+          "num": "5",
+          "title": [
+            "마약상 인질 삼아",
+            "[[마약 강탈]]"
+          ],
+          "sub": "퀵기사 일당 **검거**",
+          "art": "Police tape across a dark alley at night with a motorcycle courier box left on the ground, a police officer seen from behind",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "6",
+          "title": [
+            "경찰 수사 현장에",
+            "[[AI 2.0]] 투입"
+          ],
+          "sub": "29일부터 **가동**",
+          "art": "A Korean police officer seen from behind at a desk looking at a glowing computer screen in a quiet police station office",
+          "scene": "police"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
