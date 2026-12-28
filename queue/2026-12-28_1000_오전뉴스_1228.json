@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오전 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-28"
+  },
+  "caption": "📰 12월 28일 오전뉴스\n\n① 익산서 스토킹 보호 여성 흉기 피습, 60대 긴급체포\n② 평택 위험물 창고 선반 붕괴, 경찰·노동부 압수수색\n③ 의정부 장암동 상가 화재, 1시간여 만에 초진\n④ MLB 마이애미 19세 유망주 오토바이 사고로 사망\n⑤ 조희대 탄핵심판 29일 헌재 첫 준비기일\n⑥ 방글라데시 하시나 前총리 귀국 예고, 폭동 확산\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, SBS, 동아일보, 뉴시스, KBS, 뉴스1, 중앙일보, 한겨레, 경향신문\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "스토킹 보호 여성",
+            "[[흉기 피습]]"
+          ],
+          "sub": "익산서 60대 **긴급체포**",
+          "art": "A quiet Korean city street at night with police tape and a parked police car, seen from behind, a police officer silhouette standing guard",
+          "scene": "police"
+        },
+        {
+          "num": "2",
+          "title": [
+            "평택 위험물 창고",
+            "[[선반 붕괴]]"
+          ],
+          "sub": "2명 사망, 본사 **압수수색**",
+          "art": "A large warehouse interior with collapsed metal shelving racks and a yellow police line, empty, daylight through the doors",
+          "scene": "investigation"
+        },
+        {
+          "num": "3",
+          "title": [
+            "의정부 장암동",
+            "[[상가 화재]]"
+          ],
+          "sub": "대응 1단계, 1시간 만에 **초진**",
+          "art": "A commercial building with thick black smoke rising and fire trucks parked in front, firefighters seen from behind, winter morning",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "MLB 마이애미",
+            "[[19세 유망주 사망]]"
+          ],
+          "sub": "도미니카서 **오토바이 사고**",
+          "art": "An empty baseball field at dusk with a single baseball glove and ball resting on the pitcher's mound, quiet and somber",
+          "scene": "accident"
+        },
+        {
+          "num": "5",
+          "title": [
+            "조희대 탄핵심판",
+            "[[헌재 첫 공방]]"
+          ],
+          "sub": "29일 첫 **준비기일**",
+          "art": "The Constitutional Court building of Korea exterior on a cold winter morning, empty plaza, reporters' silhouettes with cameras",
+          "scene": "court"
+        },
+        {
+          "num": "6",
+          "title": [
+            "방글라 前총리",
+            "[[귀국 예고]]"
+          ],
+          "sub": "폭동 확산에 군 투입, **1명 사망**",
+          "art": "A crowded street in Dhaka with smoke in the air and soldiers seen from behind standing near a barricade at dusk",
+          "scene": "protest"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
