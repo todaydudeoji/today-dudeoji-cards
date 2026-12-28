@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-28"
+  },
+  "caption": "📰 12월 28일 오후뉴스\n\n① 트럼프 \"쿠바 공습 성공적\"…추가 공격 경고\n② 미국 반도체 규제 우려에 코스피 2% 하락 마감\n③ 진도 유출 기름, 제주 본섬 해상까지 확산\n④ 의정부 사우나 일산화탄소 누출 의심, 6명 병원 이송\n⑤ 조석래 사망 의혹 수사, 의료진 추가 입건\n⑥ CU 점주·근무자 4만8천여 명 개인정보 유출\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 중앙일보, JTBC, 한국경제, KBS, 뉴시스, 뉴스1, MBC, 조선일보, 동아일보, 한국일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "트럼프 \"쿠바 공습",
+            "[[완전히 성공적]]\""
+          ],
+          "sub": "반격하면 **더 강하게** 타격 경고",
+          "art": "A dark night sky over a harbor with distant glowing smoke on the horizon and a shipyard crane silhouette, calm sea",
+          "scene": "globe",
+          "img": "assets/ai/오후뉴스_1228/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "미국 반도체 규제 우려",
+            "[[코스피 2% 하락]]"
+          ],
+          "sub": "5100선대 마감, **삼성·하이닉스** 약세",
+          "art": "A large red downward stock chart glowing on a trading room screen with a Korean trader seen from behind, evening light",
+          "scene": "stock_down",
+          "img": "assets/ai/오후뉴스_1228/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "진도 유출 기름",
+            "[[제주 해상까지]]"
+          ],
+          "sub": "해경, **방제 범위** 넓혀 대응",
+          "art": "Oil slick patches floating on grey sea near a rocky island coast, coast guard boat in the distance, overcast sky",
+          "scene": "accident",
+          "img": "assets/ai/오후뉴스_1228/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "의정부 사우나",
+            "[[일산화탄소 누출 의심]]"
+          ],
+          "sub": "**6명** 병원 이송, 40여 명 대피",
+          "art": "Ambulance and fire truck parked in front of a small public bathhouse building at dusk, rescue workers seen from behind",
+          "scene": "ambulance",
+          "img": "assets/ai/오후뉴스_1228/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "조석래 명예회장 사망",
+            "[[의료진 추가 입건]]"
+          ],
+          "sub": "내일 **영장심의위원회** 열려",
+          "art": "A quiet hospital corridor with empty stretcher and closed doors, police investigation evidence markers in soft light",
+          "scene": "investigation",
+          "img": "assets/ai/오후뉴스_1228/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "CU 점주·근무자",
+            "[[4만8천 명 정보 유출]]"
+          ],
+          "sub": "이달 들어 **두 번째** 유출",
+          "art": "A convenience store counter at night with a laptop showing a warning symbol, a clerk seen from behind",
+          "scene": "chip",
+          "img": "assets/ai/오후뉴스_1228/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
