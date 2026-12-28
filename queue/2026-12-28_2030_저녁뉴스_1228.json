@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-28"
+  },
+  "caption": "📰 12월 28일 저녁뉴스\n\n① 헌재 \"조희대 탄핵심판, 재판관 회피 없이 현 구성대로 진행\"\n② 대학가 '탄핵 규탄' 학생총회 확산…27개 대학\n③ 울산 중구 60대 환경미화원, 청소차 끼임 추정 사고로 숨져\n④ 경북 고령 돈사 화재, 1시간 20분 만에 진화\n⑤ 전남대 공대 건물 화재, 23분 만에 완진\n⑥ 제주항공 참사 두 번째 기일, 무안공항 추모 제례\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 조선일보, KBS, 경향신문, 대구MBC, 뉴스핌, 전남일보, 한국일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "조희대 탄핵심판",
+            "[[재판부 그대로]]"
+          ],
+          "sub": "헌재 \"회피 없이 **현재 구성대로** 진행\"",
+          "art": "A grand Korean courtroom bench with empty judge chairs in warm light, wooden gavel on the desk, evening",
+          "scene": "court"
+        },
+        {
+          "num": "2",
+          "title": [
+            "대학가 번지는",
+            "[[탄핵 규탄 총회]]"
+          ],
+          "sub": "세종대 99.6% 가결…**27개 대학**으로",
+          "art": "A crowded Korean university auditorium seen from behind, students raising hands in a vote, winter evening",
+          "scene": "protest"
+        },
+        {
+          "num": "3",
+          "title": [
+            "울산 중구 청소차",
+            "[[끼임 사고 사망]]"
+          ],
+          "sub": "60대 환경미화원, **끼임 추정** 사고",
+          "art": "A garbage truck parked on a quiet Korean street at dusk with police tape and a safety cone, no people",
+          "scene": "accident"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "경북 고령 돈사",
+            "[[불길 1시간 20분]]"
+          ],
+          "sub": "소방 대응 1단계, **돈사 2동** 태워",
+          "art": "A farm pig barn burning at night with orange flames, firefighters seen from behind spraying water, rural Korea",
+          "scene": "fire"
+        },
+        {
+          "num": "5",
+          "title": [
+            "전남대 공대 건물",
+            "[[화재 학생 대피]]"
+          ],
+          "sub": "23분 만에 완진, **인명피해 없어**",
+          "art": "A university engineering building with smoke rising from a window, fire trucks parked in front, students walking away seen from behind",
+          "scene": "fire"
+        },
+        {
+          "num": "6",
+          "title": [
+            "제주항공 참사",
+            "[[두 번째 기일]]"
+          ],
+          "sub": "무안공항서 **추모 제례** 열려",
+          "art": "A quiet airport memorial with white chrysanthemum flowers and candles at dawn near a runway fence, mist",
+          "scene": "airplane"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
