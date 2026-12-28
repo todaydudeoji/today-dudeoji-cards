@@ -21,7 +21,8 @@
           ],
           "sub": "익산서 60대 **긴급체포**",
           "art": "A quiet Korean city street at night with police tape and a parked police car, seen from behind, a police officer silhouette standing guard",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/오전뉴스_1228/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "2명 사망, 본사 **압수수색**",
           "art": "A large warehouse interior with collapsed metal shelving racks and a yellow police line, empty, daylight through the doors",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/오전뉴스_1228/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "대응 1단계, 1시간 만에 **초진**",
           "art": "A commercial building with thick black smoke rising and fire trucks parked in front, firefighters seen from behind, winter morning",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오전뉴스_1228/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "도미니카서 **오토바이 사고**",
           "art": "An empty baseball field at dusk with a single baseball glove and ball resting on the pitcher's mound, quiet and somber",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/오전뉴스_1228/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "29일 첫 **준비기일**",
           "art": "The Constitutional Court building of Korea exterior on a cold winter morning, empty plaza, reporters' silhouettes with cameras",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/오전뉴스_1228/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "폭동 확산에 군 투입, **1명 사망**",
           "art": "A crowded street in Dhaka with smoke in the air and soldiers seen from behind standing near a barricade at dusk",
-          "scene": "protest"
+          "scene": "protest",
+          "img": "assets/ai/오전뉴스_1228/02_3.webp"
         }
       ]
     },
