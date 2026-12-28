@@ -1,0 +1,22 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오늘의 이슈 [[TOP9]]"], "date": "2026-12-29" },
+  "caption": "📰 12월 29일 아침뉴스\n\n① 미국 쿠바 공습, 중국·러시아 안보리 긴급회의 소집\n② 헌재, 대법원장 탄핵심판 재판관 회피 없이 진행\n③ 신임 검찰총장 후보 4명 압축\n④ 화재로 세 남매 떠나, 유가족 지원\n⑤ 남경필 전 지사 장남, 전 연인 폭행·스토킹 혐의 구속기소\n⑥ 금값 오르자 돌려막기, 금은방 주인 징역 6년\n⑦ 고령 돈사 화재, 소방 대응 1단계\n⑧ 무안공항 참사 2년, 기소 0명\n⑨ 눈 그치자 한파, 새해 첫날 다시 추위\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 한겨레, YTN, KBS, 한국경제, 경향신문, 매일신문, MBC\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["미국 쿠바 공습,", "[[안보리 긴급회의]]"], "sub": "중국·러시아가 29일 **회의 소집**", "art": "A dark night sky over a Caribbean coastline with distant smoke columns rising from a harbor, a lone empty United Nations style meeting room table in a small inset glow.", "scene": "globe" },
+      { "num": "2", "title": ["대법원장 탄핵심판,", "[[회피 없이 진행]]"], "sub": "헌재 \"재판관 **회피 없이** 진행\"", "art": "A grand courthouse building at dusk with a row of empty judges chairs seen through tall windows, cold winter light.", "scene": "court" },
+      { "num": "3", "title": ["신임 검찰총장,", "[[후보 4명]] 압축"], "sub": "이정현·박철우·여운국·**성창익**", "art": "A tidy government office desk with four empty chairs in a row and a stack of folders under a warm lamp, evening light.", "scene": "investigation" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["화재로 세 남매,", "[[눈물의 배웅]]"], "sub": "장흥군 \"유가족 지원 **총력**\"", "art": "A quiet winter village street at dawn with a fire engine parked far away, soft blue light and a few white flowers on the ground, nobody's face visible.", "scene": "fire" },
+      { "num": "5", "title": ["남경필 전 지사 장남,", "[[구속기소]]"], "sub": "전 연인 **폭행·스토킹** 혐의", "art": "A Korean prosecutors office building at night with a single lit window, a police car parked in front seen from behind, rainy pavement.", "scene": "handcuffs" },
+      { "num": "6", "title": ["금값 오르자 돌려막기,", "[[징역 6년]]"], "sub": "종로 금은방 주인 **28억원** 챙겨", "art": "A small jewelry shop counter in Seoul with gold bars and a gavel resting beside them, warm display lights, no people.", "scene": "court" } ] },
+    { "type": "issues", "items": [
+      { "num": "7", "title": ["고령 돈사 화재,", "[[대응 1단계]] 발령"], "sub": "대가야읍 돈사서 **불**", "art": "A rural Korean farm building at daytime with firefighters seen from behind spraying water on smoke, a fire truck beside a snowy field.", "scene": "fire" },
+      { "num": "8", "title": ["무안공항 참사 2년,", "[[기소 0명]]"], "sub": "사망 179명, 규명은 **제자리**", "art": "An empty airport runway at dawn with a small memorial of white flowers near the fence, cold fog, no people.", "scene": "airplane" },
+      { "num": "9", "title": ["눈 그치자 한파,", "[[새해 첫날]] 다시 추위"], "sub": "31일 비·눈, **빙판길** 주의", "art": "A snowy Korean city street at early morning with icy sidewalks, a commuter in a thick coat seen from behind, breath visible in cold air.", "scene": "snow" } ] },
+    { "type": "checklist", "label": "오늘 기억할 것", "heading": ["오늘의 [[체크]]"], "items": ["서울 아침 영하 6도", "출근길 빙판길 조심", "31일 전국 비·눈", "새해 첫날 한파 대비", "쿠바 안보리 회의"], "note": "🔖 저장해 두고 필요할 때 꺼내 보세요" },
+    { "type": "follow" }
+  ]
+}
