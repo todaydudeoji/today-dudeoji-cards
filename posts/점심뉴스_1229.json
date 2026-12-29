@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-29"
+  },
+  "caption": "📰 12월 29일 점심뉴스\n\n① 충남 예산 화학공장 폭발·화재, 1명 사망·2명 중상\n② 조희대 대법원장 탄핵심판 첫 변론준비기일\n③ 쿠바, 미국 공습 뒤 단교 선언\n④ 가정폭력 신고 출동 경찰 진입 막은 50대 구속\n⑤ 생일 모임서 아내 살해한 60대 구속\n⑥ 밀양서 SUV 전신주 충돌, 60대 운전자 사망\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 뉴스1, 중앙일보, YTN, 연합뉴스TV, 뉴시스, 노컷뉴스, 경기일보, 부산일보, 경남도민일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "예산 화학공장 폭발,",
+            "[[1명 사망·2명 중상]]"
+          ],
+          "sub": "오전 불이 나 **25분 만에 진화**",
+          "art": "A chemical factory building in a rural industrial complex with smoke rising and fire trucks and ambulances parked outside, firefighters seen from behind, winter daytime.",
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1229/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "대법원장 탄핵심판,",
+            "[[첫 준비기일]] 열려"
+          ],
+          "sub": "국회 측·조 대법원장 측 **첫 법정 대면**",
+          "art": "The exterior of a grand stone courthouse building on a cold winter day with an empty courtroom bench visible through a window and a scale of justice statue.",
+          "scene": "court",
+          "img": "assets/ai/점심뉴스_1229/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "미국 공습 뒤 쿠바,",
+            "[[미국과 단교]] 선언"
+          ],
+          "sub": "쿠바 \"**무기 개발 주장은 허위**\"",
+          "art": "A quiet Havana street at dawn with colorful old buildings and vintage cars, empty roads and a tense atmosphere, silhouettes of residents seen from behind.",
+          "scene": "globe",
+          "img": "assets/ai/점심뉴스_1229/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "신고 출동 경찰 막은",
+            "[[50대 구속]]"
+          ],
+          "sub": "부천서 아내 폭행 뒤 **경찰 진입 방해**",
+          "art": "A closed apartment door in a dim hallway with a police car with flashing lights parked outside seen through a window, a police officer seen from behind.",
+          "scene": "handcuffs",
+          "img": "assets/ai/점심뉴스_1229/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "생일 모임서 아내 살해,",
+            "[[60대 구속]]"
+          ],
+          "sub": "구리서 **음주 말리자 범행** 혐의",
+          "art": "A dim living room with a birthday cake on a table and an overturned chair, yellow police evidence markers on the floor, no people visible.",
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1229/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "밀양서 SUV 전신주 충돌,",
+            "[[60대 운전자 사망]]"
+          ],
+          "sub": "**주행 중** 전신주 들이받아",
+          "art": "A rural road in the early morning with a utility pole and an SUV with a crumpled front, police car and ambulance with lights flashing, officers seen from behind.",
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1229/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
