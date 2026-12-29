@@ -1,0 +1,25 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오후 이슈 [[TOP6]]"], "date": "2026-12-29" },
+  "caption": "📰 12월 29일 오후뉴스\n\n① 서소문고가 붕괴, 강선 90%대 부식·해체 방식 변경 정황\n② 성북구 10대 살해 사건, 전 연인 보복살인 교사 혐의로 송치\n③ 의정부 상가 건물 화재, 4명 연기흡입\n④ 카카오클라우드도 해킹, 개인·인증 정보 유출\n⑤ 콜센터 운영업체 해킹에 식품·뷰티업계 비상\n⑥ 직장인 '스텔스 증세' 손본다, 연봉 5천만원 세금 19만원↓\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 뉴시스, MBC, 한국경제, 매일경제, 조선비즈, 뉴스1, 경향신문, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["서소문고가 붕괴,", "[[강선 90%대 부식]]"], "sub": "해체 방식까지 바꿔 **붕괴 원인 지목**",
+        "art": "A demolished elevated road structure with a collapsed concrete section and twisted steel cables, construction barriers and yellow tape around it, winter afternoon, empty street.", "scene": "accident" },
+      { "num": "2", "title": ["성북구 10대 살해,", "[[전 연인 송치]]"], "sub": "**보복살인 교사** 혐의 적용",
+        "art": "A police car parked in front of a prosecutors office building at dusk, a police officer seen from behind, winter evening, no faces.", "scene": "handcuffs" },
+      { "num": "3", "title": ["의정부 상가 화재,", "[[4명 연기흡입]]"], "sub": "3층서 불, **14명 대피** 소동",
+        "art": "A small commercial building with smoke coming out of upper floor windows, fire trucks and an ambulance parked outside, firefighters seen from behind, winter daytime.", "scene": "fire" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["카카오클라우드도", "[[해킹 피해]]"], "sub": "개인·인증 정보 **유출**, 네이버·NHN 이어",
+        "art": "A dark server room with rows of server racks and a red warning light glowing, a lone Korean engineer seen from behind looking at the racks.", "scene": "investigation" },
+      { "num": "5", "title": ["콜센터 업체 해킹,", "[[유통가 비상]]"], "sub": "오뚜기 고객정보 **1621건 유출**",
+        "art": "A call center office with rows of empty desks and headsets, computer monitors glowing in a dim room, a Korean office worker seen from behind.", "scene": "scam" },
+      { "num": "6", "title": ["직장인 스텔스 증세,", "[[세금 19만원 줄어]]"], "sub": "연봉 5천만원 기준 **세금 경감**",
+        "art": "A Korean office worker seen from behind at a desk calculating with a calculator and a stack of coins, warm office light, winter evening outside the window.", "scene": "money" }
+    ] },
+    { "type": "follow" }
+  ]
+}
