@@ -1,0 +1,137 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "오늘의 이슈 [[TOP9]]"
+  ],
+  "date": "2026-12-30"
+ },
+ "caption": "📰 12월 30일 아침뉴스\n\n① 서울 용산 아파트 화재, 60대 남성 사망\n② 예산 화학공장 화재, 사흘간 노동자 3명 사망\n③ 콜센터 업체 해킹으로 식품업계 고객정보 유출\n④ 법무부 출입국 홈페이지 40만 건 유출\n⑤ 구글 제미나이 4 코드 유출, FBI 수사\n⑥ 리딩방 사기 조직 21명 송치\n⑦ 조석래 사망 사건 영장심의위 판단\n⑧ 미국 쿠바 공습, 안보리 긴급회의\n⑨ 내륙 아침 영하 10도 안팎 강추위\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: MBC, SBS, KBS, 연합뉴스, 연합뉴스TV, 조선일보, JTBC, 매일경제, 머니투데이, YTN\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "서울 용산 아파트 불,",
+      "[[60대 남성 사망]]"
+     ],
+     "sub": "소방 당국이 **화재 원인** 확인 중",
+     "art": "A Korean apartment building at dusk with firefighters seen from behind and a fire truck with flashing lights, smoke rising from one window",
+     "scene": "fire"
+    },
+    {
+     "num": "2",
+     "title": [
+      "화학공장 화재로",
+      "[[사흘간 3명 사망]]"
+     ],
+     "sub": "예산 공장 **1명 숨지고 2명 중상**",
+     "art": "A chemical factory at night with firefighters seen from behind spraying water, a fire truck and an ambulance, police tape in front",
+     "scene": "fire"
+    },
+    {
+     "num": "3",
+     "title": [
+      "콜센터 업체 해킹,",
+      "[[식품업계 줄줄이 피해]]"
+     ],
+     "sub": "오뚜기 등 **고객정보 유출** 알려져",
+     "art": "A dim call center office with empty desks and glowing computer monitors, a padlock symbol glowing red on one screen",
+     "scene": "investigation"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "출입국 홈페이지",
+      "[[40만 건 유출]]"
+     ],
+     "sub": "외국인 **개인정보** 빠져나가",
+     "art": "A government office desk with a laptop and passport-like booklets scattered, a broken digital lock icon floating above",
+     "scene": "investigation"
+    },
+    {
+     "num": "5",
+     "title": [
+      "구글 제미나이 4",
+      "[[코드 유출 수사]]"
+     ],
+     "sub": "성탄절 해킹에 **FBI 수사 착수**",
+     "art": "A server room with rows of glowing racks and a cracked glass padlock hovering in the foreground, blue light",
+     "scene": "chip"
+    },
+    {
+     "num": "6",
+     "title": [
+      "리딩방 사기 조직",
+      "[[21명 검찰 송치]]"
+     ],
+     "sub": "고수익 속여 **74억 원** 챙긴 혐의",
+     "art": "A smartphone showing rising stock chart bars lying on a table with handcuffs beside it, police evidence markers",
+     "scene": "scam"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "7",
+     "title": [
+      "조석래 사망 사건,",
+      "[[영장심의위 판단]]"
+     ],
+     "sub": "세 번째 심의서 **청구 부적정**",
+     "art": "A prosecutor's office hallway with a closed door and a stack of case folders on a bench, cold morning light",
+     "scene": "court"
+    },
+    {
+     "num": "8",
+     "title": [
+      "미국 쿠바 공습,",
+      "[[안보리 긴급회의]]"
+     ],
+     "sub": "각국 **외교적 해결** 촉구",
+     "art": "A large United Nations style council chamber with a round table and empty chairs, a globe in the center, dramatic light",
+     "scene": "globe"
+    },
+    {
+     "num": "9",
+     "title": [
+      "강추위 계속,",
+      "[[내륙 영하 10도]]"
+     ],
+     "sub": "제주는 **오후부터 비·눈**",
+     "art": "A Korean city street at early morning with frost on the ground, a commuter in a thick padded coat seen from behind, breath visible in the cold",
+     "scene": "snow"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "label": "오늘 기억할 것",
+   "heading": [
+    "오늘의 [[체크]]"
+   ],
+   "items": [
+    "아침 영하 10도, 단단히 입기",
+    "전기장판·히터 끄고 외출",
+    "수상한 투자 권유 거절",
+    "피해 의심되면 비밀번호 변경",
+    "제주 오후 비·눈, 길 조심"
+   ],
+   "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
