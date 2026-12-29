@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2026-12-29" },
+  "caption": "📰 12월 29일 오전뉴스\n\n① 독일 아파트 붕괴, 10여 명 실종\n② 조석래 사망 의혹, 주치의 혐의 살인으로\n③ 카메룬 공연장 압사 21명 사망\n④ 익산 스토킹 피습, 60대 무속인 검거\n⑤ 관세사 수석 남편도 AI 부정행위 수사\n⑥ 쿠바, 미국 공습 직후 반체제 인사 체포\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: MBC, 뉴스1, 연합뉴스, 중앙일보, SBS, 한겨레, KBS, 조선일보, JTBC, 경향신문, 한국일보, 뉴시스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["독일 아파트 붕괴,", "[[10여 명 실종]]"], "sub": "레버쿠젠서 **붕괴**, 사망자 발생", "art": "Rescue workers seen from behind in orange vests searching the rubble of a collapsed apartment building at dawn, with fire trucks and floodlights", "scene": "fire" },
+      { "num": "2", "title": ["조석래 사망 의혹,", "[[살인 혐의로]] 변경"], "sub": "검찰 자문 감정 결과 **반영**", "art": "A dimly lit hospital corridor at night with an empty bed and a closed door, evidence markers on the floor", "scene": "investigation" },
+      { "num": "3", "title": ["카메룬 공연장,", "[[압사 21명 사망]]"], "sub": "래퍼 공연에 관객 **몰려**", "art": "An empty outdoor concert venue at dawn with scattered shoes and barrier fences, ambulances in the background", "scene": "ambulance" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["익산 스토킹 피습,", "[[60대 무속인 검거]]"], "sub": "30대 여성 **흉기 피습**", "art": "A police car with flashing lights parked on a quiet street at night, police officer seen from behind and yellow police line tape", "scene": "police" },
+      { "num": "5", "title": ["관세사 수석 남편,", "[[AI 부정행위 수사]]"], "sub": "부부 **나란히** 의혹, 경찰 수사", "art": "A Korean examinee seen from behind at a desk in a quiet exam hall, a laptop and a smartphone on the desk", "scene": "investigation" },
+      { "num": "6", "title": ["쿠바, 공습 직후", "[[반체제 인사 체포]]"], "sub": "미국 공습 **수시간 만에**", "art": "Empty night street in a Caribbean city with a police car and a dark silhouette of a person being escorted from behind", "scene": "handcuffs" } ] },
+    { "type": "follow" }
+  ]
+}
