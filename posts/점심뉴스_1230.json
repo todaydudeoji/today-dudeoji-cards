@@ -21,7 +21,8 @@
           ],
           "sub": "옥상 고립됐던 작업자 **13명 구조**",
           "art": "Smoke rising from an apartment building under construction, fire trucks and rescue workers' backs near the site, daytime",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1230/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "소방 **대응 1단계** 발령",
           "art": "Thick black smoke from a four-story commercial building, firefighters spraying water, elderly patients wrapped in blankets being led away from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1230/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "20대 남성 **휴대전화로 답안** 의혹",
           "art": "A Korean university exam hall with rows of desks and a silhouetted student from behind, a police officer's back standing near the entrance",
-          "scene": "investigation"
+          "scene": "investigation",
+          "img": "assets/ai/점심뉴스_1230/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "검은 **기름띠** 해안 유입, 긴급 방제",
           "art": "Black oil slick washing onto a Korean beach, workers in protective suits seen from behind cleaning the shore, overcast sky",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/점심뉴스_1230/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "추미애 의원 아들 의혹 **무혐의 결론**",
           "art": "The back of a prosecutor's office building in Seoul with a closed document folder and a scale of justice on a desk, calm daylight",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/점심뉴스_1230/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "배송 중 **초기 진화**로 확산 차단",
           "art": "A delivery van parked on a mountain road in winter with two couriers seen from behind using extinguishers on a small fire at the roadside",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/점심뉴스_1230/02_3.webp"
         }
       ]
     },
