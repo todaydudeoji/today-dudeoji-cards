@@ -1,0 +1,92 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-30"
+  },
+  "caption": "📰 12월 30일 저녁뉴스\n\n① 무인 아이스크림점서 고교생 흉기 협박, 40대 체포\n② 해남 쓰레기 소각 중 스프레이통 폭발, 2명 부상\n③ 인형뽑기방 앞 드라이버 소지 40대 긴급체포\n④ 방미통위, YTN 최대주주 승인 취소\n⑤ 미국 공습 뒤 쿠바서 미국인 수천 명 발 묶여\n⑥ 올해 마지막 날 전국 눈·비, 새해 첫날 한파\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: KBS, 조선일보, 뉴스1, 연합뉴스, 연합뉴스TV\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "무인 아이스크림점서",
+            "[[고교생 흉기 협박]]"
+          ],
+          "sub": "40대 남성 **현장 인근서 체포**",
+          "art": "A deserted self-service ice cream shop at night with bright freezers, police car with flashing lights parked outside, officer seen from behind",
+          "scene": "police"
+        },
+        {
+          "num": "2",
+          "title": [
+            "해남 쓰레기 소각 중",
+            "[[스프레이통 폭발]]"
+          ],
+          "sub": "불 피우다 터져 **2명 부상**",
+          "art": "A small outdoor trash burning spot in a Korean countryside yard with smoke and scattered aerosol cans, fire truck in the distance, winter evening",
+          "scene": "fire",
+          "img": "assets/ai/저녁뉴스_1230/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "인형뽑기방 앞에",
+            "[[드라이버 든 40대]]"
+          ],
+          "sub": "주머니에 넣고 나타나 **긴급체포**",
+          "art": "A brightly lit claw machine arcade at night with empty street outside, police car with flashing lights, officer seen from behind",
+          "scene": "handcuffs",
+          "img": "assets/ai/저녁뉴스_1230/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "방미통위, YTN",
+            "[[최대주주 승인 취소]]"
+          ],
+          "sub": "유진 측은 **법적 대응 예고**",
+          "art": "A modern broadcasting studio with empty anchor desk and glowing control room windows, no text or logos",
+          "scene": "investigation",
+          "img": "assets/ai/저녁뉴스_1230/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "미국 공습 뒤 쿠바",
+            "[[미국인 수천 명 발 묶여]]"
+          ],
+          "sub": "카드도 못 써 **최대 1만2천 명 추산**",
+          "art": "Crowd of tourists with suitcases seen from behind waiting in a tropical airport terminal, empty departure area, no text or flags",
+          "scene": "airplane",
+          "img": "assets/ai/저녁뉴스_1230/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "올해 마지막 날",
+            "[[전국 눈·비, 해넘이 어려워]]"
+          ],
+          "sub": "새해 첫날엔 **강추위** 온다",
+          "art": "Snow and rain falling over a Korean city street at dusk with cloudy sky, people with umbrellas seen from behind, warm street lamps",
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1230/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
