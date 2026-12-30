@@ -21,7 +21,8 @@
           ],
           "sub": "학생 신속 대피, **1명 화상**",
           "art": "A school building with smoke rising from a cafeteria wing on a cold winter day, fire engine parked outside, children's backpacks lined up on the playground, seen from behind",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1230/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "새벽 신고에 출동해 **현행범 체포**",
           "art": "Back view of two Korean police officers walking toward a quiet apartment entrance at dawn, police car with flashing lights in front, no faces",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/오후뉴스_1230/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "가족 살해 협박 **혐의로 체포**",
           "art": "A police car parked on a dark residential street at night, a police officer silhouette from behind, a single street lamp, empty alley",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/오후뉴스_1230/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "경찰, **구속 상태로 검찰에** 넘겨",
           "art": "Morning rush hour on a Seoul river bridge, police cars and a fire truck blocking lanes, view from behind of officers looking up at a road sign gantry",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/오후뉴스_1230/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "경쟁 제한 우려로 **기업결합 금지**",
           "art": "Two glowing abstract tech building towers facing each other with a large red stop barrier between them, a Korean office worker silhouette watching from behind",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/오후뉴스_1230/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "연간 **22.9% 상승**으로 한 해 마감",
           "art": "A Korean stock exchange trading floor in the evening with a large screen showing a rising yearly chart, a trader silhouette from behind, year-end mood",
-          "scene": "stock_up"
+          "scene": "stock_up",
+          "img": "assets/ai/오후뉴스_1230/02_3.webp"
         }
       ]
     },
