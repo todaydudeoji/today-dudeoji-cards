@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2026-12-30" },
+  "caption": "📰 12월 30일 오전뉴스\n\n① 대전 제과점 직원 손가락 절단 사고\n② 공소청 담장 낙서·화단 방화 20대 여성 체포\n③ 서소문 고가 붕괴, 국토부 '인재' 결론\n④ 선관위 직원 2명 영장심사 31일로 연기\n⑤ 쿠바 지도부, 미국 침공에 대비\n⑥ 김정은 \"트럼프에 좋은 감정, 한국은 배척\"\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스TV, 아시아경제, 뉴스1, MBC, 연합뉴스, YTN, 뉴스핌, 한국일보, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["대전 유명 제과점서", "[[직원 손가락 절단]]"], "sub": "성형기 멈추고 **작업 공간 폐쇄**", "art": "A bakery production kitchen at night with a stopped dough-forming machine, a yellow caution tape across the work area, and warm overhead lights, no people.", "scene": "accident" },
+      { "num": "2", "title": ["공소청 담장 낙서·방화", "[[20대 여성 체포]]"], "sub": "화단에 불 지른 **현행범 체포**", "art": "A grey government building wall at dawn with scorched flower bed in front, police tape, and a police car with flashing lights seen from behind.", "scene": "police" },
+      { "num": "3", "title": ["서소문 고가 붕괴,", "[[국토부 인재 결론]]"], "sub": "강선 최대 **96% 부식**", "art": "A corroded concrete railway overpass with rusty exposed steel cables under a cold grey sky, a safety fence in front, no people.", "scene": "investigation" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["선관위 보안점수 조작 의혹,", "[[영장심사 연기]]"], "sub": "직원 2명 심사 **31일로 연기**", "art": "A courthouse hallway with an empty wooden bench and a clock on the wall, soft morning light, no people.", "scene": "court" },
+      { "num": "5", "title": ["미국 쿠바 공습 뒤,", "[[쿠바 지도부 긴장]]"], "sub": "카스트로 **생포 대비 지시** 보도", "art": "A quiet Havana-style seaside street at dusk with old colorful buildings and an empty road, dark clouds above, no people and no flags.", "scene": "globe" },
+      { "num": "6", "title": ["김정은 \"트럼프엔", "[[좋은 감정]]\""], "sub": "한국은 **무조건 배척 대상**", "art": "A snowy Korean border landscape with a barbed-wire fence and a distant watchtower under a pale morning sky, no people.", "scene": "globe" } ] },
+    { "type": "follow" }
+  ]
+}
