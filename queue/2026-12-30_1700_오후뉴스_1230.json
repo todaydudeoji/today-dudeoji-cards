@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-30"
+  },
+  "caption": "📰 12월 30일 오후뉴스\n\n① 대전 초등학교 급식실 화재, 260명 대피\n② 관악구 자택서 남편 위협한 30대 여성 체포\n③ 전 연인 스토킹·협박 50대 남성 체포\n④ 서강대교 고공시위 50대 구속 송치\n⑤ 공정위, 네이버·두나무 기업결합 불허\n⑥ 코스피 5,177.80으로 2026년 마감\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 뉴스핌, 대전일보, 연합뉴스, 중앙일보, 뉴스1, MBC, 동아일보, SBS, 뉴시스, 조선일보, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "대전 초등학교 급식실",
+            "[[불, 260명 대피]]"
+          ],
+          "sub": "학생 신속 대피, **1명 화상**",
+          "art": "A school building with smoke rising from a cafeteria wing on a cold winter day, fire engine parked outside, children's backpacks lined up on the playground, seen from behind",
+          "scene": "fire"
+        },
+        {
+          "num": "2",
+          "title": [
+            "관악구 자택서 남편 위협",
+            "[[30대 여성 체포]]"
+          ],
+          "sub": "새벽 신고에 출동해 **현행범 체포**",
+          "art": "Back view of two Korean police officers walking toward a quiet apartment entrance at dawn, police car with flashing lights in front, no faces",
+          "scene": "police"
+        },
+        {
+          "num": "3",
+          "title": [
+            "전 연인 스토킹·협박",
+            "[[50대 남성 체포]]"
+          ],
+          "sub": "가족 살해 협박 **혐의로 체포**",
+          "art": "A police car parked on a dark residential street at night, a police officer silhouette from behind, a single street lamp, empty alley",
+          "scene": "handcuffs"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "서강대교 5시간 고공시위",
+            "[[50대 구속 송치]]"
+          ],
+          "sub": "경찰, **구속 상태로 검찰에** 넘겨",
+          "art": "Morning rush hour on a Seoul river bridge, police cars and a fire truck blocking lanes, view from behind of officers looking up at a road sign gantry",
+          "scene": "police"
+        },
+        {
+          "num": "5",
+          "title": [
+            "네이버·두나무 결합",
+            "[[공정위 불허]]"
+          ],
+          "sub": "경쟁 제한 우려로 **기업결합 금지**",
+          "art": "Two glowing abstract tech building towers facing each other with a large red stop barrier between them, a Korean office worker silhouette watching from behind",
+          "scene": "money"
+        },
+        {
+          "num": "6",
+          "title": [
+            "코스피 2026년 마감",
+            "[[5,177.80]]"
+          ],
+          "sub": "연간 **22.9% 상승**으로 한 해 마감",
+          "art": "A Korean stock exchange trading floor in the evening with a large screen showing a rising yearly chart, a trader silhouette from behind, year-end mood",
+          "scene": "stock_up"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
