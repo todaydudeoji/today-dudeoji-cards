@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "점심 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-30"
+  },
+  "caption": "📰 12월 30일 점심뉴스\n\n① 청주 아파트 공사장 화재, 13명 구조\n② 대전 선화동 건물 화재, 요양병원 환자 180명 대피\n③ 연세대 편입시험 AI 커닝 20대 구속영장 신청\n④ 진도 유조선 충돌 사고, 기름 제주 해안 유입\n⑤ 공소청, 추미애 의원 아들 군무이탈 의혹 혐의없음\n⑥ 택배기사 2명 초기 진화로 강원 산불 확산 막아\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, KBS, 뉴스1, 뉴시스, SBS, 중앙일보, JTBC, YTN, 헤드라인제주, 녹색경제신문, 신아일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "청주 아파트 공사장 화재,",
+            "[[13명 구조]]"
+          ],
+          "sub": "옥상 고립됐던 작업자 **13명 구조**",
+          "art": "Smoke rising from an apartment building under construction, fire trucks and rescue workers' backs near the site, daytime",
+          "scene": "fire"
+        },
+        {
+          "num": "2",
+          "title": [
+            "대전 선화동 건물 화재,",
+            "[[요양병원 180명 대피]]"
+          ],
+          "sub": "소방 **대응 1단계** 발령",
+          "art": "Thick black smoke from a four-story commercial building, firefighters spraying water, elderly patients wrapped in blankets being led away from behind",
+          "scene": "fire"
+        },
+        {
+          "num": "3",
+          "title": [
+            "연세대 편입시험 AI 커닝,",
+            "[[구속영장 신청]]"
+          ],
+          "sub": "20대 남성 **휴대전화로 답안** 의혹",
+          "art": "A Korean university exam hall with rows of desks and a silhouetted student from behind, a police officer's back standing near the entrance",
+          "scene": "investigation"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "진도 유조선 충돌 사고,",
+            "[[제주 해안까지 기름]]"
+          ],
+          "sub": "검은 **기름띠** 해안 유입, 긴급 방제",
+          "art": "Black oil slick washing onto a Korean beach, workers in protective suits seen from behind cleaning the shore, overcast sky",
+          "scene": "accident"
+        },
+        {
+          "num": "5",
+          "title": [
+            "공소청 \"아들 군무이탈",
+            "[[혐의없음]]\""
+          ],
+          "sub": "추미애 의원 아들 의혹 **무혐의 결론**",
+          "art": "The back of a prosecutor's office building in Seoul with a closed document folder and a scale of justice on a desk, calm daylight",
+          "scene": "court"
+        },
+        {
+          "num": "6",
+          "title": [
+            "택배기사 2명이 불 진압,",
+            "[[강원 산불 막았다]]"
+          ],
+          "sub": "배송 중 **초기 진화**로 확산 차단",
+          "art": "A delivery van parked on a mountain road in winter with two couriers seen from behind using extinguishers on a small fire at the roadside",
+          "scene": "fire"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
