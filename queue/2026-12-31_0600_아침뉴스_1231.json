@@ -1,0 +1,25 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오늘의 이슈 [[TOP9]]"], "date": "2026-12-31" },
+  "caption": "📰 12월 31일 아침뉴스\n\n① 대구 전세사기 의혹, 피해 추정 52억 원\n② 제주 실종사건 허위 종결 경찰 16명 추가 징계\n③ 훈련병 얼차려 사망, 징역 5년 6개월\n④ 쎈수학 대표 공소청 송치\n⑤ 독일 아파트 붕괴 8명 사망, 방화 의혹\n⑥ 용인 횡단보도 40대 화물차 사고로 사망\n⑦ 미 연준 12월 금리 인상 만장일치\n⑧ 트럼프-푸틴 통화, 1월 평화협상 재개\n⑨ 미 국방부 \"중국, 서해에 핵잠 기지 구축\"\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 뉴스1, 머니투데이, 한국경제, 뉴시스, 서울경제, KBS, 부산일보, 한겨레, 이데일리, 중앙일보, 연합뉴스, 연합뉴스TV, 뉴스핌\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["예능 나온 중개사 의혹", "[[전세사기 52억]]"], "sub": "대구 **120가구** 피해 호소", "art": "A quiet apartment complex in Daegu at dusk with a closed real estate office door and a few residents standing worried outside.", "scene": "scam" },
+      { "num": "2", "title": ["제주 실종사건 허위 종결", "[[경찰 16명 추가 징계]]"], "sub": "6명은 **중징계** 대상", "art": "A Korean police station building at dawn with empty desks seen through a window and a stack of case folders.", "scene": "investigation" },
+      { "num": "3", "title": ["훈련병 얼차려 사망", "[[징역 5년 6개월]]"], "sub": "법원이 **실형** 선고", "art": "A courthouse exterior in winter morning light with a wooden gavel in the foreground, no people.", "scene": "court" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["'쎈수학' 대표", "[[공소청 송치]]"], "sub": "직원 **옥상 소집** 망치질 의혹", "art": "A rooftop of an office building at noon with a hammer lying next to a broken computer monitor, no people.", "scene": "investigation" },
+      { "num": "5", "title": ["독일 아파트 붕괴", "[[8명 사망, 방화 의혹]]"], "sub": "50대 입주민 **살인 영장**", "art": "A collapsed four-story apartment building in Germany at dawn with rescue workers seen from behind and emergency lights.", "scene": "fire" },
+      { "num": "6", "title": ["용인서 신호 건너던", "[[40대 화물차에 숨져]]"], "sub": "**26톤** 화물차와 충돌", "art": "A pedestrian crosswalk on a rainy city road at night with a large truck stopped and police tape, no people.", "scene": "accident" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "7", "title": ["미 연준 12월 회의", "[[금리 인상 만장일치]]"], "sub": "내년 **추가 인상** 시사", "art": "A grand marble central bank building exterior in Washington on a cold gray afternoon with a rising arrow shaped sculpture.", "scene": "money" },
+      { "num": "8", "title": ["트럼프-푸틴 통화", "[[1월 평화협상 재개]]"], "sub": "아부다비서 **우크라이나** 협상", "art": "Two empty chairs facing each other at a long conference table in a bright hall with a globe in the corner.", "scene": "globe" },
+      { "num": "9", "title": ["미 국방부 \"중국", "[[서해에 핵잠 기지]]\""], "sub": "미국 본토 **표적지 늘어**", "art": "A dark submarine silhouette surfacing near a rocky coastline at dusk with a navy patrol ship in the distance.", "scene": "globe" }
+    ] },
+    { "type": "checklist", "label": "오늘 기억할 것", "heading": ["오늘의 [[체크]]"], "items": ["올해 마지막 날 눈·비", "수도권 최대 5cm 눈", "퇴근길 빙판 조심", "보신각 타종 행사", "새해 첫날 강추위"], "note": "🔖 저장해 두고 필요할 때 꺼내 보세요" },
+    { "type": "follow" }
+  ]
+}
