@@ -21,7 +21,8 @@
           ],
           "sub": "기본법·지방세법 **극적 처리**",
           "art": "The empty main hall of a national assembly building at night, rows of desks under bright lights, a wall clock showing close to midnight",
-          "scene": "assembly"
+          "scene": "assembly",
+          "img": "assets/ai/저녁뉴스_1231/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "경주시 공무원 등 **2명**, 재판은 계속",
           "art": "A Korean traveler seen from behind walking out through an open gate of a building at dusk with a small suitcase, airport terminal in the distance",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/저녁뉴스_1231/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "인도령 지역 **마을 덮쳐**",
           "art": "A snowy Himalayan mountain village buried under a huge avalanche of snow, rescue workers in orange jackets seen from behind with shovels",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/저녁뉴스_1231/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "컨베이어·철제 프레임에 **끼여**",
           "art": "Interior of a brick factory with a stopped conveyor belt and stacked bricks, yellow caution tape across the machine, empty workplace, evening light",
-          "scene": "accident"
+          "scene": "accident",
+          "img": "assets/ai/저녁뉴스_1231/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "휴전 첫날 **추가 맞교환**",
           "art": "Two groups of soldiers seen from behind walking toward each other across a snowy road at a border crossing in winter, bus waiting at the side",
-          "scene": "globe"
+          "scene": "globe",
+          "img": "assets/ai/저녁뉴스_1231/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "중국 경제 **활력·회복력** 강조",
           "art": "A Chinese city skyline with tall skyscrapers and a busy harbor with container cranes at dusk, a few winter lights glowing",
-          "scene": "money"
+          "scene": "money",
+          "img": "assets/ai/저녁뉴스_1231/02_3.webp"
         }
       ]
     },
