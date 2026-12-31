@@ -1,0 +1,19 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2026-12-31" },
+  "caption": "📰 12월 31일 오전뉴스\n\n① 김해 10대 전 연인 살해 40대 구속\n② 부산 오토바이 연석 충돌, 10대 2명 사망\n③ 산청 돈사 화재, 돼지 6천여 마리 폐사\n④ 투자사기 수거책 70대 구속\n⑤ 캄보디아서 북한 20대 남성 자금세탁 혐의 구속\n⑥ 올해 마지막 밤 체감 영하 20도, 새해 첫날 제주 눈\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 동아일보, 중앙일보, 뉴시스, KBS, 뉴스핌, 연합뉴스TV, 매일경제, 경향신문, 한겨레\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["김해서 10대 전 연인", "[[살해한 40대 구속]]"], "sub": "다툼 끝에 범행, **구속** 송치", "art": "A police tape line across a quiet apartment alley at dawn, a parked police car with flashing lights seen from behind, empty street, cold blue light.", "scene": "handcuffs" },
+      { "num": "2", "title": ["부산 강서구 한밤", "[[오토바이 10대 2명 사망]]"], "sub": "연석 충돌 뒤 **70m** 미끄러져", "art": "A night road in a Korean port city with a curb divider, a police car and an ambulance parked with lights on, evidence markers on the asphalt, no people.", "scene": "accident" },
+      { "num": "3", "title": ["산청 대형 돈사 화재", "[[돼지 6천여 마리 폐사]]"], "sub": "재산 피해 **11억여 원**", "art": "A large pig farm building at night with flames and smoke, fire trucks spraying water from behind, orange glow against a dark sky in a rural valley.", "scene": "fire" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["가짜 사원증 내밀며", "[[투자사기 수거책 구속]]"], "sub": "증권사 사칭해 **1.5억** 가로채", "art": "A Korean man in his seventies seen from behind walking away on a street while an unmarked police car pulls up, an envelope of cash on the sidewalk, afternoon light.", "scene": "scam" },
+      { "num": "5", "title": ["캄보디아서 북한 남성", "[[1조원대 자금세탁]]"], "sub": "비트코인 세탁 혐의로 **구속**", "art": "A dim room in Southeast Asia with several laptops and glowing monitors showing charts, golden coins floating above them, police flashlights shining through a door.", "scene": "investigation" },
+      { "num": "6", "title": ["올해 마지막 밤 한파", "[[체감 영하 20도]]"], "sub": "새해 첫날 제주 **강풍·눈**", "art": "A snowy Korean coastal village at sunrise with strong wind blowing snow across a road, bare trees, frozen sea in the distance, people bundled in thick coats seen from behind.", "scene": "snow" }
+    ] },
+    { "type": "follow" }
+  ]
+}
