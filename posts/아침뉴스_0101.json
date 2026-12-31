@@ -21,7 +21,8 @@
           ],
           "sub": "보안 부실 은폐 혐의, 법원 **기각**",
           "art": "A empty courthouse corridor at night with a closed wooden door and a gavel on a desk, dim lights",
-          "scene": "court"
+          "scene": "court",
+          "img": "assets/ai/아침뉴스_0101/01_1.webp"
         },
         {
           "num": "2",
@@ -31,7 +32,8 @@
           ],
           "sub": "실종 60명, 헬기도 **발 묶여**",
           "art": "A snow-covered Himalayan mountain village buried under a huge avalanche, rescue helicopter grounded in heavy snowfall",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/아침뉴스_0101/01_2.webp"
         },
         {
           "num": "3",
@@ -41,7 +43,8 @@
           ],
           "sub": "유력 용의자는 **사망**했다",
           "art": "Police tape across a quiet residential street at dawn with a parked police car, seen from behind, no people faces",
-          "scene": "police"
+          "scene": "police",
+          "img": "assets/ai/아침뉴스_0101/01_3.webp"
         }
       ]
     },
@@ -56,7 +59,8 @@
           ],
           "sub": "대응 1단계, 소방 **진화 중**",
           "art": "Two greenhouse structures burning at dusk with fire trucks and firefighters seen from behind spraying water",
-          "scene": "fire"
+          "scene": "fire",
+          "img": "assets/ai/아침뉴스_0101/02_1.webp"
         },
         {
           "num": "5",
@@ -66,7 +70,8 @@
           ],
           "sub": "폭발물 의심, 日 유학생 **체포**",
           "art": "A closed subway station entrance in Hong Kong with barricades and police seen from behind at night",
-          "scene": "handcuffs"
+          "scene": "handcuffs",
+          "img": "assets/ai/아침뉴스_0101/02_2.webp"
         },
         {
           "num": "6",
@@ -76,7 +81,8 @@
           ],
           "sub": "연말 **극적 처리**로 공백 피해",
           "art": "The National Assembly building in Seoul at night with lit windows and a clock showing near midnight",
-          "scene": "assembly"
+          "scene": "assembly",
+          "img": "assets/ai/아침뉴스_0101/02_3.webp"
         }
       ]
     },
@@ -91,7 +97,8 @@
           ],
           "sub": "민생 역전의 시간, **통합·포용**",
           "art": "A Korean sunrise over Seoul city skyline on New Year morning with warm golden light",
-          "scene": "assembly"
+          "scene": "assembly",
+          "img": "assets/ai/아침뉴스_0101/03_1.webp"
         },
         {
           "num": "8",
@@ -101,7 +108,8 @@
           ],
           "sub": "서울 낮 **영하 8도** 종일 추위",
           "art": "A snowy Korean street on a freezing New Year morning, a person in a thick padded coat walking away, breath steam",
-          "scene": "snow"
+          "scene": "snow",
+          "img": "assets/ai/아침뉴스_0101/03_2.webp"
         },
         {
           "num": "9",
@@ -111,7 +119,8 @@
           ],
           "sub": "미국 공습 뒤 체포됐다 **풀려나**",
           "art": "An empty Havana-style street at dusk with old buildings and a quiet avenue, no flags or text",
-          "scene": "globe"
+          "scene": "globe",
+          "img": "assets/ai/아침뉴스_0101/03_3.webp"
         }
       ]
     },
