@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오후 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-31"
+  },
+  "caption": "📰 12월 31일 오후뉴스\n\n① 제천 약혼남 살해 피의자 신상정보 공개 결정\n② 에콰도르 군용기 활주로 이탈, 민간 건물 충돌\n③ 네팔 홍수 실종 한국인 2명 시신 확인\n④ 경기 광주 목제품 공장 화재, 대응 1단계\n⑤ 소노인터내셔널 고객 개인정보 유출\n⑥ 트럼프, 중국차 미국 판매 금지법 서명\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 문화일보, BBC\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "제천 약혼남 살해",
+            "[[피의자 신상 공개]]"
+          ],
+          "sub": "공개 결정, **내달 6일** 공개",
+          "art": "Police tape and a patrol car at dusk on a quiet Korean street in winter, seen from behind a police officer silhouette.",
+          "scene": "police",
+          "img": "assets/ai/오후뉴스_1231/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "에콰도르 군용기",
+            "[[활주로 이탈 건물 충돌]]"
+          ],
+          "sub": "민간 건물과 충돌, **5명 사상**",
+          "art": "A military transport plane that skidded off a runway and stopped beside damaged houses, with rescue workers seen from behind, daytime.",
+          "scene": "airplane",
+          "img": "assets/ai/오후뉴스_1231/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "네팔 홍수 실종",
+            "[[한국인 2명 시신 확인]]"
+          ],
+          "sub": "9명 중 2명, 사고 **4개월 만**",
+          "art": "A flooded mountain valley river in Nepal after the water receded, with rescue workers seen from behind searching the riverbank, overcast sky.",
+          "scene": "accident",
+          "img": "assets/ai/오후뉴스_1231/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "경기 광주 공장",
+            "[[목제품 제조공장 불]]"
+          ],
+          "sub": "소방 **대응 1단계** 발령",
+          "art": "A wooden-products factory with smoke rising from the roof and several fire trucks parked in front, firefighters seen from behind, winter afternoon.",
+          "scene": "fire",
+          "img": "assets/ai/오후뉴스_1231/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "소노인터내셔널",
+            "[[고객 개인정보 유출]]"
+          ],
+          "sub": "회사 \"**내부 시스템 설정 오류**\"",
+          "art": "A worried Korean office worker seen from behind looking at a dark computer monitor in an empty office, a padlock icon floating above the desk.",
+          "scene": "investigation",
+          "img": "assets/ai/오후뉴스_1231/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "트럼프 서명",
+            "[[중국차 판매 금지법]]"
+          ],
+          "sub": "정제구리엔 **관세 15%** 부과",
+          "art": "Rows of unbranded electric cars parked at a US port terminal with cargo cranes behind them, grey winter sky.",
+          "scene": "globe",
+          "img": "assets/ai/오후뉴스_1231/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
