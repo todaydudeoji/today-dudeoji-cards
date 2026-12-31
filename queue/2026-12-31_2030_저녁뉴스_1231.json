@@ -1,0 +1,87 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "저녁 이슈 [[TOP6]]"
+    ],
+    "date": "2026-12-31"
+  },
+  "caption": "📰 12월 31일 저녁뉴스\n\n① 지방세기본법·지방세법, 일몰 4시간 앞두고 국회 통과\n② 캄보디아 구금 경주시 공무원 등 2명 18일 만에 석방\n③ 인도령 카슈미르 눈사태, 최소 28명 사망·60명 실종\n④ 인천 벽돌공장서 컨베이어에 끼인 80대 사망\n⑤ 러·우크라, 새해 휴전 첫날 포로 350명씩 교환\n⑥ 시진핑 \"중국 경제, 압박 속에서도 성장\"\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 동아일보, 경향신문, 중앙일보, KBS, 한겨레, 뉴시스, 파이낸셜뉴스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #저녁뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "일몰 4시간 앞두고",
+            "[[지방세법 국회 통과]]"
+          ],
+          "sub": "기본법·지방세법 **극적 처리**",
+          "art": "The empty main hall of a national assembly building at night, rows of desks under bright lights, a wall clock showing close to midnight",
+          "scene": "assembly"
+        },
+        {
+          "num": "2",
+          "title": [
+            "캄보디아 구금 공무원",
+            "[[18일 만에 석방]]"
+          ],
+          "sub": "경주시 공무원 등 **2명**, 재판은 계속",
+          "art": "A Korean traveler seen from behind walking out through an open gate of a building at dusk with a small suitcase, airport terminal in the distance",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "3",
+          "title": [
+            "카슈미르 폭설 눈사태",
+            "[[28명 사망·60명 실종]]"
+          ],
+          "sub": "인도령 지역 **마을 덮쳐**",
+          "art": "A snowy Himalayan mountain village buried under a huge avalanche of snow, rescue workers in orange jackets seen from behind with shovels",
+          "scene": "snow"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "인천 벽돌공장 끼임",
+            "[[80대 일용직 사망]]"
+          ],
+          "sub": "컨베이어·철제 프레임에 **끼여**",
+          "art": "Interior of a brick factory with a stopped conveyor belt and stacked bricks, yellow caution tape across the machine, empty workplace, evening light",
+          "scene": "accident"
+        },
+        {
+          "num": "5",
+          "title": [
+            "러·우크라 새해 휴전",
+            "[[포로 350명씩 교환]]"
+          ],
+          "sub": "휴전 첫날 **추가 맞교환**",
+          "art": "Two groups of soldiers seen from behind walking toward each other across a snowy road at a border crossing in winter, bus waiting at the side",
+          "scene": "globe"
+        },
+        {
+          "num": "6",
+          "title": [
+            "시진핑 신년 메시지",
+            "[[\"압박 속에도 성장\"]]"
+          ],
+          "sub": "중국 경제 **활력·회복력** 강조",
+          "art": "A Chinese city skyline with tall skyscrapers and a busy harbor with container cranes at dusk, a few winter lights glowing",
+          "scene": "money"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
