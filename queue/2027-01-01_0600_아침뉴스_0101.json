@@ -1,0 +1,137 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오늘의 이슈 [[TOP9]]"
+    ],
+    "date": "2027-01-01"
+  },
+  "caption": "📰 1월 1일 아침뉴스\n\n① 선관위 직원 2명 구속영장 또 기각\n② 카슈미르 눈사태 28명 사망·60명 실종\n③ 익산 둔기 사건, 여성 2명 사상\n④ 분당 비닐하우스 화재 2개 동 전소\n⑤ 홍콩 지하철역 폭발물 의심 유학생 체포\n⑥ 5개 일몰 법안 연말 극적 처리\n⑦ 이 대통령 신년사, 양극화 극복 강조\n⑧ 새해 첫날 한파·충청 이남 눈\n⑨ 쿠바 반체제 인사 가택연금 조건 석방\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, KBS, MBC, JTBC, 중앙일보, 한국일보, 동아일보, 한국경제, YTN, 뉴스1\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "선관위 직원 2명",
+            "[[구속영장 또 기각]]"
+          ],
+          "sub": "보안 부실 은폐 혐의, 법원 **기각**",
+          "art": "A empty courthouse corridor at night with a closed wooden door and a gavel on a desk, dim lights",
+          "scene": "court"
+        },
+        {
+          "num": "2",
+          "title": [
+            "인도령 카슈미르",
+            "[[눈사태로 28명 사망]]"
+          ],
+          "sub": "실종 60명, 헬기도 **발 묶여**",
+          "art": "A snow-covered Himalayan mountain village buried under a huge avalanche, rescue helicopter grounded in heavy snowfall",
+          "scene": "snow"
+        },
+        {
+          "num": "3",
+          "title": [
+            "익산서 둔기에",
+            "[[여성 2명 사상]]"
+          ],
+          "sub": "유력 용의자는 **사망**했다",
+          "art": "Police tape across a quiet residential street at dawn with a parked police car, seen from behind, no people faces",
+          "scene": "police"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "분당 비닐하우스",
+            "[[2개 동 전소]]"
+          ],
+          "sub": "대응 1단계, 소방 **진화 중**",
+          "art": "Two greenhouse structures burning at dusk with fire trucks and firefighters seen from behind spraying water",
+          "scene": "fire"
+        },
+        {
+          "num": "5",
+          "title": [
+            "홍콩 지하철역",
+            "[[3시간 폐쇄 소동]]"
+          ],
+          "sub": "폭발물 의심, 日 유학생 **체포**",
+          "art": "A closed subway station entrance in Hong Kong with barricades and police seen from behind at night",
+          "scene": "handcuffs"
+        },
+        {
+          "num": "6",
+          "title": [
+            "여야, 4시간 남기고",
+            "[[5개 법안 일몰 면해]]"
+          ],
+          "sub": "연말 **극적 처리**로 공백 피해",
+          "art": "The National Assembly building in Seoul at night with lit windows and a clock showing near midnight",
+          "scene": "assembly"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "7",
+          "title": [
+            "이 대통령 신년사",
+            "[[양극화 극복 강조]]"
+          ],
+          "sub": "민생 역전의 시간, **통합·포용**",
+          "art": "A Korean sunrise over Seoul city skyline on New Year morning with warm golden light",
+          "scene": "assembly"
+        },
+        {
+          "num": "8",
+          "title": [
+            "새해 첫날 한파",
+            "[[충청·전라·제주 눈]]"
+          ],
+          "sub": "서울 낮 **영하 8도** 종일 추위",
+          "art": "A snowy Korean street on a freezing New Year morning, a person in a thick padded coat walking away, breath steam",
+          "scene": "snow"
+        },
+        {
+          "num": "9",
+          "title": [
+            "쿠바 반체제 인사",
+            "[[가택연금 조건 석방]]"
+          ],
+          "sub": "미국 공습 뒤 체포됐다 **풀려나**",
+          "art": "An empty Havana-style street at dusk with old buildings and a quiet avenue, no flags or text",
+          "scene": "globe"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "오늘 기억할 것",
+      "heading": [
+        "오늘의 [[체크]]"
+      ],
+      "items": [
+        "서울 낮 영하 8도",
+        "충청·전라·제주 눈",
+        "빙판길 운전 조심",
+        "해돋이 방한 필수",
+        "수도관 동파 점검"
+      ],
+      "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
