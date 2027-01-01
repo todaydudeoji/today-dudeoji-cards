@@ -1,0 +1,137 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "오늘의 이슈 [[TOP9]]"
+  ],
+  "date": "2027-01-02"
+ },
+ "caption": "📰 1월 2일 아침뉴스\n\n① 서울역 KTX, 선로 무단 진입자와 충돌\n② 제주 기름 유출 방제구역 성산까지 확대\n③ 결별 요구에 동거녀 살해한 30대 체포\n④ 세무사 수석 AI 계정 20여 개 의혹, 경찰 수사\n⑤ 제주 새해 첫날 강풍·폭설, 사고 잇따라\n⑥ 뉴욕 맨해튼 가스통 폭발 8명 부상\n⑦ 쿠바, 폭격 맞은 드론 시설 첫 공개\n⑧ 러·우 새해 휴전에도 민간인 사망\n⑨ 휘발윳값 33주째 하락\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 조선일보, 동아일보, YTN, KBS, 한국경제, 머니투데이, 매일경제, 뉴스1\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #아침뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "서울역 진입 KTX,",
+      "선로 [[무단 진입자]] 충돌"
+     ],
+     "sub": "20대 남성 **중상**, 열차 한때 정차",
+     "art": "A high-speed train stopped at a big city station platform at night, railway staff and rescue workers seen from behind near the tracks, flashing ambulance lights",
+     "scene": "accident"
+    },
+    {
+     "num": "2",
+     "title": [
+      "제주 기름 유출,",
+      "방제구역 [[성산까지]]"
+     ],
+     "sub": "사고 대응 3일째, 현장 **대응 강화**",
+     "art": "Workers in protective suits seen from behind cleaning oil from a rocky Jeju coastline on a windy winter day, absorbent booms floating in the sea",
+     "scene": "accident"
+    },
+    {
+     "num": "3",
+     "title": [
+      "결별 요구에 살해,",
+      "30대 [[긴급 체포]]"
+     ],
+     "sub": "동거하던 여성 숨지게 한 **혐의**",
+     "art": "Two police officers seen from behind standing by a police car outside an apartment building at dusk, police tape across the entrance",
+     "scene": "police"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "세무사 수석,",
+      "AI 계정 [[20여 개]] 빌려"
+     ],
+     "sub": "경찰, 연인 주거지 **압수수색**",
+     "art": "Police investigators seen from behind carrying evidence boxes out of an apartment entrance, a laptop and evidence markers on a table",
+     "scene": "investigation"
+    },
+    {
+     "num": "5",
+     "title": [
+      "제주 새해 첫날,",
+      "강풍·폭설에 [[사고 잇따라]]"
+     ],
+     "sub": "차량 전복·어선 **화재** 발생",
+     "art": "A snowy windy Jeju road with an overturned car and a fire truck, firefighters seen from behind, a fishing boat smoking in a harbor in the distance",
+     "scene": "fire"
+    },
+    {
+     "num": "6",
+     "title": [
+      "맨해튼 트럭 안",
+      "[[가스통 폭발]]"
+     ],
+     "sub": "조리용 가스통 터져 **8명 부상**",
+     "art": "A food truck on a New York city street after an explosion, ambulances and firefighters seen from behind, smoke rising between tall buildings",
+     "scene": "ambulance"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "7",
+     "title": [
+      "쿠바, 폭격 맞은",
+      "[[드론 시설]] 첫 공개"
+     ],
+     "sub": "쿠바 \"순전히 **방어용**\"",
+     "art": "A damaged industrial hangar with small drones lined up inside, soldiers seen from behind, dusty light, tropical palm trees outside",
+     "scene": "globe"
+    },
+    {
+     "num": "8",
+     "title": [
+      "러·우 새해 휴전에도",
+      "[[민간인 사망]]"
+     ],
+     "sub": "대규모 공습은 **없었다**",
+     "art": "A quiet snowy town street with a damaged apartment block and a lone emergency worker seen from behind, overcast winter sky",
+     "scene": "globe"
+    },
+    {
+     "num": "9",
+     "title": [
+      "휘발윳값 [[33주째]]",
+      "하락, 경유도 내려"
+     ],
+     "sub": "경유 10개월 만에 **1,800원 밑**",
+     "art": "A Korean gas station in the early morning with a car refueling, winter light, empty price board without any text",
+     "scene": "money"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "label": "오늘 기억할 것",
+   "heading": [
+    "오늘의 [[체크]]"
+   ],
+   "items": [
+    "전국 강풍·곳곳 눈",
+    "서해안 최대 10㎝ 눈",
+    "빙판길 서행 운전",
+    "전남광주 강추위 주의",
+    "비닐하우스 전기 점검"
+   ],
+   "note": "🔖 저장해 두고 필요할 때 꺼내 보세요"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
