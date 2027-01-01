@@ -1,0 +1,93 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": {
+    "kicker": "NEWS BRIEFING",
+    "title": [
+      "오전 이슈 [[TOP6]]"
+    ],
+    "date": "2027-01-01"
+  },
+  "caption": "📰 1월 1일 오전뉴스\n\n① 결별 요구에 여자친구 살해한 30대 긴급 체포\n② 새해 첫날 춘천 아파트 복도 화재, 29명 대피\n③ 음주운전 승용차가 SUV 추돌, 피해 차량 운전자 사망\n④ 채무자 폭행한 40대 구속 수순\n⑤ 김정은, 탄도미사일 요격 성공 공개\n⑥ 작년 수출 1조1931억달러, 역대 최대\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 강원일보, 강원도민일보, 뉴스1, 뉴시스, 매일경제, 한국경제, 중앙일보\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "1",
+          "title": [
+            "결별 요구에",
+            "[[여자친구 살해 30대]]"
+          ],
+          "sub": "경찰이 **긴급 체포**했어요",
+          "art": "A Korean police officer seen from behind standing at the entrance of an apartment building at dawn, police tape across the doorway, flashing police car lights reflected on the wet ground.",
+          "scene": "handcuffs",
+          "img": "assets/ai/오전뉴스_0101/01_1.webp"
+        },
+        {
+          "num": "2",
+          "title": [
+            "새해 첫날 춘천",
+            "[[아파트 복도 화재]]"
+          ],
+          "sub": "**29명 대피**, 4명 경상",
+          "art": "A Korean apartment building at night with smoke drifting from a hallway window, a fire truck and firefighters seen from behind, residents in winter coats gathered at a safe distance.",
+          "scene": "fire",
+          "img": "assets/ai/오전뉴스_0101/01_2.webp"
+        },
+        {
+          "num": "3",
+          "title": [
+            "음주운전 승용차가",
+            "[[SUV 들이받아]]"
+          ],
+          "sub": "피해 차량 운전자 **사망**",
+          "art": "A dark city road at dawn with two damaged cars stopped at the roadside, police cones and a police car with flashing lights, an officer seen from behind.",
+          "scene": "accident",
+          "img": "assets/ai/오전뉴스_0101/01_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "issues",
+      "items": [
+        {
+          "num": "4",
+          "title": [
+            "돈 안 갚는다며",
+            "[[채무자 폭행 40대]]"
+          ],
+          "sub": "경찰, **구속 수순**",
+          "art": "A police station entrance in the early morning, a police officer seen from behind holding a clipboard, a police patrol car parked outside in winter light.",
+          "scene": "police",
+          "img": "assets/ai/오전뉴스_0101/02_1.webp"
+        },
+        {
+          "num": "5",
+          "title": [
+            "김정은 군수공장 방문",
+            "[[요격 성공 주장]]"
+          ],
+          "sub": "북한 **탄도미사일 요격**",
+          "art": "A large dim factory hall with rows of missile-shaped metal cylinders on stands, workers in helmets seen from behind, cold industrial lighting.",
+          "scene": "globe",
+          "img": "assets/ai/오전뉴스_0101/02_2.webp"
+        },
+        {
+          "num": "6",
+          "title": [
+            "작년 수출 총액",
+            "[[역대 최대 경신]]"
+          ],
+          "sub": "**1조1931억달러**",
+          "art": "A busy container port at sunrise with stacked colorful shipping containers, tall cranes and a large cargo ship, golden light over the water.",
+          "scene": "stock_up",
+          "img": "assets/ai/오전뉴스_0101/02_3.webp"
+        }
+      ]
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}
