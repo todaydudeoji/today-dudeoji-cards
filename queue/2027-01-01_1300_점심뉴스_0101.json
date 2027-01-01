@@ -1,0 +1,87 @@
+{
+ "handle": "@today_dudeoji",
+ "theme": "brief",
+ "brief": {
+  "kicker": "NEWS BRIEFING",
+  "title": [
+   "점심 이슈 [[TOP6]]"
+  ],
+  "date": "2027-01-01"
+ },
+ "caption": "📰 1월 1일 점심뉴스\n\n① 제주 한림항 어선 2척 화재, 인명 피해 없어\n② 새해 첫날 한파 속 서울 도로 곳곳 추돌, 4명 부상\n③ 중부내륙고속도로 SUV-화물차 추돌, 60대 동승자 중상\n④ 강풍 제주공항 항공편 50편 결항\n⑤ 서울대 구글 메일 이용자 개인정보 유출\n⑥ 트럼프 \"이란 공격 임박한 것 없다\"\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+ "cards": [
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "1",
+     "title": [
+      "제주 한림항",
+      "[[어선 2척 화재]]"
+     ],
+     "sub": "대응 1단계, **인명 피해 없어요**",
+     "art": "A fishing harbor on Jeju island at midday, two small fishing boats with smoke rising, a fire boat spraying water, firefighters seen from behind on the pier.",
+     "scene": "fire"
+    },
+    {
+     "num": "2",
+     "title": [
+      "새해 첫날 한파에",
+      "[[서울 도로 추돌]]"
+     ],
+     "sub": "곳곳 사고로 **4명 부상**",
+     "art": "A cold icy Seoul road on a winter day, several cars bumper to bumper after a collision, police car with flashing lights, no people visible.",
+     "scene": "accident"
+    },
+    {
+     "num": "3",
+     "title": [
+      "중부내륙고속도로",
+      "[[SUV-화물차 추돌]]"
+     ],
+     "sub": "동승한 60대가 **중상**",
+     "art": "A wide Korean highway in winter, an SUV stopped behind a large cargo truck, ambulance and police car with flashing lights, responders seen from behind.",
+     "scene": "ambulance"
+    }
+   ]
+  },
+  {
+   "type": "issues",
+   "items": [
+    {
+     "num": "4",
+     "title": [
+      "강풍 몰아친 제주공항",
+      "[[항공편 50편 결항]]"
+     ],
+     "sub": "**50편**이 뜨지 못했어요",
+     "art": "An airport terminal on Jeju island in strong wind, airplanes parked on the apron with windsock blowing hard, empty departure hall with luggage carts, gray sky.",
+     "scene": "airplane"
+    },
+    {
+     "num": "5",
+     "title": [
+      "서울대 구글 메일",
+      "[[개인정보 유출]]"
+     ],
+     "sub": "대학가 해킹 **비상**",
+     "art": "A Korean university student seen from behind sitting at a laptop in a dim library, a big red warning padlock icon glowing on the screen without any text.",
+     "scene": "investigation"
+    },
+    {
+     "num": "6",
+     "title": [
+      "트럼프 \"이란 공격",
+      "[[임박한 것 없다]]\""
+     ],
+     "sub": "이란은 **역내 회담** 추진",
+     "art": "A large empty negotiating table in a grand hall with two unmarked chairs, stormy sky seen through tall windows, a distant globe on a stand.",
+     "scene": "globe"
+    }
+   ]
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
