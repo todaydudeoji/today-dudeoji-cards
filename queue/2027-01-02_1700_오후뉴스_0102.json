@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오후 이슈 [[TOP6]]"], "date": "2027-01-02" },
+  "caption": "📰 1월 2일 오후뉴스\n\n① 트럼프 \"이란 최고지도자 사망 가능성 50~70%\"\n② 정부, 유가 급등 시 휘발유 최고가격제 재도입 검토\n③ 경부고속도로 양재천교 부근 4중 추돌, 4명 부상\n④ 서울 종로구 호텔 입주 건물 불, 39명 대피\n⑤ 새해 첫날 한랭질환자 53명, 설악산 동상·낙상 잇따라\n⑥ 제주 기름 유출, 특별재난지역 선포 건의\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 뉴시스, 뉴스1, JTBC, SBS, YTN\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오후뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["트럼프, 이란 수장", "[[사망 가능성]] 언급"], "sub": "\"가능성 **50~70%**\", 곧 확인될 듯", "art": "A dark command room with large wall maps and glowing monitors at dusk, empty chairs around a long table, tense atmosphere.", "scene": "globe" },
+      { "num": "2", "title": ["유가 급등하면", "[[최고가격제]] 재도입"], "sub": "정부 \"휘발유 **최고가격제** 검토\"", "art": "A gas station at dusk with a row of fuel pumps and a car waiting, glowing price sign area left blank, cold winter air.", "scene": "money" },
+      { "num": "3", "title": ["경부고속도로 양재천교", "[[4중 추돌]]"], "sub": "차량 4대 연쇄 충돌 **4명 부상**", "art": "A highway bridge in winter with four cars stopped close together, hazard lights on, a police car with flashing lights behind them, no people visible.", "scene": "accident" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["서울 종로구 호텔", "[[입주 건물 화재]]"], "sub": "**39명 대피**, 인명피해 없어", "art": "A tall downtown Seoul building at dusk with smoke rising from an upper floor, fire trucks parked below with ladders raised, firefighters seen from behind.", "scene": "fire" },
+      { "num": "5", "title": ["새해 첫날 한파,", "[[한랭질환자 53명]]"], "sub": "올겨울 **하루 최다**, 설악산 사고도", "art": "A snowy mountain ridge in a blizzard with a lone hiker in a heavy winter jacket seen from behind, rescue helicopter far in the grey sky.", "scene": "snow" },
+      { "num": "6", "title": ["제주 기름 유출,", "[[특별재난지역]] 건의"], "sub": "행안부 \"**적극 검토**\" 입장", "art": "A Jeju coastline with black oil stains on the rocks, workers in white protective suits seen from behind cleaning the shore, overcast winter sky.", "scene": "investigation" } ] },
+    { "type": "follow" }
+  ]
+}
