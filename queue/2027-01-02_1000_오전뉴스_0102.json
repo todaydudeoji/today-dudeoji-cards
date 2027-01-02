@@ -1,0 +1,19 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["오전 이슈 [[TOP6]]"], "date": "2027-01-02" },
+  "caption": "📰 1월 2일 오전뉴스\n\n① 미국, 이란 공습 재개\n② 음주 렌터카가 버스 추돌, 동승자 사망\n③ 해맞이 하산하던 고교생 추락사\n④ 평택 상가주택 불, 6명 대피\n⑤ 프랑스 새해맞이 차량 821대 불타\n⑥ 미국 새해 축하 사격에 사상자\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 연합뉴스TV, 뉴시스, SBS, 경기일보, 한국경제, 아시아경제\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #오전뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["미국, 이란 공습 재개", "[[유례없는 규모]]"], "sub": "트럼프 \"**규모 찾기 힘들다**\", 이란군 대응 개시", "art": "A dark night sky over a desert city with distant orange glows on the horizon and streaks of light in the sky, tense atmosphere, empty rooftops.", "scene": "globe" },
+      { "num": "2", "title": ["음주 렌터카가", "[[버스 들이받아]]"], "sub": "동승자 **사망**, 20대 운전자 입건", "art": "A rental car with a crumpled front bumper stopped behind a city bus on a road at dawn, police car with flashing lights and police tape, seen from behind, no people visible.", "scene": "accident" },
+      { "num": "3", "title": ["해맞이 하산하던", "[[고교생 추락사]]"], "sub": "남양주 천마산, 경찰이 **경위 조사 중**", "art": "A snowy mountain trail at early morning with the sun rising over the ridge, a single evidence marker on the path and a rescue rope, silhouette of a rescuer seen from behind.", "scene": "ambulance" }
+    ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["한밤 평택 상가주택", "[[불, 6명 대피]]"], "sub": "1명 부상, 6명 **대피**", "art": "A three-story shop building at night with smoke rising from its windows, a fire truck and firefighters seen from behind spraying water, cold winter air.", "scene": "fire" },
+      { "num": "5", "title": ["프랑스 새해맞이", "[[차량 821대 불타]]"], "sub": "경찰 **552명 체포**", "art": "A European city street at night after New Year celebrations with several burned-out cars, smoke in the air, police officers in riot gear seen from behind.", "scene": "police" },
+      { "num": "6", "title": ["미국 새해 축하 사격", "[[사상자 잇따라]]"], "sub": "여러 주에서 **사상자** 발생", "art": "A quiet American suburban street on New Year's night with confetti on the ground, an ambulance and police car with flashing lights, officers seen from behind.", "scene": "ambulance" }
+    ] },
+    { "type": "follow" }
+  ]
+}
