@@ -1,0 +1,17 @@
+{
+  "handle": "@today_dudeoji",
+  "theme": "brief",
+  "brief": { "kicker": "NEWS BRIEFING", "title": ["점심 이슈 [[TOP6]]"], "date": "2027-01-02" },
+  "caption": "📰 1월 2일 점심뉴스\n\n① 이란, 이스라엘·UAE 등에 미사일 반격\n② 이란 포르도 핵시설 피격, 방사능 위험 없다고 발표\n③ 체포한 중국인 때리고 숨긴 경찰관\n④ 도박으로 돈 잃은 50대, 피시방 방화 시도 검거\n⑤ 호남 대설, 여객선 35개 항로 통제\n⑥ 순천 제강공장 화재, 인명피해 없어\n\n💬 가장 눈에 띄는 소식은?\n\n📌 출처: 연합뉴스, 뉴시스, KBS\n\n#오늘의두더지 #뉴스 #오늘의뉴스 #뉴스요약 #점심뉴스",
+  "cards": [
+    { "type": "issues", "items": [
+      { "num": "1", "title": ["이란 미사일 반격", "[[중동 확전]]"], "sub": "이스라엘·UAE 등으로 **미사일 발사**", "art": "Night sky over a Middle Eastern desert city with bright missile trails and air defense interceptors streaking upward, skyline in silhouette.", "scene": "globe" },
+      { "num": "2", "title": ["이란 포르도 핵시설", "[[피격 발표]]"], "sub": "원자력청 \"**방사능 위험 없다**\"", "art": "A vast rocky mountain range at dusk with thick gray smoke rising from a hillside complex, no people.", "scene": "investigation" },
+      { "num": "3", "title": ["체포한 중국인 폭행", "[[경찰관 은폐]]"], "sub": "범행을 숨긴 **경찰관** 드러나", "art": "A dim police station corridor seen from behind, a uniformed officer silhouette walking away, empty bench and a closed door.", "scene": "police" } ] },
+    { "type": "issues", "items": [
+      { "num": "4", "title": ["도박으로 돈 탕진한", "[[50대 방화 시도]]"], "sub": "피시방서 불 내려다 **검거**", "art": "Exterior of a small Korean internet cafe building at daytime with a police car parked in front and police tape, no people.", "scene": "handcuffs" },
+      { "num": "5", "title": ["호남에 이틀째 눈", "[[뱃길·도로 통제]]"], "sub": "여객선 **35개 항로** 통제", "art": "A snow-covered coastal road and a small ferry terminal pier in heavy snowfall, a lone ferry docked, gray winter sky.", "scene": "snow" },
+      { "num": "6", "title": ["순천 제강공장", "[[불 났지만 무사]]"], "sub": "**인명피해 없어**", "art": "Firefighters seen from behind spraying water on a large steel factory building with smoke rising, fire trucks parked nearby, cold afternoon light.", "scene": "fire" } ] },
+    { "type": "follow" }
+  ]
+}
